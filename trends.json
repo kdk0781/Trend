@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-11-28T13:14:09.991Z",
+  "updatedAt": "2026-11-28T20:57:04.446Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "al-hazem vs al-nassr",
+      "keyword": "기상",
       "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "로또 당첨번호",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 3,
-      "keyword": "링컨 시티 대 울브스",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 4,
-      "keyword": "알 하즘 대 알나스르",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "심장",
+      "keyword": "무인 항공기",
       "traffic": "500+"
     },
     {
-      "rank": 6,
-      "keyword": "무기",
-      "traffic": "200+"
+      "rank": 3,
+      "keyword": "레알 마드리드 대 알라베스",
+      "traffic": "2000+"
     },
     {
-      "rank": 7,
-      "keyword": "中選會",
+      "rank": 4,
+      "keyword": "thứ hạng của man utd gặp brentford",
+      "traffic": "500+"
+    },
+    {
+      "rank": 5,
+      "keyword": "elche vs atlético",
       "traffic": "100+"
     },
     {
+      "rank": 6,
+      "keyword": "플레이스테이션",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 7,
+      "keyword": "입스위치 대 애스턴 빌라",
+      "traffic": "1000+"
+    },
+    {
       "rank": 8,
-      "keyword": "근로장려금 신청",
+      "keyword": "프리미어리그 경기",
       "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "브래디",
+      "keyword": "맨체스터 유나이티드 fc",
       "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "주가",
-      "traffic": "5000+"
+      "keyword": "엘체 대 아틀레티코",
+      "traffic": "10000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "사랑이 온다",
-      "state": "s",
-      "change": "0"
+      "keyword": "굿파트너 2",
+      "state": "+",
+      "change": "6"
     },
     {
       "rank": 2,
-      "keyword": "1252회 로또 1등 번호 9, 19, 23, 28, 33, 44",
+      "keyword": "대만 선거 국민당 승리",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "신지아 그랑프리 금메달",
+      "keyword": "수지와 제니 와인 데이트",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "로맨스의 거짓말 100일",
+      "keyword": "정수빈, 김가영 꺾고 우승!",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "강금실 무보수 명예직",
-      "state": "n",
-      "change": "0"
+      "keyword": "이현욱, 문무 전투 중 홀로 살아있다",
+      "state": "+",
+      "change": "18"
     },
     {
       "rank": 6,
-      "keyword": "트럼프 이라크 지지",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 7,
-      "keyword": "메시 마이애미 1라운드 탈락",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 8,
-      "keyword": "그것이 알고 싶다",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 9,
-      "keyword": "문무전투 이현욱 시신 눈 떴다",
+      "keyword": "곽시양 유지애 결혼식 공개",
       "state": "s",
       "change": "0"
     },
     {
+      "rank": 7,
+      "keyword": "이강인 3호골 엘체 제압",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 8,
+      "keyword": "이해욱 회장, 직원 갑질 논란 재조명",
+      "state": "+",
+      "change": "61"
+    },
+    {
+      "rank": 9,
+      "keyword": "그냥 사람 친구",
+      "state": "n",
+      "change": "0"
+    },
+    {
       "rank": 10,
-      "keyword": "최민정 4연속 금!",
+      "keyword": "사우디 남부 미사일 요격",
       "state": "n",
       "change": "0"
     }
