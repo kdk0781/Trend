@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-11-29T09:40:41.321Z",
+  "updatedAt": "2026-11-29T18:19:01.552Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "서우",
-      "traffic": "100+"
+      "keyword": "라리가",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "당뇨병",
+      "keyword": "아스날",
       "traffic": "2000+"
     },
     {
       "rank": 3,
-      "keyword": "persita vs persib bandung",
-      "traffic": "200+"
+      "keyword": "arsenal vs man city",
+      "traffic": "1000+"
     },
     {
       "rank": 4,
-      "keyword": "함익병",
-      "traffic": "100+"
-    },
-    {
-      "rank": 5,
-      "keyword": "역주행",
-      "traffic": "100+"
-    },
-    {
-      "rank": 6,
-      "keyword": "가격",
-      "traffic": "500+"
-    },
-    {
-      "rank": 7,
-      "keyword": "상장폐지",
-      "traffic": "500+"
-    },
-    {
-      "rank": 8,
-      "keyword": "동맹",
+      "keyword": "피에르에므리크 오바메양",
       "traffic": "200+"
     },
     {
-      "rank": 9,
-      "keyword": "신민아",
+      "rank": 5,
+      "keyword": "바르셀로나",
+      "traffic": "5000+"
+    },
+    {
+      "rank": 6,
+      "keyword": "김재윤",
       "traffic": "100+"
     },
     {
+      "rank": 7,
+      "keyword": "크리스탈 팰리스",
+      "traffic": "100+"
+    },
+    {
+      "rank": 8,
+      "keyword": "deportivo vs barcelona",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 9,
+      "keyword": "프리미어리그 경기",
+      "traffic": "200+"
+    },
+    {
       "rank": 10,
-      "keyword": "로스 앤젤레스 fc",
-      "traffic": "10000+"
+      "keyword": "rsa",
+      "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "출입기자단과 이재명 대통령",
+      "keyword": "100일의 거짓말",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "SOOP 창단 첫 승!",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 3,
-      "keyword": "하정우·차정원 결혼식 공동사회",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 4,
-      "keyword": "핵심지 전월세 안정",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 5,
-      "keyword": "로맨스 가린 역사? 100일 거짓말",
+      "keyword": "남경필 장남 구속",
       "state": "s",
       "change": "0"
     },
     {
-      "rank": 6,
-      "keyword": "양홍원, 술집서 자리 떴다",
+      "rank": 3,
+      "keyword": "SOOP, 드디어 창단 첫 승!",
+      "state": "+",
+      "change": "2"
+    },
+    {
+      "rank": 4,
+      "keyword": "조희대 탄핵 논의 진행",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 5,
+      "keyword": "고경표 음주운전 사건 등장",
       "state": "n",
       "change": "0"
     },
     {
+      "rank": 6,
+      "keyword": "2026년 11월 운세",
+      "state": "+",
+      "change": "4"
+    },
+    {
       "rank": 7,
-      "keyword": "한동훈 무효 소송",
+      "keyword": "인천 윤정환 감독 참담한 결과",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "사랑이 온다",
+      "keyword": "조국혁신당 1000일 기념식",
+      "state": "-",
+      "change": "1"
+    },
+    {
+      "rank": 9,
+      "keyword": "김종국 웨딩사진 미촬영",
       "state": "s",
       "change": "0"
     },
     {
-      "rank": 9,
-      "keyword": "굿파트너 2",
-      "state": "+",
-      "change": "2"
-    },
-    {
       "rank": 10,
-      "keyword": "압록강변에 설치된 가림막",
+      "keyword": "문지훈 레드카펫 등장",
       "state": "n",
       "change": "0"
     }
