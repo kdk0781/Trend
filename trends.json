@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-11-28T20:57:04.446Z",
+  "updatedAt": "2026-11-29T01:50:58.338Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "기상",
-      "traffic": "200+"
+      "keyword": "엘에이 fc 대 세인트루이스 시티 sc",
+      "traffic": "20000+"
     },
     {
       "rank": 2,
-      "keyword": "무인 항공기",
-      "traffic": "500+"
+      "keyword": "골프",
+      "traffic": "1000+"
     },
     {
       "rank": 3,
-      "keyword": "레알 마드리드 대 알라베스",
-      "traffic": "2000+"
+      "keyword": "사고",
+      "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "thứ hạng của man utd gặp brentford",
-      "traffic": "500+"
+      "keyword": "공매도",
+      "traffic": "2000+"
     },
     {
       "rank": 5,
-      "keyword": "elche vs atlético",
-      "traffic": "100+"
+      "keyword": "연금",
+      "traffic": "20000+"
     },
     {
       "rank": 6,
-      "keyword": "플레이스테이션",
-      "traffic": "1000+"
+      "keyword": "테슬라",
+      "traffic": "500+"
     },
     {
       "rank": 7,
-      "keyword": "입스위치 대 애스턴 빌라",
-      "traffic": "1000+"
+      "keyword": "lpga",
+      "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "프리미어리그 경기",
-      "traffic": "100+"
+      "keyword": "배우",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "맨체스터 유나이티드 fc",
-      "traffic": "100+"
+      "keyword": "사랑이 온다",
+      "traffic": "1000+"
     },
     {
       "rank": 10,
-      "keyword": "엘체 대 아틀레티코",
-      "traffic": "10000+"
+      "keyword": "예산",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "굿파트너 2",
-      "state": "+",
-      "change": "6"
+      "keyword": "경주 산불 7시간여 만에 진화",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "대만 선거 국민당 승리",
+      "keyword": "이강인, 73일 만에 골!",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "수지와 제니 와인 데이트",
+      "keyword": "김유정, 송지효 진실 알다",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "정수빈, 김가영 꺾고 우승!",
-      "state": "s",
+      "keyword": "대치동 아파트 화재 2명 심정지",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "이현욱, 문무 전투 중 홀로 살아있다",
-      "state": "+",
-      "change": "18"
-    },
-    {
-      "rank": 6,
-      "keyword": "곽시양 유지애 결혼식 공개",
-      "state": "s",
+      "keyword": "세계 최대 자동차 운반선",
+      "state": "n",
       "change": "0"
     },
     {
+      "rank": 6,
+      "keyword": "서현진 집 방문한 유연석",
+      "state": "-",
+      "change": "1"
+    },
+    {
       "rank": 7,
-      "keyword": "이강인 3호골 엘체 제압",
-      "state": "s",
+      "keyword": "현대차 시험장 100배 길이",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "이해욱 회장, 직원 갑질 논란 재조명",
-      "state": "+",
-      "change": "61"
+      "keyword": "정준하도 무도 제외",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "그냥 사람 친구",
+      "keyword": "LG전자, 멕시코 대학 캠퍼스 개관",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "사우디 남부 미사일 요격",
-      "state": "n",
-      "change": "0"
+      "keyword": "남편, 장모 돕다",
+      "state": "-",
+      "change": "1"
     }
   ]
 }
