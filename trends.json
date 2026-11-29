@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-11-29T01:50:58.338Z",
+  "updatedAt": "2026-11-29T09:40:41.321Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "엘에이 fc 대 세인트루이스 시티 sc",
-      "traffic": "20000+"
+      "keyword": "서우",
+      "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "골프",
-      "traffic": "1000+"
+      "keyword": "당뇨병",
+      "traffic": "2000+"
     },
     {
       "rank": 3,
-      "keyword": "사고",
+      "keyword": "persita vs persib bandung",
       "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "공매도",
-      "traffic": "2000+"
+      "keyword": "함익병",
+      "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "연금",
-      "traffic": "20000+"
+      "keyword": "역주행",
+      "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "테슬라",
+      "keyword": "가격",
       "traffic": "500+"
     },
     {
       "rank": 7,
-      "keyword": "lpga",
+      "keyword": "상장폐지",
       "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "배우",
-      "traffic": "500+"
+      "keyword": "동맹",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "사랑이 온다",
-      "traffic": "1000+"
+      "keyword": "신민아",
+      "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "예산",
-      "traffic": "200+"
+      "keyword": "로스 앤젤레스 fc",
+      "traffic": "10000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "경주 산불 7시간여 만에 진화",
-      "state": "n",
+      "keyword": "출입기자단과 이재명 대통령",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "이강인, 73일 만에 골!",
-      "state": "s",
+      "keyword": "SOOP 창단 첫 승!",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "김유정, 송지효 진실 알다",
-      "state": "s",
+      "keyword": "하정우·차정원 결혼식 공동사회",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "대치동 아파트 화재 2명 심정지",
+      "keyword": "핵심지 전월세 안정",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "세계 최대 자동차 운반선",
-      "state": "n",
+      "keyword": "로맨스 가린 역사? 100일 거짓말",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "서현진 집 방문한 유연석",
-      "state": "-",
-      "change": "1"
+      "keyword": "양홍원, 술집서 자리 떴다",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "현대차 시험장 100배 길이",
+      "keyword": "한동훈 무효 소송",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "정준하도 무도 제외",
-      "state": "n",
+      "keyword": "사랑이 온다",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "LG전자, 멕시코 대학 캠퍼스 개관",
-      "state": "n",
-      "change": "0"
+      "keyword": "굿파트너 2",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 10,
-      "keyword": "남편, 장모 돕다",
-      "state": "-",
-      "change": "1"
+      "keyword": "압록강변에 설치된 가림막",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
