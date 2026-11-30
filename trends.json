@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-11-30T08:49:42.642Z",
+  "updatedAt": "2026-11-30T21:41:35.736Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "dl이앤씨",
-      "traffic": "500+"
+      "keyword": "상장폐지",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "닛케이 평균주가",
-      "traffic": "200+"
+      "keyword": "투자",
+      "traffic": "2000+"
     },
     {
       "rank": 3,
-      "keyword": "지효",
-      "traffic": "200+"
+      "keyword": "조희대",
+      "traffic": "2000+"
     },
     {
       "rank": 4,
-      "keyword": "서울특별시교육청",
-      "traffic": "200+"
+      "keyword": "김병만",
+      "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "남경주",
-      "traffic": "5000+"
+      "keyword": "변상일",
+      "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "귀금속",
+      "keyword": "일용직",
       "traffic": "200+"
     },
     {
       "rank": 7,
-      "keyword": "헌법재판소",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 8,
-      "keyword": "갤럭시 s27",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 9,
-      "keyword": "견본 주택",
+      "keyword": "김용준",
       "traffic": "200+"
     },
     {
-      "rank": 10,
-      "keyword": "뇌물",
+      "rank": 8,
+      "keyword": "kia 타이거즈",
+      "traffic": "5000+"
+    },
+    {
+      "rank": 9,
+      "keyword": "넷플릭스",
       "traffic": "500+"
+    },
+    {
+      "rank": 10,
+      "keyword": "임은정",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "헌법재판관 미임명 한덕수 징역 3년",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 2,
-      "keyword": "이기인 조희대 탄핵 반대 단식 돌입",
+      "keyword": "강릉 산불 확산",
       "state": "+",
       "change": "1"
     },
     {
-      "rank": 3,
-      "keyword": "100일의 거짓말 응원받고파",
+      "rank": 2,
+      "keyword": "채영인, 95KG에서 40KG 감량!",
       "state": "-",
       "change": "1"
     },
     {
+      "rank": 3,
+      "keyword": "김병준 회장 별세",
+      "state": "s",
+      "change": "0"
+    },
+    {
       "rank": 4,
-      "keyword": "코스피 6% 급등",
-      "state": "+",
-      "change": "3"
+      "keyword": "2026 K-브랜드 수상 기업",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "이범호 감독 골프 우승!",
-      "state": "n",
+      "keyword": "100일의 거짓말 배움과 감동의 작품입니다.",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "김민석 대표의 반도체 기업 방문",
-      "state": "n",
-      "change": "0"
+      "keyword": "남경주 제자 성폭행 1심 판결",
+      "state": "-",
+      "change": "5"
     },
     {
       "rank": 7,
-      "keyword": "허석곤 무죄 판결",
-      "state": "n",
-      "change": "0"
+      "keyword": "김정은 중국행 열차",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 8,
-      "keyword": "수능 부정행위 응시정지 10년 법안 통과",
-      "state": "n",
-      "change": "0"
+      "keyword": "탄핵 반대 목소리 있다",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 9,
-      "keyword": "갓세븐 마크 결혼 비공개",
-      "state": "n",
-      "change": "0"
+      "keyword": "가족관계증명서",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 10,
-      "keyword": "양홍원 약물 의혹 사실무근",
+      "keyword": "2026년 12월 1일 운세",
       "state": "n",
       "change": "0"
     }
