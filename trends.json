@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-11-29T18:19:01.552Z",
+  "updatedAt": "2026-11-30T00:27:20.164Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "라리가",
-      "traffic": "200+"
+      "keyword": "포티나이너스 대 시호크스",
+      "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "아스날",
-      "traffic": "2000+"
+      "keyword": "lg에너지솔루션",
+      "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "arsenal vs man city",
-      "traffic": "1000+"
+      "keyword": "대치동은마아파트",
+      "traffic": "20000+"
     },
     {
       "rank": 4,
-      "keyword": "피에르에므리크 오바메양",
+      "keyword": "lng선",
       "traffic": "200+"
     },
     {
       "rank": 5,
-      "keyword": "바르셀로나",
-      "traffic": "5000+"
+      "keyword": "5급 국가공무원 공개경쟁채용시험",
+      "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "김재윤",
-      "traffic": "100+"
+      "keyword": "최불암",
+      "traffic": "10000+"
     },
     {
       "rank": 7,
-      "keyword": "크리스탈 팰리스",
-      "traffic": "100+"
+      "keyword": "암",
+      "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "deportivo vs barcelona",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 9,
-      "keyword": "프리미어리그 경기",
+      "keyword": "미인 대회",
       "traffic": "200+"
     },
     {
+      "rank": 9,
+      "keyword": "nate",
+      "traffic": "100+"
+    },
+    {
       "rank": 10,
-      "keyword": "rsa",
+      "keyword": "lg유플러스",
       "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "100일의 거짓말",
+      "keyword": "100일의 거짓말, 흐뭇한 부자",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "남경필 장남 구속",
+      "keyword": "10월 트리플 감소",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "SOOP, 드디어 창단 첫 승!",
-      "state": "+",
-      "change": "2"
+      "keyword": "갓세븐 마크 결혼 발표",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "조희대 탄핵 논의 진행",
+      "keyword": "스페인 보수 과반 달성",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "고경표 음주운전 사건 등장",
-      "state": "n",
-      "change": "0"
+      "keyword": "남경필 장남 구속된 이유",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 6,
-      "keyword": "2026년 11월 운세",
-      "state": "+",
-      "change": "4"
-    },
-    {
-      "rank": 7,
-      "keyword": "인천 윤정환 감독 참담한 결과",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 8,
-      "keyword": "조국혁신당 1000일 기념식",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 9,
-      "keyword": "김종국 웨딩사진 미촬영",
+      "keyword": "김혜수, 임지호 묘소 방문",
       "state": "s",
       "change": "0"
     },
     {
-      "rank": 10,
-      "keyword": "문지훈 레드카펫 등장",
+      "rank": 7,
+      "keyword": "한국, 사우디에 역전패",
+      "state": "-",
+      "change": "2"
+    },
+    {
+      "rank": 8,
+      "keyword": "젠슨 황 의회 청문회 주목",
+      "state": "+",
+      "change": "16"
+    },
+    {
+      "rank": 9,
+      "keyword": "삼성전자서비스 서비스센터 확대",
       "state": "n",
       "change": "0"
+    },
+    {
+      "rank": 10,
+      "keyword": "문무 전투와 시청률 실패",
+      "state": "+",
+      "change": "1"
     }
   ]
 }
