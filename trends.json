@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-11-30T21:41:35.736Z",
+  "updatedAt": "2026-12-01T10:12:37.821Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "상장폐지",
-      "traffic": "200+"
+      "keyword": "mc 캉캉",
+      "traffic": "2000+"
     },
     {
       "rank": 2,
-      "keyword": "투자",
-      "traffic": "2000+"
+      "keyword": "중국 무비자",
+      "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "조희대",
-      "traffic": "2000+"
+      "keyword": "ตรวจหวย",
+      "traffic": "1000+"
     },
     {
       "rank": 4,
-      "keyword": "김병만",
-      "traffic": "100+"
-    },
-    {
-      "rank": 5,
-      "keyword": "변상일",
-      "traffic": "100+"
-    },
-    {
-      "rank": 6,
-      "keyword": "일용직",
-      "traffic": "200+"
-    },
-    {
-      "rank": 7,
-      "keyword": "김용준",
-      "traffic": "200+"
-    },
-    {
-      "rank": 8,
-      "keyword": "kia 타이거즈",
-      "traffic": "5000+"
-    },
-    {
-      "rank": 9,
-      "keyword": "넷플릭스",
+      "keyword": "사보타주",
       "traffic": "500+"
     },
     {
-      "rank": 10,
-      "keyword": "임은정",
+      "rank": 5,
+      "keyword": "디나미스원",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 6,
+      "keyword": "첫출근",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 7,
+      "keyword": "bangladesh vs south africa",
+      "traffic": "500+"
+    },
+    {
+      "rank": 8,
+      "keyword": "기소",
       "traffic": "200+"
+    },
+    {
+      "rank": 9,
+      "keyword": "네이버 멤버십",
+      "traffic": "200+"
+    },
+    {
+      "rank": 10,
+      "keyword": "청량리롯데캐슬하이루체",
+      "traffic": "500+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "강릉 산불 확산",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 2,
-      "keyword": "채영인, 95KG에서 40KG 감량!",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 3,
-      "keyword": "김병준 회장 별세",
+      "keyword": "발언하는 정점식 원내대표",
       "state": "s",
       "change": "0"
     },
     {
+      "rank": 2,
+      "keyword": "한성숙 교육감 간담회",
+      "state": "+",
+      "change": "1"
+    },
+    {
+      "rank": 3,
+      "keyword": "서정민 법무부 차관 임명",
+      "state": "+",
+      "change": "1"
+    },
+    {
       "rank": 4,
-      "keyword": "2026 K-브랜드 수상 기업",
+      "keyword": "시진핑 김정은 회담 시작",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "100일의 거짓말 배움과 감동의 작품입니다.",
+      "keyword": "SM, 하이업엔터 인수",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "남경주 제자 성폭행 1심 판결",
-      "state": "-",
-      "change": "5"
+      "keyword": "11월 자동차 판매 저조",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "김정은 중국행 열차",
+      "keyword": "김종철, 마약수사대장 회의 주재",
       "state": "+",
       "change": "1"
     },
     {
       "rank": 8,
-      "keyword": "탄핵 반대 목소리 있다",
-      "state": "-",
-      "change": "1"
+      "keyword": "오세훈 불송치 결정",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "가족관계증명서",
-      "state": "+",
-      "change": "1"
+      "keyword": "경주 산불 주불 진화 완료",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "2026년 12월 1일 운세",
+      "keyword": "박나래 가림막 증인 신문",
       "state": "n",
       "change": "0"
     }
