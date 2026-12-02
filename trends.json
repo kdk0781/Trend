@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-01T10:12:37.821Z",
+  "updatedAt": "2026-12-02T08:00:53.970Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "mc 캉캉",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 2,
-      "keyword": "중국 무비자",
+      "keyword": "mlb 직장폐쇄",
       "traffic": "100+"
     },
     {
+      "rank": 2,
+      "keyword": "삼성 라이온즈",
+      "traffic": "5000+"
+    },
+    {
       "rank": 3,
-      "keyword": "ตรวจหวย",
-      "traffic": "1000+"
+      "keyword": "성호전자",
+      "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "사보타주",
+      "keyword": "거점 국립 대학교",
       "traffic": "500+"
     },
     {
       "rank": 5,
-      "keyword": "디나미스원",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 6,
-      "keyword": "첫출근",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 7,
-      "keyword": "bangladesh vs south africa",
-      "traffic": "500+"
-    },
-    {
-      "rank": 8,
-      "keyword": "기소",
+      "keyword": "더스쿠프",
       "traffic": "200+"
     },
     {
+      "rank": 6,
+      "keyword": "신세계백화점",
+      "traffic": "200+"
+    },
+    {
+      "rank": 7,
+      "keyword": "하이프",
+      "traffic": "200+"
+    },
+    {
+      "rank": 8,
+      "keyword": "로스 앤젤레스 fc",
+      "traffic": "1000+"
+    },
+    {
       "rank": 9,
-      "keyword": "네이버 멤버십",
+      "keyword": "빈곤",
       "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "청량리롯데캐슬하이루체",
-      "traffic": "500+"
+      "keyword": "미래에셋",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "발언하는 정점식 원내대표",
+      "keyword": "서울시 안보포럼 참석 브런슨",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "한성숙 교육감 간담회",
+      "keyword": "김우빈 기프트가 기대돼!",
       "state": "+",
       "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "서정민 법무부 차관 임명",
-      "state": "+",
-      "change": "1"
+      "keyword": "한지 유네스코 등재",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "시진핑 김정은 회담 시작",
-      "state": "n",
+      "keyword": "김건희 매관매직 생중계 내일 선고",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "SM, 하이업엔터 인수",
+      "keyword": "SSG, 하인즈 영입 완료",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "11월 자동차 판매 저조",
-      "state": "n",
+      "keyword": "조작기소 특검 규탄",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "김종철, 마약수사대장 회의 주재",
-      "state": "+",
-      "change": "1"
+      "keyword": "세종 중학교 흉기범 구속",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "오세훈 불송치 결정",
+      "keyword": "발언하는 장동혁 대표",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "경주 산불 주불 진화 완료",
-      "state": "n",
-      "change": "0"
+      "keyword": "김정은·시진핑 부부 차담",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 10,
-      "keyword": "박나래 가림막 증인 신문",
+      "keyword": "코스피 5거래일 상승",
       "state": "n",
       "change": "0"
     }
