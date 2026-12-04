@@ -1,56 +1,117 @@
 {
-  "updatedAt": "2026-12-04T07:07:07.163Z",
+  "updatedAt": "2026-12-04T15:51:36.463Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "단타",
-      "traffic": "1000+"
+      "keyword": "이선민",
+      "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "kma",
+      "keyword": "온통대전",
       "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "오픈ai 매출",
-      "traffic": "100+"
-    },
-    {
-      "rank": 4,
-      "keyword": "lg전자",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "번개",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 6,
-      "keyword": "하이마트",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 7,
-      "keyword": "인도네시아 대통령",
+      "keyword": "부자 아빠 가난한 아빠",
       "traffic": "200+"
     },
     {
+      "rank": 4,
+      "keyword": "박철규",
+      "traffic": "2000+"
+    },
+    {
+      "rank": 5,
+      "keyword": "경상북도",
+      "traffic": "200+"
+    },
+    {
+      "rank": 6,
+      "keyword": "sbs",
+      "traffic": "200+"
+    },
+    {
+      "rank": 7,
+      "keyword": "조관우",
+      "traffic": "1000+"
+    },
+    {
       "rank": 8,
-      "keyword": "판결",
-      "traffic": "500+"
+      "keyword": "한지민",
+      "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "미국 항공 우주국",
+      "keyword": "정연",
       "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "윤호중",
-      "traffic": "100+"
+      "keyword": "문희경",
+      "traffic": "1000+"
     }
   ],
-  "domestic": []
+  "domestic": [
+    {
+      "rank": 1,
+      "keyword": "굿파트너 2",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 2,
+      "keyword": "세종시 흉기살인 김건학 35세",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 3,
+      "keyword": "재판 독립 침해 반대",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 4,
+      "keyword": "국가철도망 반영 계획",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 5,
+      "keyword": "강경화 대사 북미 대화 가능성",
+      "state": "-",
+      "change": "1"
+    },
+    {
+      "rank": 6,
+      "keyword": "젠슨 황 없이는 반도체도 없다",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 7,
+      "keyword": "박병호 홈런더비 우승",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 8,
+      "keyword": "러블리즈 진 깜짝 결혼",
+      "state": "-",
+      "change": "1"
+    },
+    {
+      "rank": 9,
+      "keyword": "산업은행 해킹 의심",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 10,
+      "keyword": "OECD 내년 성장률 3.3% 전망",
+      "state": "-",
+      "change": "1"
+    }
+  ]
 }
