@@ -1,117 +1,56 @@
 {
-  "updatedAt": "2026-12-03T10:07:31.898Z",
+  "updatedAt": "2026-12-04T07:07:07.163Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "한우",
-      "traffic": "100+"
-    },
-    {
-      "rank": 2,
-      "keyword": "홈플러스",
+      "keyword": "단타",
       "traffic": "1000+"
     },
     {
+      "rank": 2,
+      "keyword": "kma",
+      "traffic": "100+"
+    },
+    {
       "rank": 3,
-      "keyword": "신인감독 김연경 2",
-      "traffic": "500+"
+      "keyword": "오픈ai 매출",
+      "traffic": "100+"
     },
     {
       "rank": 4,
-      "keyword": "rsa",
-      "traffic": "500+"
+      "keyword": "lg전자",
+      "traffic": "1000+"
     },
     {
       "rank": 5,
-      "keyword": "lg tv 사업부 매각",
+      "keyword": "번개",
       "traffic": "2000+"
     },
     {
       "rank": 6,
-      "keyword": "항소",
-      "traffic": "5000+"
+      "keyword": "하이마트",
+      "traffic": "1000+"
     },
     {
       "rank": 7,
-      "keyword": "김상욱",
-      "traffic": "5000+"
+      "keyword": "인도네시아 대통령",
+      "traffic": "200+"
     },
     {
       "rank": 8,
-      "keyword": "롯데손해보험",
-      "traffic": "100+"
-    },
-    {
-      "rank": 9,
-      "keyword": "박용택",
+      "keyword": "판결",
       "traffic": "500+"
     },
     {
+      "rank": 9,
+      "keyword": "미국 항공 우주국",
+      "traffic": "200+"
+    },
+    {
       "rank": 10,
-      "keyword": "홍서범",
-      "traffic": "5000+"
+      "keyword": "윤호중",
+      "traffic": "100+"
     }
   ],
-  "domestic": [
-    {
-      "rank": 1,
-      "keyword": "농어촌 기본소득 선정",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 2,
-      "keyword": "차기 신한은행장에 김정남",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 3,
-      "keyword": "하나증권 대표 세분화 정영균 박재현",
-      "state": "+",
-      "change": "2"
-    },
-    {
-      "rank": 4,
-      "keyword": "구자욱, 대구 떠나 인천행",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 5,
-      "keyword": "두나무 부회장 사의 이유 규제",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 6,
-      "keyword": "방탄소년단 누적 매출 1조원 가까워",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 7,
-      "keyword": "김민석 연석회의 참석",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 8,
-      "keyword": "하이닉스 주가 반등 가능성",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 9,
-      "keyword": "통합항공 송보영 사장",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 10,
-      "keyword": "서울 집값 하락인가?",
-      "state": "n",
-      "change": "0"
-    }
-  ]
+  "domestic": []
 }
