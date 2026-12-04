@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-04T15:51:36.463Z",
+  "updatedAt": "2026-12-04T22:55:36.802Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "이선민",
+      "keyword": "天気",
       "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "온통대전",
-      "traffic": "100+"
+      "keyword": "날씨",
+      "traffic": "500000+"
     },
     {
       "rank": 3,
-      "keyword": "부자 아빠 가난한 아빠",
-      "traffic": "200+"
-    },
-    {
-      "rank": 4,
-      "keyword": "박철규",
+      "keyword": "weather",
       "traffic": "2000+"
     },
     {
+      "rank": 4,
+      "keyword": "국가보훈부",
+      "traffic": "100+"
+    },
+    {
       "rank": 5,
-      "keyword": "경상북도",
-      "traffic": "200+"
+      "keyword": "สภาพอากาศ",
+      "traffic": "2000+"
     },
     {
       "rank": 6,
-      "keyword": "sbs",
-      "traffic": "200+"
+      "keyword": "thời tiết",
+      "traffic": "5000+"
     },
     {
       "rank": 7,
-      "keyword": "조관우",
+      "keyword": "погода",
       "traffic": "1000+"
     },
     {
       "rank": 8,
-      "keyword": "한지민",
-      "traffic": "100+"
+      "keyword": "신상출시 편스토랑",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "정연",
+      "keyword": "반도체 산업",
       "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "문희경",
-      "traffic": "1000+"
+      "keyword": "오청원배 세계여자바둑대회",
+      "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "굿파트너 2",
+      "keyword": "트럼프 젠슨 황 반도체 지지",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "세종시 흉기살인 김건학 35세",
+      "keyword": "굿파트너 2",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "재판 독립 침해 반대",
-      "state": "s",
+      "keyword": "이선민 금연 공약 성공 비결",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "국가철도망 반영 계획",
+      "keyword": "입찰비리 구속영장 기각",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "강경화 대사 북미 대화 가능성",
-      "state": "-",
-      "change": "1"
+      "keyword": "손흥민 LAFC 감독 선임",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "젠슨 황 없이는 반도체도 없다",
+      "keyword": "한준호, 학력 논란 해명",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "박병호 홈런더비 우승",
+      "keyword": "엔비디아 급락 나스닥 하락",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "러블리즈 진 깜짝 결혼",
+      "keyword": "구자욱 강민호로 변경",
       "state": "-",
       "change": "1"
     },
     {
       "rank": 9,
-      "keyword": "산업은행 해킹 의심",
-      "state": "n",
-      "change": "0"
+      "keyword": "비트코인 5만 달러 붕괴 우려",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 10,
-      "keyword": "OECD 내년 성장률 3.3% 전망",
-      "state": "-",
-      "change": "1"
+      "keyword": "3% 상승 후 -5% 하락",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
