@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-04T22:55:36.802Z",
+  "updatedAt": "2026-12-05T04:00:16.027Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "天気",
-      "traffic": "100+"
-    },
-    {
-      "rank": 2,
-      "keyword": "날씨",
-      "traffic": "500000+"
-    },
-    {
-      "rank": 3,
-      "keyword": "weather",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 4,
-      "keyword": "국가보훈부",
-      "traffic": "100+"
-    },
-    {
-      "rank": 5,
-      "keyword": "สภาพอากาศ",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 6,
-      "keyword": "thời tiết",
+      "keyword": "어머니",
       "traffic": "5000+"
     },
     {
-      "rank": 7,
-      "keyword": "погода",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 8,
-      "keyword": "신상출시 편스토랑",
+      "rank": 2,
+      "keyword": "전북특별자치도교육청",
       "traffic": "200+"
     },
     {
+      "rank": 3,
+      "keyword": "이삭토스트",
+      "traffic": "200+"
+    },
+    {
+      "rank": 4,
+      "keyword": "오경미",
+      "traffic": "2000+"
+    },
+    {
+      "rank": 5,
+      "keyword": "이찬원",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 6,
+      "keyword": "보이스 피싱",
+      "traffic": "500+"
+    },
+    {
+      "rank": 7,
+      "keyword": "부산 날씨",
+      "traffic": "100+"
+    },
+    {
+      "rank": 8,
+      "keyword": "로봇",
+      "traffic": "2000+"
+    },
+    {
       "rank": 9,
-      "keyword": "반도체 산업",
+      "keyword": "삼성바이오로직스",
       "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "오청원배 세계여자바둑대회",
-      "traffic": "100+"
+      "keyword": "김병만",
+      "traffic": "500+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "트럼프 젠슨 황 반도체 지지",
+      "keyword": "누락 한준호 중수청에",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "굿파트너 2",
+      "keyword": "언차일드 히키, 6개월 만에 활동 재개!",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "이선민 금연 공약 성공 비결",
+      "keyword": "거제 캠핑장 어린이 1명 사망, 2명 부상",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "입찰비리 구속영장 기각",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 5,
-      "keyword": "손흥민 LAFC 감독 선임",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 6,
-      "keyword": "한준호, 학력 논란 해명",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 7,
-      "keyword": "엔비디아 급락 나스닥 하락",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 8,
-      "keyword": "구자욱 강민호로 변경",
+      "keyword": "김도윤♥김서연 4년 열애",
       "state": "-",
       "change": "1"
     },
     {
-      "rank": 9,
-      "keyword": "비트코인 5만 달러 붕괴 우려",
+      "rank": 5,
+      "keyword": "극좌극우 사익 연합 문제",
       "state": "+",
-      "change": "2"
+      "change": "1"
+    },
+    {
+      "rank": 6,
+      "keyword": "박준용 UFC 10승 도전",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 7,
+      "keyword": "전도연, 韓 최초 여우주연상 후보",
+      "state": "+",
+      "change": "10"
+    },
+    {
+      "rank": 8,
+      "keyword": "결혼 약속 남친 살해 여성 도주",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 9,
+      "keyword": "젠슨 황 성관계 해명",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 10,
-      "keyword": "3% 상승 후 -5% 하락",
+      "keyword": "유재석, 민원 현실 비판",
       "state": "n",
       "change": "0"
     }
