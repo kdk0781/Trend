@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-05T04:00:16.027Z",
+  "updatedAt": "2026-12-05T13:12:24.537Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "어머니",
-      "traffic": "5000+"
-    },
-    {
-      "rank": 2,
-      "keyword": "전북특별자치도교육청",
-      "traffic": "200+"
-    },
-    {
-      "rank": 3,
-      "keyword": "이삭토스트",
-      "traffic": "200+"
-    },
-    {
-      "rank": 4,
-      "keyword": "오경미",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "이찬원",
+      "keyword": "chelsea vs liverpool",
       "traffic": "1000+"
     },
     {
-      "rank": 6,
-      "keyword": "보이스 피싱",
+      "rank": 2,
+      "keyword": "เชลซี พบ ลิเวอร์พูล",
       "traffic": "500+"
     },
     {
+      "rank": 3,
+      "keyword": "류효영",
+      "traffic": "100+"
+    },
+    {
+      "rank": 4,
+      "keyword": "로또1253",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 5,
+      "keyword": "첼시 대 리버풀",
+      "traffic": "10000+"
+    },
+    {
+      "rank": 6,
+      "keyword": "xsmb",
+      "traffic": "1000+"
+    },
+    {
       "rank": 7,
-      "keyword": "부산 날씨",
+      "keyword": "백수련",
       "traffic": "100+"
     },
     {
       "rank": 8,
-      "keyword": "로봇",
-      "traffic": "2000+"
+      "keyword": "브래드 갈링하우스",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "삼성바이오로직스",
-      "traffic": "200+"
+      "keyword": "육군사관학교",
+      "traffic": "500+"
     },
     {
       "rank": 10,
-      "keyword": "김병만",
-      "traffic": "500+"
+      "keyword": "김간지",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "누락 한준호 중수청에",
+      "keyword": "사랑이 온다, 이병찬의 발라드",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "언차일드 히키, 6개월 만에 활동 재개!",
-      "state": "s",
-      "change": "0"
+      "keyword": "원태인 지켰다, 에이스 계속된다",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 3,
-      "keyword": "거제 캠핑장 어린이 1명 사망, 2명 부상",
-      "state": "n",
-      "change": "0"
+      "keyword": "기프트 강렬한 웃음과 케미",
+      "state": "+",
+      "change": "5"
     },
     {
       "rank": 4,
-      "keyword": "김도윤♥김서연 4년 열애",
+      "keyword": "마이진",
       "state": "-",
-      "change": "1"
+      "change": "2"
     },
     {
       "rank": 5,
-      "keyword": "극좌극우 사익 연합 문제",
-      "state": "+",
-      "change": "1"
+      "keyword": "로또 1등 16명 16억8143만원",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "박준용 UFC 10승 도전",
-      "state": "n",
-      "change": "0"
+      "keyword": "김수현 좋은 연기 보답 각오",
+      "state": "+",
+      "change": "8"
     },
     {
       "rank": 7,
-      "keyword": "전도연, 韓 최초 여우주연상 후보",
-      "state": "+",
-      "change": "10"
-    },
-    {
-      "rank": 8,
-      "keyword": "결혼 약속 남친 살해 여성 도주",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 9,
-      "keyword": "젠슨 황 성관계 해명",
+      "keyword": "대구시의사회 창립 80주년",
       "state": "-",
       "change": "1"
     },
     {
+      "rank": 8,
+      "keyword": "그것이 알고 싶다",
+      "state": "+",
+      "change": "5"
+    },
+    {
+      "rank": 9,
+      "keyword": "11번가 개인정보 유출",
+      "state": "n",
+      "change": "0"
+    },
+    {
       "rank": 10,
-      "keyword": "유재석, 민원 현실 비판",
+      "keyword": "신의 구슬",
       "state": "n",
       "change": "0"
     }
