@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-05T13:12:24.537Z",
+  "updatedAt": "2026-12-05T21:18:06.542Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "chelsea vs liverpool",
-      "traffic": "1000+"
+      "keyword": "barcelona vs celta",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "เชลซี พบ ลิเวอร์พูล",
-      "traffic": "500+"
+      "keyword": "루크 라일리",
+      "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "류효영",
-      "traffic": "100+"
+      "keyword": "브렌트퍼드 대 맨 시티",
+      "traffic": "1000+"
     },
     {
       "rank": 4,
-      "keyword": "로또1253",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "첼시 대 리버풀",
-      "traffic": "10000+"
-    },
-    {
-      "rank": 6,
-      "keyword": "xsmb",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 7,
-      "keyword": "백수련",
+      "keyword": "ufc fight night",
       "traffic": "100+"
     },
     {
+      "rank": 5,
+      "keyword": "세리에 a",
+      "traffic": "200+"
+    },
+    {
+      "rank": 6,
+      "keyword": "비야레알 대 레알 소시에다드",
+      "traffic": "200+"
+    },
+    {
+      "rank": 7,
+      "keyword": "김훈",
+      "traffic": "200+"
+    },
+    {
       "rank": 8,
-      "keyword": "브래드 갈링하우스",
+      "keyword": "노팅엄 포레스트 대 브라이턴",
       "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "육군사관학교",
-      "traffic": "500+"
+      "keyword": "축구중계",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "김간지",
-      "traffic": "200+"
+      "keyword": "프로시노네 대 인테르",
+      "traffic": "500+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "사랑이 온다, 이병찬의 발라드",
+      "keyword": "신의 구슬",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "원태인 지켰다, 에이스 계속된다",
-      "state": "+",
-      "change": "2"
+      "keyword": "이호재 별세 애도 중",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "기프트 강렬한 웃음과 케미",
+      "keyword": "이병찬, 사랑이 온다 OST 발매",
       "state": "+",
-      "change": "5"
+      "change": "1"
     },
     {
       "rank": 4,
-      "keyword": "마이진",
-      "state": "-",
-      "change": "2"
-    },
-    {
-      "rank": 5,
-      "keyword": "로또 1등 16명 16억8143만원",
+      "keyword": "시간당 100㎜ 폭우",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 6,
-      "keyword": "김수현 좋은 연기 보답 각오",
+      "rank": 5,
+      "keyword": "원태인 삼성 잔류 확정!",
       "state": "+",
-      "change": "8"
-    },
-    {
-      "rank": 7,
-      "keyword": "대구시의사회 창립 80주년",
-      "state": "-",
       "change": "1"
     },
     {
-      "rank": 8,
-      "keyword": "그것이 알고 싶다",
+      "rank": 6,
+      "keyword": "영케이, 첫인상 무서움",
       "state": "+",
-      "change": "5"
+      "change": "2"
+    },
+    {
+      "rank": 7,
+      "keyword": "한준호, 해명에도 불구 고의 아냐?",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 8,
+      "keyword": "김남일·김보민 아들 공개",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 9,
-      "keyword": "11번가 개인정보 유출",
+      "keyword": "188㎝ 강호동 목격담에",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "신의 구슬",
+      "keyword": "AAA 시상식",
       "state": "n",
       "change": "0"
     }
