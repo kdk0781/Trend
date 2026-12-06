@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-05T21:18:06.542Z",
+  "updatedAt": "2026-12-06T02:26:01.645Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "barcelona vs celta",
+      "keyword": "은마아파트",
       "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "루크 라일리",
-      "traffic": "100+"
+      "keyword": "조원태",
+      "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "브렌트퍼드 대 맨 시티",
-      "traffic": "1000+"
+      "keyword": "성과급",
+      "traffic": "2000+"
     },
     {
       "rank": 4,
-      "keyword": "ufc fight night",
-      "traffic": "100+"
+      "keyword": "kf-21 보라매",
+      "traffic": "1000+"
     },
     {
       "rank": 5,
-      "keyword": "세리에 a",
+      "keyword": "뉴잉글랜드 대 콜럼버스 크루",
       "traffic": "200+"
     },
     {
       "rank": 6,
-      "keyword": "비야레알 대 레알 소시에다드",
+      "keyword": "대한민국의 전시작전권 전환",
       "traffic": "200+"
     },
     {
       "rank": 7,
-      "keyword": "김훈",
-      "traffic": "200+"
+      "keyword": "연말정산",
+      "traffic": "1000+"
     },
     {
       "rank": 8,
-      "keyword": "노팅엄 포레스트 대 브라이턴",
-      "traffic": "500+"
+      "keyword": "봉평터널",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "축구중계",
+      "keyword": "별자리",
       "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "프로시노네 대 인테르",
-      "traffic": "500+"
+      "keyword": "축구",
+      "traffic": "1000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "신의 구슬",
+      "keyword": "이호재 배우 별세 85세",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "이호재 별세 애도 중",
-      "state": "s",
+      "keyword": "원태인 4년 195억 계약",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "이병찬, 사랑이 온다 OST 발매",
+      "keyword": "10억 부자 50만명 돌파",
       "state": "+",
-      "change": "1"
+      "change": "3"
     },
     {
       "rank": 4,
-      "keyword": "시간당 100㎜ 폭우",
+      "keyword": "굿파트너2 14.6% 최고 시청률",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "원태인 삼성 잔류 확정!",
+      "keyword": "캄보디아 유인 무죄 판단",
       "state": "+",
-      "change": "1"
+      "change": "4"
     },
     {
       "rank": 6,
-      "keyword": "영케이, 첫인상 무서움",
-      "state": "+",
-      "change": "2"
+      "keyword": "대학생 AI 구독료 지원한다",
+      "state": "-",
+      "change": "3"
     },
     {
       "rank": 7,
-      "keyword": "한준호, 해명에도 불구 고의 아냐?",
-      "state": "s",
+      "keyword": "이재성 교체골 작렬!",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "김남일·김보민 아들 공개",
-      "state": "+",
-      "change": "2"
+      "keyword": "연기대상 팬미팅 개최",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "188㎝ 강호동 목격담에",
+      "keyword": "LGU+, 5G 슬라이싱 실증",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "AAA 시상식",
-      "state": "n",
-      "change": "0"
+      "keyword": "김시우 3R 공동 6위",
+      "state": "-",
+      "change": "6"
     }
   ]
 }
