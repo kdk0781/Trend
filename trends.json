@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-06T10:39:50.427Z",
+  "updatedAt": "2026-12-06T18:51:55.769Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "복면가왕",
-      "traffic": "200+"
-    },
-    {
-      "rank": 2,
-      "keyword": "관저",
-      "traffic": "200+"
-    },
-    {
-      "rank": 3,
-      "keyword": "sbs",
-      "traffic": "200+"
-    },
-    {
-      "rank": 4,
-      "keyword": "상담사",
+      "keyword": "해외축구",
       "traffic": "100+"
     },
     {
-      "rank": 5,
-      "keyword": "원희",
+      "rank": 2,
+      "keyword": "무료중계",
+      "traffic": "100+"
+    },
+    {
+      "rank": 3,
+      "keyword": "spurs vs arsenal",
       "traffic": "500+"
     },
     {
+      "rank": 4,
+      "keyword": "토트넘 대 아스널",
+      "traffic": "20000+"
+    },
+    {
+      "rank": 5,
+      "keyword": "정성호",
+      "traffic": "100+"
+    },
+    {
       "rank": 6,
-      "keyword": "persebaya vs persib bandung",
+      "keyword": "newcastle vs sunderland",
       "traffic": "200+"
     },
     {
       "rank": 7,
-      "keyword": "무기",
-      "traffic": "200+"
-    },
-    {
-      "rank": 8,
-      "keyword": "조세",
+      "keyword": "아틀레틱 대 레알 마드리드",
       "traffic": "10000+"
     },
     {
+      "rank": 8,
+      "keyword": "athletic vs real madrid",
+      "traffic": "2000+"
+    },
+    {
       "rank": 9,
-      "keyword": "더 제너레이션 매치",
-      "traffic": "500+"
+      "keyword": "이다해",
+      "traffic": "2000+"
     },
     {
       "rank": 10,
-      "keyword": "수학",
-      "traffic": "500+"
+      "keyword": "rc 셀타 포르투나 대 마요르카",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "이호재 별세에 추모 물결",
-      "state": "n",
-      "change": "0"
+      "keyword": "신의 구슬",
+      "state": "+",
+      "change": "5"
     },
     {
       "rank": 2,
-      "keyword": "굿파트너 2",
+      "keyword": "강금실, 국보법 폐지 비판",
       "state": "-",
       "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "지예은♥바타, 따뜻한 웨딩 화보",
-      "state": "n",
-      "change": "0"
+      "keyword": "굿파트너 2",
+      "state": "+",
+      "change": "6"
     },
     {
       "rank": 4,
-      "keyword": "김서연과 열애중인 김도윤",
+      "keyword": "기프트 출발 김우빈 반전 변신",
       "state": "+",
-      "change": "1"
+      "change": "8"
     },
     {
       "rank": 5,
-      "keyword": "삼성생명, 신한은행 이기고 공동 1위",
+      "keyword": "박은영 내년 4월 출산 예정",
       "state": "-",
-      "change": "2"
+      "change": "3"
     },
     {
       "rank": 6,
-      "keyword": "기프트, 3.8%로 출발한 김우빈의 변신",
-      "state": "s",
-      "change": "0"
+      "keyword": "사랑이 온다",
+      "state": "+",
+      "change": "72"
     },
     {
       "rank": 7,
-      "keyword": "한준호 경솔한 사과",
-      "state": "-",
-      "change": "5"
+      "keyword": "이정후가 류현진 막아",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "원태인 의리 방어 승리",
-      "state": "+",
-      "change": "2"
+      "keyword": "LG家 장녀 부부 무죄 확정",
+      "state": "-",
+      "change": "4"
     },
     {
       "rank": 9,
-      "keyword": "이만기 이후 한라급 천하장사 김무호 등극",
-      "state": "n",
-      "change": "0"
+      "keyword": "리센느와 투어스, 훈훈한 재회와 음악",
+      "state": "+",
+      "change": "28"
     },
     {
       "rank": 10,
-      "keyword": "GS건설, 수주 1.6조 최대",
-      "state": "n",
-      "change": "0"
+      "keyword": "음문석 공개 프러포즈",
+      "state": "-",
+      "change": "5"
     }
   ]
 }
