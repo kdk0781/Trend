@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-07T09:03:09.077Z",
+  "updatedAt": "2026-12-07T22:44:37.775Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "입원",
-      "traffic": "100+"
-    },
-    {
-      "rank": 2,
-      "keyword": "한다 감",
-      "traffic": "5000+"
-    },
-    {
-      "rank": 3,
-      "keyword": "깔깔마녀",
-      "traffic": "100+"
-    },
-    {
-      "rank": 4,
-      "keyword": "철도",
+      "keyword": "weather",
       "traffic": "2000+"
     },
     {
-      "rank": 5,
-      "keyword": "다키가와 크리스텔",
-      "traffic": "200+"
-    },
-    {
-      "rank": 6,
-      "keyword": "동두천 옛 성병관리소",
-      "traffic": "200+"
-    },
-    {
-      "rank": 7,
-      "keyword": "배두나",
+      "rank": 2,
+      "keyword": "погода",
       "traffic": "500+"
     },
     {
+      "rank": 3,
+      "keyword": "天气",
+      "traffic": "500+"
+    },
+    {
+      "rank": 4,
+      "keyword": "파운드리",
+      "traffic": "200+"
+    },
+    {
+      "rank": 5,
+      "keyword": "이스코",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 6,
+      "keyword": "홈플러스",
+      "traffic": "100+"
+    },
+    {
+      "rank": 7,
+      "keyword": "신인감독 김연경 2",
+      "traffic": "200+"
+    },
+    {
       "rank": 8,
-      "keyword": "베스트셀러",
+      "keyword": "조국",
       "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "박건우",
-      "traffic": "200+"
+      "keyword": "seoul weather",
+      "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "모두 의 ai",
-      "traffic": "200+"
+      "keyword": "주차",
+      "traffic": "500+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "FC서울 K리그1 수상",
+      "keyword": "테슬라·스페이스X 합병 무산",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "한성숙 총리, 우주산업 간담회 참석",
+      "keyword": "가능한 사랑 골든글로브 4개 후보",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "KIA 김태군 3년 계약",
-      "state": "n",
+      "keyword": "한준호 학력·이력 논란 으로 바꿀 수 있습니다.",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "장동혁, 이기인 단식 만남",
-      "state": "+",
-      "change": "4"
+      "keyword": "김민석 정청래와 회동",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "코스피 0.3% 하락 마감",
-      "state": "-",
-      "change": "2"
+      "keyword": "이호재 별세 애도해요",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 6,
       "keyword": "신의 구슬",
-      "state": "-",
+      "state": "+",
       "change": "2"
     },
     {
       "rank": 7,
-      "keyword": "LG엔솔 7곳 생산 재개",
-      "state": "-",
-      "change": "2"
+      "keyword": "혈흔 남친 살해한 30대녀",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "토르 헴스워스 기상캐스터 출격",
-      "state": "-",
-      "change": "2"
+      "keyword": "정비 이사비용 총 51억",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "하이커 스테이션 방문한 이재명",
-      "state": "-",
-      "change": "2"
+      "keyword": "이강인 기술 기대 이하",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "김우빈의 기프트 연기 변신",
-      "state": "+",
-      "change": "5"
+      "keyword": "노래 15살 지시",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
