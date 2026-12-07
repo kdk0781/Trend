@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-06T18:51:55.769Z",
+  "updatedAt": "2026-12-07T00:48:48.595Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "해외축구",
+      "keyword": "최저임금",
       "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "무료중계",
-      "traffic": "100+"
-    },
-    {
-      "rank": 3,
-      "keyword": "spurs vs arsenal",
+      "keyword": "경제학자",
       "traffic": "500+"
     },
     {
-      "rank": 4,
-      "keyword": "토트넘 대 아스널",
-      "traffic": "20000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "정성호",
+      "rank": 3,
+      "keyword": "청룡영화상 남우주연상",
       "traffic": "100+"
     },
     {
+      "rank": 4,
+      "keyword": "피클ai",
+      "traffic": "200+"
+    },
+    {
+      "rank": 5,
+      "keyword": "반려견",
+      "traffic": "1000+"
+    },
+    {
       "rank": 6,
-      "keyword": "newcastle vs sunderland",
+      "keyword": "열린음악회",
       "traffic": "200+"
     },
     {
       "rank": 7,
-      "keyword": "아틀레틱 대 레알 마드리드",
-      "traffic": "10000+"
+      "keyword": "영화",
+      "traffic": "1000+"
     },
     {
       "rank": 8,
-      "keyword": "athletic vs real madrid",
+      "keyword": "국민연금공단",
       "traffic": "2000+"
     },
     {
       "rank": 9,
-      "keyword": "이다해",
-      "traffic": "2000+"
+      "keyword": "10억",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "rc 셀타 포르투나 대 마요르카",
+      "keyword": "네타냐후",
       "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "신의 구슬",
+      "keyword": "수출의 탑 수상",
       "state": "+",
-      "change": "5"
+      "change": "3"
     },
     {
       "rank": 2,
-      "keyword": "강금실, 국보법 폐지 비판",
-      "state": "-",
+      "keyword": "이강인 2호 도움 베티스와 난타전 패배",
+      "state": "+",
       "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "굿파트너 2",
-      "state": "+",
-      "change": "6"
+      "keyword": "박진영 10억 기부",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "기프트 출발 김우빈 반전 변신",
-      "state": "+",
-      "change": "8"
+      "keyword": "신의 구슬",
+      "state": "-",
+      "change": "3"
     },
     {
       "rank": 5,
-      "keyword": "박은영 내년 4월 출산 예정",
+      "keyword": "이호재 별세 애도 물결",
       "state": "-",
       "change": "3"
     },
     {
       "rank": 6,
-      "keyword": "사랑이 온다",
+      "keyword": "지지율 35.3% 국힘",
       "state": "+",
-      "change": "72"
+      "change": "5"
     },
     {
       "rank": 7,
-      "keyword": "이정후가 류현진 막아",
+      "keyword": "김영찬 이사장, 행복 나눔!",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "LG家 장녀 부부 무죄 확정",
+      "keyword": "황민현 에이스팩토리와 전속계약",
       "state": "-",
-      "change": "4"
+      "change": "5"
     },
     {
       "rank": 9,
-      "keyword": "리센느와 투어스, 훈훈한 재회와 음악",
-      "state": "+",
-      "change": "28"
+      "keyword": "장동혁 최고위 참석",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "음문석 공개 프러포즈",
-      "state": "-",
-      "change": "5"
+      "keyword": "코스피 1%대 출발",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
