@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-07T00:48:48.595Z",
+  "updatedAt": "2026-12-07T09:03:09.077Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "최저임금",
+      "keyword": "입원",
       "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "경제학자",
-      "traffic": "500+"
+      "keyword": "한다 감",
+      "traffic": "5000+"
     },
     {
       "rank": 3,
-      "keyword": "청룡영화상 남우주연상",
+      "keyword": "깔깔마녀",
       "traffic": "100+"
     },
     {
       "rank": 4,
-      "keyword": "피클ai",
-      "traffic": "200+"
+      "keyword": "철도",
+      "traffic": "2000+"
     },
     {
       "rank": 5,
-      "keyword": "반려견",
-      "traffic": "1000+"
+      "keyword": "다키가와 크리스텔",
+      "traffic": "200+"
     },
     {
       "rank": 6,
-      "keyword": "열린음악회",
+      "keyword": "동두천 옛 성병관리소",
       "traffic": "200+"
     },
     {
       "rank": 7,
-      "keyword": "영화",
-      "traffic": "1000+"
+      "keyword": "배두나",
+      "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "국민연금공단",
-      "traffic": "2000+"
+      "keyword": "베스트셀러",
+      "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "10억",
+      "keyword": "박건우",
       "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "네타냐후",
+      "keyword": "모두 의 ai",
       "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "수출의 탑 수상",
-      "state": "+",
-      "change": "3"
+      "keyword": "FC서울 K리그1 수상",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "이강인 2호 도움 베티스와 난타전 패배",
-      "state": "+",
-      "change": "1"
+      "keyword": "한성숙 총리, 우주산업 간담회 참석",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "박진영 10억 기부",
+      "keyword": "KIA 김태군 3년 계약",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "신의 구슬",
-      "state": "-",
-      "change": "3"
+      "keyword": "장동혁, 이기인 단식 만남",
+      "state": "+",
+      "change": "4"
     },
     {
       "rank": 5,
-      "keyword": "이호재 별세 애도 물결",
+      "keyword": "코스피 0.3% 하락 마감",
       "state": "-",
-      "change": "3"
+      "change": "2"
     },
     {
       "rank": 6,
-      "keyword": "지지율 35.3% 국힘",
-      "state": "+",
-      "change": "5"
+      "keyword": "신의 구슬",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 7,
-      "keyword": "김영찬 이사장, 행복 나눔!",
-      "state": "n",
-      "change": "0"
+      "keyword": "LG엔솔 7곳 생산 재개",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 8,
-      "keyword": "황민현 에이스팩토리와 전속계약",
+      "keyword": "토르 헴스워스 기상캐스터 출격",
       "state": "-",
-      "change": "5"
+      "change": "2"
     },
     {
       "rank": 9,
-      "keyword": "장동혁 최고위 참석",
-      "state": "n",
-      "change": "0"
+      "keyword": "하이커 스테이션 방문한 이재명",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 10,
-      "keyword": "코스피 1%대 출발",
-      "state": "n",
-      "change": "0"
+      "keyword": "김우빈의 기프트 연기 변신",
+      "state": "+",
+      "change": "5"
     }
   ]
 }
