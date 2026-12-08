@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-08T07:53:13.819Z",
+  "updatedAt": "2026-12-08T19:55:38.166Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "보증금",
-      "traffic": "200+"
+      "keyword": "이동경",
+      "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "스텔스기",
-      "traffic": "100+"
+      "keyword": "비야레알 대 sabah",
+      "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "골든글러브",
-      "traffic": "100+"
+      "keyword": "al-gharafa vs al-nassr",
+      "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "미스터트롯4",
-      "traffic": "500+"
+      "keyword": "fomc",
+      "traffic": "200+"
     },
     {
       "rank": 5,
-      "keyword": "개인택시",
-      "traffic": "2000+"
+      "keyword": "닥터둠",
+      "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "정년",
-      "traffic": "10000+"
+      "keyword": "알가라파 대 알나스르",
+      "traffic": "500+"
     },
     {
       "rank": 7,
-      "keyword": "파산",
+      "keyword": "항공",
       "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "수익률",
-      "traffic": "200+"
+      "keyword": "교통",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "수갑",
-      "traffic": "100+"
+      "keyword": "장현성",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "판결",
-      "traffic": "2000+"
+      "keyword": "기내식",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "조희대 대법원장 공개변론 참석",
+      "keyword": "조희대 탄핵안 이번 주 처리",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "뉴진스 해린 혜인 2인조 컴백",
+      "keyword": "장현성♥양희정 이혼 위기 고백",
+      "state": "+",
+      "change": "4"
+    },
+    {
+      "rank": 3,
+      "keyword": "빅토리아 28점 IBK기업은행 흥국생명 격파",
+      "state": "+",
+      "change": "1"
+    },
+    {
+      "rank": 4,
+      "keyword": "AI 안경 체험기",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 3,
-      "keyword": "NHN페이코 개인정보 유출",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 4,
-      "keyword": "한성숙 총리, 국가통계위 참석",
-      "state": "s",
-      "change": "0"
-    },
-    {
       "rank": 5,
-      "keyword": "이동 중인 한준호 후보자",
+      "keyword": "케빈 파이기 한국 방문",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "강신철 장관 활동",
-      "state": "+",
-      "change": "9"
-    },
-    {
-      "rank": 7,
-      "keyword": "코스피 코스닥도 상승",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 8,
-      "keyword": "학교 주변 점검하는 교육감과 청장",
+      "keyword": "한준호",
       "state": "-",
       "change": "2"
     },
     {
-      "rank": 9,
-      "keyword": "이정규 감독, 11월 감독상 수상",
+      "rank": 7,
+      "keyword": "개인정보 유출 사건",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 10,
-      "keyword": "빌스택스 대마 구매 혐의 인정",
-      "state": "n",
+      "rank": 8,
+      "keyword": "유재석 스님, 해선 안 될 질문",
+      "state": "s",
       "change": "0"
+    },
+    {
+      "rank": 9,
+      "keyword": "촉법소년 연령 13세 하향",
+      "state": "-",
+      "change": "2"
+    },
+    {
+      "rank": 10,
+      "keyword": "엑소 카이 길거리 캐스팅 당해",
+      "state": "-",
+      "change": "1"
     }
   ]
 }
