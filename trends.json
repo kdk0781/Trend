@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-07T22:44:37.775Z",
+  "updatedAt": "2026-12-08T07:53:13.819Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "weather",
-      "traffic": "2000+"
+      "keyword": "보증금",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "погода",
-      "traffic": "500+"
+      "keyword": "스텔스기",
+      "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "天气",
-      "traffic": "500+"
+      "keyword": "골든글러브",
+      "traffic": "100+"
     },
     {
       "rank": 4,
-      "keyword": "파운드리",
-      "traffic": "200+"
+      "keyword": "미스터트롯4",
+      "traffic": "500+"
     },
     {
       "rank": 5,
-      "keyword": "이스코",
-      "traffic": "1000+"
+      "keyword": "개인택시",
+      "traffic": "2000+"
     },
     {
       "rank": 6,
-      "keyword": "홈플러스",
-      "traffic": "100+"
+      "keyword": "정년",
+      "traffic": "10000+"
     },
     {
       "rank": 7,
-      "keyword": "신인감독 김연경 2",
-      "traffic": "200+"
+      "keyword": "파산",
+      "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "조국",
-      "traffic": "100+"
+      "keyword": "수익률",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "seoul weather",
+      "keyword": "수갑",
       "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "주차",
-      "traffic": "500+"
+      "keyword": "판결",
+      "traffic": "2000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "테슬라·스페이스X 합병 무산",
+      "keyword": "조희대 대법원장 공개변론 참석",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "가능한 사랑 골든글로브 4개 후보",
+      "keyword": "뉴진스 해린 혜인 2인조 컴백",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "한준호 학력·이력 논란 으로 바꿀 수 있습니다.",
+      "keyword": "NHN페이코 개인정보 유출",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "김민석 정청래와 회동",
+      "keyword": "한성숙 총리, 국가통계위 참석",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "이호재 별세 애도해요",
+      "keyword": "이동 중인 한준호 후보자",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "신의 구슬",
+      "keyword": "강신철 장관 활동",
       "state": "+",
-      "change": "2"
+      "change": "9"
     },
     {
       "rank": 7,
-      "keyword": "혈흔 남친 살해한 30대녀",
-      "state": "n",
-      "change": "0"
+      "keyword": "코스피 코스닥도 상승",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 8,
-      "keyword": "정비 이사비용 총 51억",
-      "state": "n",
-      "change": "0"
+      "keyword": "학교 주변 점검하는 교육감과 청장",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 9,
-      "keyword": "이강인 기술 기대 이하",
+      "keyword": "이정규 감독, 11월 감독상 수상",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "노래 15살 지시",
+      "keyword": "빌스택스 대마 구매 혐의 인정",
       "state": "n",
       "change": "0"
     }
