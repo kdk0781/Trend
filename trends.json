@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-08T19:55:38.166Z",
+  "updatedAt": "2026-12-09T04:28:32.106Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "이동경",
-      "traffic": "100+"
+      "keyword": "박수홍",
+      "traffic": "2000+"
     },
     {
       "rank": 2,
-      "keyword": "비야레알 대 sabah",
-      "traffic": "200+"
+      "keyword": "고우석",
+      "traffic": "1000+"
     },
     {
       "rank": 3,
-      "keyword": "al-gharafa vs al-nassr",
-      "traffic": "200+"
+      "keyword": "kf-21 보라매",
+      "traffic": "1000+"
     },
     {
       "rank": 4,
-      "keyword": "fomc",
+      "keyword": "몸무게",
       "traffic": "200+"
     },
     {
       "rank": 5,
-      "keyword": "닥터둠",
-      "traffic": "100+"
+      "keyword": "베스티",
+      "traffic": "200+"
     },
     {
       "rank": 6,
-      "keyword": "알가라파 대 알나스르",
-      "traffic": "500+"
+      "keyword": "주식",
+      "traffic": "2000+"
     },
     {
       "rank": 7,
-      "keyword": "항공",
-      "traffic": "500+"
+      "keyword": "australia vs new zealand",
+      "traffic": "200+"
     },
     {
       "rank": 8,
-      "keyword": "교통",
-      "traffic": "500+"
+      "keyword": "lg cns",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "장현성",
-      "traffic": "200+"
+      "keyword": "lng선",
+      "traffic": "1000+"
     },
     {
       "rank": 10,
-      "keyword": "기내식",
-      "traffic": "200+"
+      "keyword": "강민호",
+      "traffic": "2000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "조희대 탄핵안 이번 주 처리",
+      "keyword": "조희대 대법원장 탄핵안 제출",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "장현성♥양희정 이혼 위기 고백",
-      "state": "+",
-      "change": "4"
-    },
-    {
-      "rank": 3,
-      "keyword": "빅토리아 28점 IBK기업은행 흥국생명 격파",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 4,
-      "keyword": "AI 안경 체험기",
+      "keyword": "장동혁 사관학교 폐지 반대",
       "state": "n",
       "change": "0"
     },
     {
+      "rank": 3,
+      "keyword": "가족계획 시즌2 출연하는",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 4,
+      "keyword": "박소연 기상캐스터",
+      "state": "s",
+      "change": "0"
+    },
+    {
       "rank": 5,
-      "keyword": "케빈 파이기 한국 방문",
+      "keyword": "철도노조 10일 파업 예고",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "한준호",
-      "state": "-",
-      "change": "2"
-    },
-    {
-      "rank": 7,
-      "keyword": "개인정보 유출 사건",
+      "keyword": "한화 강인권 장종훈 새 코치진 발탁!",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 8,
-      "keyword": "유재석 스님, 해선 안 될 질문",
+      "rank": 7,
+      "keyword": "먹는 임신중지약 허가",
       "state": "s",
       "change": "0"
     },
     {
+      "rank": 8,
+      "keyword": "찬희, 1월 11일 입대",
+      "state": "n",
+      "change": "0"
+    },
+    {
       "rank": 9,
-      "keyword": "촉법소년 연령 13세 하향",
-      "state": "-",
-      "change": "2"
+      "keyword": "감사원 선거 브리핑",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "엑소 카이 길거리 캐스팅 당해",
+      "keyword": "하현승, 부산고에 기증",
       "state": "-",
-      "change": "1"
+      "change": "4"
     }
   ]
 }
