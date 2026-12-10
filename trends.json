@@ -1,116 +1,116 @@
 {
-  "updatedAt": "2026-12-09T18:15:59.128Z",
+  "updatedAt": "2026-12-10T07:39:24.558Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "미국 금리",
+      "keyword": "롯데온",
       "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "강정안",
-      "traffic": "2000+"
+      "keyword": "용혜인",
+      "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "김사경",
-      "traffic": "200+"
-    },
-    {
-      "rank": 4,
-      "keyword": "한국어린이집총연합회",
-      "traffic": "100+"
-    },
-    {
-      "rank": 5,
-      "keyword": "보안",
+      "keyword": "방사선사",
       "traffic": "1000+"
     },
     {
-      "rank": 6,
-      "keyword": "김승혜",
+      "rank": 4,
+      "keyword": "이경원",
+      "traffic": "200+"
+    },
+    {
+      "rank": 5,
+      "keyword": "사모펀드",
       "traffic": "100+"
     },
     {
+      "rank": 6,
+      "keyword": "더 시즌즈",
+      "traffic": "200+"
+    },
+    {
       "rank": 7,
-      "keyword": "암호학",
+      "keyword": "듄: 파트 3",
       "traffic": "200+"
     },
     {
       "rank": 8,
-      "keyword": "오윤아",
-      "traffic": "2000+"
+      "keyword": "차량 화재",
+      "traffic": "10000+"
     },
     {
       "rank": 9,
-      "keyword": "조승우",
+      "keyword": "한국장기조직기증원",
       "traffic": "500+"
     },
     {
       "rank": 10,
-      "keyword": "기소",
-      "traffic": "500+"
+      "keyword": "기아",
+      "traffic": "5000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "뷔, 日 SNS서 K팝 솔로 위엄 인정",
+      "keyword": "국회 앞 차량 화재",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "조희대 탄핵 중단 촉구",
-      "state": "s",
-      "change": "0"
+      "keyword": "축사하는 김민석 대표",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "철도 노사 합의로 총파업 유보",
-      "state": "s",
+      "keyword": "구자욱 SSG 랜더스",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "전도연, 여성영화인상 수상",
+      "keyword": "이재명 대통령 기념사",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "이랜드 광주 1차전 무승부",
-      "state": "n",
-      "change": "0"
+      "keyword": "박상용 징계위 출석",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 6,
-      "keyword": "장신영 아들 중앙대 동국대 합격",
-      "state": "s",
-      "change": "0"
+      "keyword": "한-체 원전 협력식",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 7,
-      "keyword": "LG엔솔 공장 15곳 재가동",
+      "keyword": "강기둥 쌍둥이 아빠 탄생!",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "靑 한준호 청문회서",
+      "keyword": "2026 한국협의 결과브리핑",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "권경애, 유족에 9000만원 지급",
-      "state": "s",
+      "keyword": "고객 개인정보 유출",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "히로시마 치과 총격 2명 사망",
-      "state": "s",
+      "keyword": "수능 영어 1등급 비율 증가",
+      "state": "n",
       "change": "0"
     }
   ]
