@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-10T07:39:24.558Z",
+  "updatedAt": "2026-12-11T00:39:13.919Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "롯데온",
-      "traffic": "200+"
-    },
-    {
-      "rank": 2,
-      "keyword": "용혜인",
+      "keyword": "대관령",
       "traffic": "100+"
     },
     {
+      "rank": 2,
+      "keyword": "위례신도시",
+      "traffic": "200+"
+    },
+    {
       "rank": 3,
-      "keyword": "방사선사",
-      "traffic": "1000+"
+      "keyword": "엔스케일",
+      "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "이경원",
+      "keyword": "오늘 날씨",
       "traffic": "200+"
     },
     {
       "rank": 5,
-      "keyword": "사모펀드",
-      "traffic": "100+"
+      "keyword": "코요태",
+      "traffic": "1000+"
     },
     {
       "rank": 6,
-      "keyword": "더 시즌즈",
-      "traffic": "200+"
+      "keyword": "삼성 갤럭시 z 시리즈",
+      "traffic": "100+"
     },
     {
       "rank": 7,
-      "keyword": "듄: 파트 3",
-      "traffic": "200+"
+      "keyword": "철도",
+      "traffic": "1000+"
     },
     {
       "rank": 8,
-      "keyword": "차량 화재",
-      "traffic": "10000+"
+      "keyword": "백화점",
+      "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "한국장기조직기증원",
-      "traffic": "500+"
+      "keyword": "europa league",
+      "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "기아",
-      "traffic": "5000+"
+      "keyword": "나스닥 100",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "국회 앞 차량 화재",
+      "keyword": "한준호, 이재명 정부에 사퇴하라!",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "축사하는 김민석 대표",
-      "state": "+",
-      "change": "1"
+      "keyword": "이재용 장남 UAE 파병 자원",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "구자욱 SSG 랜더스",
-      "state": "n",
+      "keyword": "조희대 탄핵 후 우려돼",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "이재명 대통령 기념사",
+      "keyword": "양현준 셀틱 역전승 이끈 활약",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "박상용 징계위 출석",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 6,
-      "keyword": "한-체 원전 협력식",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 7,
-      "keyword": "강기둥 쌍둥이 아빠 탄생!",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 8,
-      "keyword": "2026 한국협의 결과브리핑",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 9,
-      "keyword": "고객 개인정보 유출",
+      "keyword": "지드래곤 논의 사실무근",
       "state": "n",
       "change": "0"
     },
     {
+      "rank": 6,
+      "keyword": "출근하는 김상환 헌재소장",
+      "state": "+",
+      "change": "1"
+    },
+    {
+      "rank": 7,
+      "keyword": "뉴욕증시 AI 불안 급락",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 8,
+      "keyword": "안세영 아침 식사 비결",
+      "state": "-",
+      "change": "1"
+    },
+    {
+      "rank": 9,
+      "keyword": "아이유 게시물 삭제 사건",
+      "state": "-",
+      "change": "4"
+    },
+    {
       "rank": 10,
-      "keyword": "수능 영어 1등급 비율 증가",
+      "keyword": "육군 야산서 숨진 채 발견",
       "state": "n",
       "change": "0"
     }
