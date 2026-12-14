@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-14T01:56:59.882Z",
+  "updatedAt": "2026-12-14T16:49:38.671Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "리그 오브 레전드",
-      "traffic": "500+"
+      "keyword": "여주시",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "한국고속철도",
+      "keyword": "12·3 내란",
       "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "신호등",
-      "traffic": "200+"
+      "keyword": "기예르모 에레디 아",
+      "traffic": "1000+"
     },
     {
       "rank": 4,
-      "keyword": "해군사관학교",
-      "traffic": "500+"
+      "keyword": "kbs",
+      "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "상속세",
-      "traffic": "500+"
+      "keyword": "알렉시스 디아즈",
+      "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "샌안토니오 대 la 클리퍼스",
-      "traffic": "1000+"
+      "keyword": "조현아",
+      "traffic": "100+"
     },
     {
       "rank": 7,
-      "keyword": "피클",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 8,
-      "keyword": "골드뱅킹",
+      "keyword": "우리들의 발라드2",
       "traffic": "500+"
     },
     {
+      "rank": 8,
+      "keyword": "경상북도교육청",
+      "traffic": "100+"
+    },
+    {
       "rank": 9,
-      "keyword": "유담",
+      "keyword": "군대",
       "traffic": "500+"
     },
     {
       "rank": 10,
-      "keyword": "박기량",
+      "keyword": "뉴스",
       "traffic": "2000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "행안위 한준호 청문보고서 채택",
-      "state": "n",
+      "keyword": "우리들의 발라드2",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "장동혁 대표 최고위 참석",
-      "state": "-",
-      "change": "1"
+      "keyword": "사다리차 1호선 재개",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "범죄도시5 2027년 개봉",
+      "keyword": "조희대 탄핵 사건",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 4,
+      "keyword": "김종현 이현주 열애 인정",
       "state": "+",
       "change": "1"
     },
     {
-      "rank": 4,
-      "keyword": "LG전자 피지컬 AI 인증 획득",
-      "state": "n",
-      "change": "0"
-    },
-    {
       "rank": 5,
-      "keyword": "김민수 레인저스 리그컵 우승",
-      "state": "n",
-      "change": "0"
+      "keyword": "모두의 AI 행사",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 6,
-      "keyword": "유승민 딸 교수 청탁 의혹",
+      "keyword": "효연, 결국 눈물? 계약결혼 부부 이별",
       "state": "-",
-      "change": "3"
+      "change": "2"
     },
     {
       "rank": 7,
-      "keyword": "코스피 5100선 복귀",
+      "keyword": "배성재 김다영 득남",
       "state": "-",
       "change": "1"
     },
     {
       "rank": 8,
-      "keyword": "출근하는 김상환 헌법재판소장",
-      "state": "s",
-      "change": "0"
+      "keyword": "폭언 대표 직무정지",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 9,
-      "keyword": "권승호 결혼 37년차 일기장 훔침",
-      "state": "+",
-      "change": "3"
+      "keyword": "마레이 LG 3연승 질주",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 10,
-      "keyword": "렉서스 전기 SUV RZ 500E 출시",
-      "state": "s",
-      "change": "0"
+      "keyword": "한준호 임명 강행",
+      "state": "+",
+      "change": "11"
     }
   ]
 }
