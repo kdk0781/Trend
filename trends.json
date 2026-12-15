@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-14T16:49:38.671Z",
+  "updatedAt": "2026-12-15T13:03:28.017Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "여주시",
-      "traffic": "200+"
+      "keyword": "내일 날씨",
+      "traffic": "100000+"
     },
     {
       "rank": 2,
-      "keyword": "12·3 내란",
-      "traffic": "200+"
+      "keyword": "강제 징수",
+      "traffic": "500+"
     },
     {
       "rank": 3,
-      "keyword": "기예르모 에레디 아",
-      "traffic": "1000+"
+      "keyword": "공유",
+      "traffic": "100+"
     },
     {
       "rank": 4,
-      "keyword": "kbs",
-      "traffic": "100+"
+      "keyword": "weather tomorrow",
+      "traffic": "5000+"
     },
     {
       "rank": 5,
-      "keyword": "알렉시스 디아즈",
-      "traffic": "100+"
+      "keyword": "cuaca besok",
+      "traffic": "500+"
     },
     {
       "rank": 6,
-      "keyword": "조현아",
-      "traffic": "100+"
+      "keyword": "thời tiết ngày mai",
+      "traffic": "2000+"
     },
     {
       "rank": 7,
-      "keyword": "우리들의 발라드2",
+      "keyword": "xsmb",
       "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "경상북도교육청",
-      "traffic": "100+"
+      "keyword": "장유빈",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "군대",
-      "traffic": "500+"
+      "keyword": "카이 하베르츠",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "뉴스",
-      "traffic": "2000+"
+      "keyword": "서장훈의 이웃집 백만장자",
+      "traffic": "1000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "우리들의 발라드2",
+      "keyword": "70대 여성 조사",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "사다리차 1호선 재개",
-      "state": "s",
+      "keyword": "문경은 감독의 활약",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "조희대 탄핵 사건",
+      "keyword": "우리들의 발라드2",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "김종현 이현주 열애 인정",
-      "state": "+",
-      "change": "1"
+      "keyword": "나영희 오늘 모친상 슬픔",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "모두의 AI 행사",
-      "state": "-",
+      "keyword": "한준호, 한파 대응 점검 행보",
+      "state": "+",
       "change": "1"
     },
     {
       "rank": 6,
-      "keyword": "효연, 결국 눈물? 계약결혼 부부 이별",
-      "state": "-",
-      "change": "2"
+      "keyword": "계약결혼 생활 시작",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "배성재 김다영 득남",
-      "state": "-",
-      "change": "1"
+      "keyword": "욕망의 덫",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "폭언 대표 직무정지",
-      "state": "+",
-      "change": "1"
+      "keyword": "소노 동아시아슈퍼리그 플레이오프",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "마레이 LG 3연승 질주",
-      "state": "-",
-      "change": "2"
+      "keyword": "전국 강원산지 폭설",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "한준호 임명 강행",
-      "state": "+",
-      "change": "11"
+      "keyword": "이혜영과 진실공방 전",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
