@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-16T06:28:12.204Z",
+  "updatedAt": "2026-12-16T17:28:17.316Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "금",
-      "traffic": "2000+"
+      "keyword": "fifa 인터컨티넨털컵",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "직원",
+      "keyword": "psg vs mamelodi sundowns",
       "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "이은애",
-      "traffic": "1000+"
+      "keyword": "알파이하 대 알나스르",
+      "traffic": "500+"
     },
     {
       "rank": 4,
-      "keyword": "변호사",
-      "traffic": "200+"
+      "keyword": "에어부산",
+      "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "두산 베어스",
-      "traffic": "200+"
+      "keyword": "psg 대 마멜로디 선다운즈",
+      "traffic": "2000+"
     },
     {
       "rank": 6,
-      "keyword": "평택시",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 7,
-      "keyword": "임영웅",
+      "keyword": "근로장려금",
       "traffic": "200+"
     },
     {
+      "rank": 7,
+      "keyword": "양현종",
+      "traffic": "100+"
+    },
+    {
       "rank": 8,
-      "keyword": "최동원",
+      "keyword": "진중권",
       "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "노희경",
-      "traffic": "200+"
+      "keyword": "대학",
+      "traffic": "1000+"
     },
     {
       "rank": 10,
-      "keyword": "랜섬웨어",
-      "traffic": "100+"
+      "keyword": "비야디",
+      "traffic": "500+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "조정식 의장 서울함 방문",
-      "state": "n",
+      "keyword": "삼성 지분 15% 요구가 사실 아니다",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "올해 관람객 2000만 돌파",
-      "state": "n",
+      "keyword": "정청래 조희대 탄핵 필요",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "어벤져스 둠스데이 오늘 개봉",
-      "state": "-",
-      "change": "1"
+      "keyword": "MC몽 내년 1월 결혼",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "임원 연봉 동결",
-      "state": "-",
-      "change": "3"
+      "keyword": "LCK 어워즈 10글자",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "쿠팡 전현직 대표 무죄",
-      "state": "-",
-      "change": "1"
+      "keyword": "공공기관 지방 이전 계획 발표",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "KIA 신인 역량 교육",
+      "keyword": "정관장 흥국생명 2연승",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "미중 정상, 한반도 문제 논의",
+      "keyword": "40억 채무 갈등",
       "state": "-",
-      "change": "2"
+      "change": "4"
     },
     {
       "rank": 8,
-      "keyword": "서대문구 화재 7명 부상",
-      "state": "n",
-      "change": "0"
+      "keyword": "강태선 서울시체육회장 재선 성공",
+      "state": "+",
+      "change": "5"
     },
     {
       "rank": 9,
-      "keyword": "하정우 차정원 결혼식 이야기",
+      "keyword": "아시아나 고별 비행",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "통합 대한항공 운항증명 승인",
+      "keyword": "박상용 헌법소원",
       "state": "-",
-      "change": "2"
+      "change": "3"
     }
   ]
 }
