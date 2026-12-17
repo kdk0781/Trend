@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-17T03:26:18.899Z",
+  "updatedAt": "2026-12-17T10:15:52.515Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "남편",
-      "traffic": "5000+"
-    },
-    {
-      "rank": 2,
-      "keyword": "김",
+      "keyword": "india national cricket team vs sri lanka national cricket team",
       "traffic": "500+"
     },
     {
+      "rank": 2,
+      "keyword": "ตรวจหวย",
+      "traffic": "1000+"
+    },
+    {
       "rank": 3,
-      "keyword": "건설업",
-      "traffic": "200+"
+      "keyword": "005930",
+      "traffic": "1000+"
     },
     {
       "rank": 4,
-      "keyword": "보스턴다이내믹스",
+      "keyword": "앤트로픽",
       "traffic": "200+"
     },
     {
       "rank": 5,
-      "keyword": "안랩",
+      "keyword": "창",
       "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "패스 오브 엑자일 2",
+      "keyword": "주식시장",
       "traffic": "200+"
     },
     {
       "rank": 7,
-      "keyword": "대동",
-      "traffic": "500+"
-    },
-    {
-      "rank": 8,
-      "keyword": "공공기관 지방이전",
+      "keyword": "2030 년 fifa 월드컵",
       "traffic": "1000+"
     },
     {
+      "rank": 8,
+      "keyword": "김지민",
+      "traffic": "200+"
+    },
+    {
       "rank": 9,
-      "keyword": "펄어비스",
+      "keyword": "노원구",
       "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "텍사스",
-      "traffic": "100+"
+      "keyword": "종정",
+      "traffic": "2000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "통합 대한항공 출범 시작",
+      "keyword": "평택 위험물 창고 붕괴",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "한준호 장관 이동 중",
+      "keyword": "어벤져스 둠스데이 2일 100만 돌파",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "한은 지방 이전 반대 확산",
+      "keyword": "구마유시 이민형 인기상 수상",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "조작기소 특검법 헌법소원",
+      "keyword": "이소영 장관, 중기부 창업 지도 만든다",
+      "state": "+",
+      "change": "2"
+    },
+    {
+      "rank": 5,
+      "keyword": "인천석화 지분 50% 매각",
+      "state": "+",
+      "change": "2"
+    },
+    {
+      "rank": 6,
+      "keyword": "목포 여고생 하루 만에 발견",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 5,
-      "keyword": "조희대 탄핵 기각 가능성",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 6,
-      "keyword": "이하늘 정재용, DOC 새 출발",
-      "state": "+",
-      "change": "5"
-    },
-    {
       "rank": 7,
-      "keyword": "원전 공론화 결과 발표",
+      "keyword": "엔씨, 리워드 플랫폼 인수",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "삼성 후라도·디아즈 재계약!",
+      "keyword": "페이커, E스포츠 대상 수상",
       "state": "+",
-      "change": "1"
+      "change": "2"
     },
     {
       "rank": 9,
-      "keyword": "1030 청년정책단 세미나",
-      "state": "n",
-      "change": "0"
+      "keyword": "현대차·기아, 광주 자율주행 실증 200대 투입",
+      "state": "-",
+      "change": "6"
     },
     {
       "rank": 10,
-      "keyword": "동남권 협력 간담회",
-      "state": "s",
-      "change": "0"
+      "keyword": "레드카펫 위 스타들",
+      "state": "-",
+      "change": "2"
     }
   ]
 }
