@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-17T16:38:57.576Z",
+  "updatedAt": "2026-12-17T20:45:49.915Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "설운도",
-      "traffic": "10000+"
+      "keyword": "플리트우드 대 에버턴",
+      "traffic": "500+"
     },
     {
       "rank": 2,
-      "keyword": "혼인",
-      "traffic": "100+"
+      "keyword": "토마스 프랑크",
+      "traffic": "2000+"
     },
     {
       "rank": 3,
-      "keyword": "김우석",
-      "traffic": "100+"
+      "keyword": "대진연",
+      "traffic": "1000+"
     },
     {
       "rank": 4,
-      "keyword": "마이크론 실적발표",
+      "keyword": "스팀 겨울할인",
       "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "연구",
-      "traffic": "200+"
+      "keyword": "설운도",
+      "traffic": "2000+"
     },
     {
       "rank": 6,
-      "keyword": "압구정동",
-      "traffic": "500+"
+      "keyword": "혼인",
+      "traffic": "200+"
     },
     {
       "rank": 7,
-      "keyword": "편의점",
+      "keyword": "김우석",
       "traffic": "200+"
     },
     {
       "rank": 8,
-      "keyword": "노무현",
-      "traffic": "200+"
+      "keyword": "연합뉴스",
+      "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "stray kids skz-replay 2026 pt.2",
-      "traffic": "100+"
+      "keyword": "마이크론 실적발표",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "스타필드 빌리지 청주",
-      "traffic": "100+"
+      "keyword": "연구",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "고려대 총회 정족수 대기",
-      "state": "+",
-      "change": "2"
+      "keyword": "한·페루 정상 회담",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "평택 위험물 창고 붕괴 고립 2명",
+      "keyword": "발언하는 이재명 대통령",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "미스터 트롯4",
-      "state": "+",
-      "change": "1"
+      "keyword": "고려대 학생총회 개의",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "박웅, 아내 사별 후 충격 근황",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 5,
-      "keyword": "어벤져스 둠스데이 100만",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 6,
-      "keyword": "페이커 E스포츠 영예",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 7,
-      "keyword": "서울라이트 DDP 2026 겨울",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 8,
       "keyword": "김병주 기소 권고",
       "state": "s",
       "change": "0"
     },
     {
-      "rank": 9,
-      "keyword": "김정은 15주기 추모대회 참석",
+      "rank": 5,
+      "keyword": "김규리 치어리더 매력 발산",
+      "state": "+",
+      "change": "4"
+    },
+    {
+      "rank": 6,
+      "keyword": "장미자 사망 죄책감 원인",
+      "state": "+",
+      "change": "23"
+    },
+    {
+      "rank": 7,
+      "keyword": "남희석 둘째, 서울대·이대 합격",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 8,
+      "keyword": "미스터 트롯4",
       "state": "s",
       "change": "0"
     },
     {
+      "rank": 9,
+      "keyword": "올해 3차 금리 인상",
+      "state": "+",
+      "change": "3"
+    },
+    {
       "rank": 10,
-      "keyword": "영국 기준금리 4% 동결",
-      "state": "n",
-      "change": "0"
+      "keyword": "이하늬 D라인 촬영 공개",
+      "state": "+",
+      "change": "12"
     }
   ]
 }
