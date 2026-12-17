@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-17T20:45:49.915Z",
+  "updatedAt": "2026-12-17T23:55:28.337Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "플리트우드 대 에버턴",
-      "traffic": "500+"
+      "keyword": "가상자산",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "토마스 프랑크",
-      "traffic": "2000+"
+      "keyword": "환희",
+      "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "대진연",
+      "keyword": "임금",
       "traffic": "1000+"
     },
     {
       "rank": 4,
-      "keyword": "스팀 겨울할인",
-      "traffic": "100+"
-    },
-    {
-      "rank": 5,
-      "keyword": "설운도",
+      "keyword": "운세",
       "traffic": "2000+"
     },
     {
+      "rank": 5,
+      "keyword": "셀트리온",
+      "traffic": "100+"
+    },
+    {
       "rank": 6,
-      "keyword": "혼인",
-      "traffic": "200+"
+      "keyword": "s&p 500",
+      "traffic": "500+"
     },
     {
       "rank": 7,
-      "keyword": "김우석",
-      "traffic": "200+"
+      "keyword": "고소영",
+      "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "연합뉴스",
+      "keyword": "벼",
       "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "마이크론 실적발표",
+      "keyword": "vix",
       "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "연구",
-      "traffic": "200+"
+      "keyword": "real ávila พบ เรอัลมาดริด",
+      "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "한·페루 정상 회담",
-      "state": "s",
-      "change": "0"
+      "keyword": "미스터 트롯4",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 2,
-      "keyword": "발언하는 이재명 대통령",
-      "state": "s",
-      "change": "0"
+      "keyword": "게이코 후지모리 발언",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "고려대 학생총회 개의",
-      "state": "n",
+      "keyword": "마이크론 실적발표",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "김병주 기소 권고",
-      "state": "s",
+      "keyword": "한-페루 정상 해군기지 방문",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "김규리 치어리더 매력 발산",
+      "keyword": "고려대 총회 탄핵 규탄",
       "state": "+",
       "change": "4"
     },
     {
       "rank": 6,
-      "keyword": "장미자 사망 죄책감 원인",
-      "state": "+",
-      "change": "23"
-    },
-    {
-      "rank": 7,
-      "keyword": "남희석 둘째, 서울대·이대 합격",
+      "keyword": "전인화 아들 택배 자립 노력",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 8,
-      "keyword": "미스터 트롯4",
+      "rank": 7,
+      "keyword": "김혜경 여사 말하기 대회 참석",
       "state": "s",
       "change": "0"
     },
     {
+      "rank": 8,
+      "keyword": "뉴욕증시 이틀째 나스닥",
+      "state": "n",
+      "change": "0"
+    },
+    {
       "rank": 9,
-      "keyword": "올해 3차 금리 인상",
-      "state": "+",
-      "change": "3"
+      "keyword": "남희석 딸 서울대 이화여대 합격",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "이하늬 D라인 촬영 공개",
-      "state": "+",
-      "change": "12"
+      "keyword": "어리석었다 가해자 신상공개",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
