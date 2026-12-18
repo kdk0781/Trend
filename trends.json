@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-18T03:28:32.977Z",
+  "updatedAt": "2026-12-18T09:56:56.870Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "빅테크",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 2,
-      "keyword": "자산",
+      "keyword": "백정현",
       "traffic": "200+"
     },
     {
-      "rank": 3,
-      "keyword": "화순군",
+      "rank": 2,
+      "keyword": "설날",
       "traffic": "100+"
     },
     {
+      "rank": 3,
+      "keyword": "이청아",
+      "traffic": "200+"
+    },
+    {
       "rank": 4,
-      "keyword": "이동진",
+      "keyword": "방시혁",
       "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "래미안원베일리",
-      "traffic": "200+"
-    },
-    {
-      "rank": 6,
-      "keyword": "병무청",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 7,
-      "keyword": "오늘의운세",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 8,
-      "keyword": "쵸비",
+      "keyword": "여론",
       "traffic": "500+"
     },
     {
+      "rank": 6,
+      "keyword": "세리나 윌리엄스",
+      "traffic": "100+"
+    },
+    {
+      "rank": 7,
+      "keyword": "국가장학금",
+      "traffic": "200+"
+    },
+    {
+      "rank": 8,
+      "keyword": "골 때리는 그녀들",
+      "traffic": "1000+"
+    },
+    {
       "rank": 9,
-      "keyword": "분리 수거",
-      "traffic": "5000+"
+      "keyword": "논현동빌딩",
+      "traffic": "1000+"
     },
     {
       "rank": 10,
-      "keyword": "감사",
-      "traffic": "200+"
+      "keyword": "uganda vs uae",
+      "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "모레노 감독 기자회견",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 2,
-      "keyword": "조희대 대법원장 탄핵 요구",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 3,
-      "keyword": "해든이 친모 징역 확정",
+      "keyword": "추조 가즈오 총괄공사",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 4,
-      "keyword": "엔씨 김택진 단독체제 전환",
+      "rank": 2,
+      "keyword": "박홍근 기획예산처 장관",
+      "state": "-",
+      "change": "1"
+    },
+    {
+      "rank": 3,
+      "keyword": "서울광장 스케이트장 열림",
       "state": "+",
       "change": "1"
     },
     {
-      "rank": 5,
-      "keyword": "LG전자-서울대 피지컬 AI 센터",
+      "rank": 4,
+      "keyword": "미스터 트롯4",
       "state": "-",
-      "change": "2"
+      "change": "1"
+    },
+    {
+      "rank": 5,
+      "keyword": "삼성 마타 영입 완료",
+      "state": "-",
+      "change": "3"
     },
     {
       "rank": 6,
-      "keyword": "김민석 당대표 의견 듣기",
+      "keyword": "영철 정숙 8개월 이혼설",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "국회 위증 임성근 파기환송",
+      "keyword": "대법원장 탄핵 유감",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "NC, 알렉산더 영입",
-      "state": "+",
-      "change": "2"
+      "keyword": "강유정 장관 청년 대화",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 9,
-      "keyword": "정점식 현장 회의",
+      "keyword": "파주 체불 임금 융자",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "정부, 개인정보보호 대책 발표",
-      "state": "n",
-      "change": "0"
+      "keyword": "인천 제물포구 산업위기 지역 지정",
+      "state": "-",
+      "change": "1"
     }
   ]
 }
