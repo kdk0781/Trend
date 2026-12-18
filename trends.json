@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-18T20:27:44.236Z",
+  "updatedAt": "2026-12-18T23:48:25.676Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "트럼프",
-      "traffic": "500+"
+      "keyword": "매일경제신문",
+      "traffic": "1000+"
     },
     {
       "rank": 2,
-      "keyword": "바이에른 대 베르더",
-      "traffic": "2000+"
+      "keyword": "연금",
+      "traffic": "5000+"
     },
     {
       "rank": 3,
-      "keyword": "프로시노네 대 라치오",
-      "traffic": "100+"
+      "keyword": "안재현",
+      "traffic": "2000+"
     },
     {
       "rank": 4,
-      "keyword": "라치오",
-      "traffic": "100+"
+      "keyword": "한준호",
+      "traffic": "10000+"
     },
     {
       "rank": 5,
-      "keyword": "황인범",
-      "traffic": "200+"
+      "keyword": "s&p 500",
+      "traffic": "500+"
     },
     {
       "rank": 6,
-      "keyword": "앤트로픽 주가",
-      "traffic": "500+"
+      "keyword": "개",
+      "traffic": "200+"
     },
     {
       "rank": 7,
-      "keyword": "아들",
-      "traffic": "500+"
+      "keyword": "ionq",
+      "traffic": "200+"
     },
     {
       "rank": 8,
-      "keyword": "김포시",
+      "keyword": "tqqq",
       "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "gta",
-      "traffic": "100+"
+      "keyword": "나스닥 지수",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "roblox replay",
+      "keyword": "사직야구장",
       "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "트롯뮤직어워즈 2026 레드카펫 참석자들",
-      "state": "n",
+      "keyword": "이재명 트럼프 대통령",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "베스티, 4900일 만에 1위.",
-      "state": "s",
+      "keyword": "한미 정상 대화",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 3,
       "keyword": "굿파트너 2",
-      "state": "+",
+      "state": "-",
       "change": "1"
     },
     {
       "rank": 4,
-      "keyword": "차승원 출연 이유? 대본이 좋았다.",
-      "state": "+",
+      "keyword": "천소윤 치어리더 귀여워요",
+      "state": "-",
       "change": "1"
     },
     {
       "rank": 5,
-      "keyword": "이태성 류효영 커플 탄생",
-      "state": "+",
-      "change": "3"
+      "keyword": "임찬규 오늘 결혼",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 6,
-      "keyword": "대학가 조희대 탄핵 규탄",
+      "keyword": "차승원, 대본이 좋아서 출연",
       "state": "-",
       "change": "1"
     },
     {
       "rank": 7,
-      "keyword": "통상본부장 방미 비관세장벽 논의",
+      "keyword": "류효영 기습 뽀뽀",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "신성록, 악역 이미지 싫지만 찐악역 원해",
+      "keyword": "나 혼자 산다 시청 인기 1위",
       "state": "+",
-      "change": "6"
+      "change": "13"
     },
     {
       "rank": 9,
-      "keyword": "존경하는 1위에 회장님은",
+      "keyword": "페라리 이서진 미국으로",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "서대문구 빌라 화재 7명 부상",
+      "keyword": "여에스더, 홍혜걸 술 폭행 부인",
       "state": "n",
       "change": "0"
     }
