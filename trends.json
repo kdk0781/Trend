@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-18T09:56:56.870Z",
+  "updatedAt": "2026-12-18T16:02:36.309Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "백정현",
-      "traffic": "200+"
+      "keyword": "gta",
+      "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "설날",
+      "keyword": "roblox replay",
       "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "이청아",
+      "keyword": "해병대 교육훈련단",
       "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "방시혁",
-      "traffic": "100+"
+      "keyword": "일본 지진",
+      "traffic": "200+"
     },
     {
       "rank": 5,
-      "keyword": "여론",
-      "traffic": "500+"
+      "keyword": "이하늬",
+      "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "세리나 윌리엄스",
+      "keyword": "보그",
       "traffic": "100+"
     },
     {
       "rank": 7,
-      "keyword": "국가장학금",
-      "traffic": "200+"
+      "keyword": "나영희",
+      "traffic": "100+"
     },
     {
       "rank": 8,
-      "keyword": "골 때리는 그녀들",
-      "traffic": "1000+"
+      "keyword": "스타필드 하남",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "논현동빌딩",
-      "traffic": "1000+"
+      "keyword": "기성용",
+      "traffic": "500+"
     },
     {
       "rank": 10,
-      "keyword": "uganda vs uae",
+      "keyword": "포항시",
       "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "추조 가즈오 총괄공사",
-      "state": "n",
-      "change": "0"
+      "keyword": "일본, 독도 영유권 주장 반복",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 2,
-      "keyword": "박홍근 기획예산처 장관",
-      "state": "-",
-      "change": "1"
+      "keyword": "굿파트너 2",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "서울광장 스케이트장 열림",
-      "state": "+",
-      "change": "1"
+      "keyword": "서울광장 스케이트장 개장",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "미스터 트롯4",
-      "state": "-",
-      "change": "1"
+      "keyword": "파주 임금 전액 융자",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "삼성 마타 영입 완료",
-      "state": "-",
-      "change": "3"
+      "keyword": "장한나와 이서진 이야기",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 6,
-      "keyword": "영철 정숙 8개월 이혼설",
-      "state": "n",
-      "change": "0"
+      "keyword": "베스티 데뷔 1위",
+      "state": "+",
+      "change": "15"
     },
     {
       "rank": 7,
-      "keyword": "대법원장 탄핵 유감",
-      "state": "n",
-      "change": "0"
+      "keyword": "이재명, 마이애미 도착",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 8,
-      "keyword": "강유정 장관 청년 대화",
+      "keyword": "박홍근 기획예산처 장관",
+      "state": "-",
+      "change": "2"
+    },
+    {
+      "rank": 9,
+      "keyword": "대법원장 탄핵에 유감",
       "state": "-",
       "change": "1"
     },
     {
-      "rank": 9,
-      "keyword": "파주 체불 임금 융자",
-      "state": "n",
-      "change": "0"
-    },
-    {
       "rank": 10,
-      "keyword": "인천 제물포구 산업위기 지역 지정",
+      "keyword": "경희대 개인정보 유출",
       "state": "-",
       "change": "1"
     }
