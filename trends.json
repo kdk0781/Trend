@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-17T23:55:28.337Z",
+  "updatedAt": "2026-12-18T03:28:32.977Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "가상자산",
-      "traffic": "200+"
-    },
-    {
-      "rank": 2,
-      "keyword": "환희",
-      "traffic": "100+"
-    },
-    {
-      "rank": 3,
-      "keyword": "임금",
+      "keyword": "빅테크",
       "traffic": "1000+"
     },
     {
-      "rank": 4,
-      "keyword": "운세",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "셀트리온",
-      "traffic": "100+"
-    },
-    {
-      "rank": 6,
-      "keyword": "s&p 500",
-      "traffic": "500+"
-    },
-    {
-      "rank": 7,
-      "keyword": "고소영",
-      "traffic": "500+"
-    },
-    {
-      "rank": 8,
-      "keyword": "벼",
-      "traffic": "100+"
-    },
-    {
-      "rank": 9,
-      "keyword": "vix",
+      "rank": 2,
+      "keyword": "자산",
       "traffic": "200+"
     },
     {
-      "rank": 10,
-      "keyword": "real ávila พบ เรอัลมาดริด",
+      "rank": 3,
+      "keyword": "화순군",
       "traffic": "100+"
+    },
+    {
+      "rank": 4,
+      "keyword": "이동진",
+      "traffic": "100+"
+    },
+    {
+      "rank": 5,
+      "keyword": "래미안원베일리",
+      "traffic": "200+"
+    },
+    {
+      "rank": 6,
+      "keyword": "병무청",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 7,
+      "keyword": "오늘의운세",
+      "traffic": "2000+"
+    },
+    {
+      "rank": 8,
+      "keyword": "쵸비",
+      "traffic": "500+"
+    },
+    {
+      "rank": 9,
+      "keyword": "분리 수거",
+      "traffic": "5000+"
+    },
+    {
+      "rank": 10,
+      "keyword": "감사",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "미스터 트롯4",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 2,
-      "keyword": "게이코 후지모리 발언",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 3,
-      "keyword": "마이크론 실적발표",
+      "keyword": "모레노 감독 기자회견",
       "state": "s",
       "change": "0"
     },
     {
-      "rank": 4,
-      "keyword": "한-페루 정상 해군기지 방문",
+      "rank": 2,
+      "keyword": "조희대 대법원장 탄핵 요구",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 3,
+      "keyword": "해든이 친모 징역 확정",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 5,
-      "keyword": "고려대 총회 탄핵 규탄",
+      "rank": 4,
+      "keyword": "엔씨 김택진 단독체제 전환",
       "state": "+",
-      "change": "4"
+      "change": "1"
+    },
+    {
+      "rank": 5,
+      "keyword": "LG전자-서울대 피지컬 AI 센터",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 6,
-      "keyword": "전인화 아들 택배 자립 노력",
+      "keyword": "김민석 당대표 의견 듣기",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "김혜경 여사 말하기 대회 참석",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 8,
-      "keyword": "뉴욕증시 이틀째 나스닥",
+      "keyword": "국회 위증 임성근 파기환송",
       "state": "n",
       "change": "0"
     },
     {
+      "rank": 8,
+      "keyword": "NC, 알렉산더 영입",
+      "state": "+",
+      "change": "2"
+    },
+    {
       "rank": 9,
-      "keyword": "남희석 딸 서울대 이화여대 합격",
+      "keyword": "정점식 현장 회의",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "어리석었다 가해자 신상공개",
+      "keyword": "정부, 개인정보보호 대책 발표",
       "state": "n",
       "change": "0"
     }
