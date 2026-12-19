@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-19T18:46:49.136Z",
+  "updatedAt": "2026-12-19T21:44:04.609Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "티비",
-      "traffic": "100+"
+      "keyword": "부동산",
+      "traffic": "1000+"
     },
     {
       "rank": 2,
-      "keyword": "리버풀 대 토트넘",
-      "traffic": "10000+"
-    },
-    {
-      "rank": 3,
-      "keyword": "레버쿠젠 대 아인트라흐트",
-      "traffic": "200+"
-    },
-    {
-      "rank": 4,
-      "keyword": "남현희",
-      "traffic": "200+"
-    },
-    {
-      "rank": 5,
-      "keyword": "엄지성",
-      "traffic": "200+"
-    },
-    {
-      "rank": 6,
-      "keyword": "리즈 유나이티드 대 풀럼",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 7,
-      "keyword": "이영애",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 8,
-      "keyword": "노리치 시티 대 울브스",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 9,
-      "keyword": "듄: 파트 3",
+      "keyword": "라이언 와이스",
       "traffic": "100+"
     },
     {
+      "rank": 3,
+      "keyword": "saint-pierre milizac 대 psg",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 4,
+      "keyword": "김연경",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 5,
+      "keyword": "barcelona vs real sociedad",
+      "traffic": "500+"
+    },
+    {
+      "rank": 6,
+      "keyword": "프리미어리그 순위",
+      "traffic": "100+"
+    },
+    {
+      "rank": 7,
+      "keyword": "맨시티 대 헐 시티",
+      "traffic": "500+"
+    },
+    {
+      "rank": 8,
+      "keyword": "바르셀로나 대 레알 소시에다드",
+      "traffic": "2000+"
+    },
+    {
+      "rank": 9,
+      "keyword": "ลิเวอร์พูล พบ สเปอร์ส",
+      "traffic": "200+"
+    },
+    {
       "rank": 10,
-      "keyword": "맨 시티 대 헐 시티",
-      "traffic": "5000+"
+      "keyword": "liverpool vs spurs",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
       "keyword": "굿파트너 2",
-      "state": "+",
-      "change": "6"
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "사법독립 수호 장동혁",
-      "state": "-",
-      "change": "1"
+      "keyword": "장재인 사랑이 온다 OST 발매",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "솔비♥이규한 진심 사랑 이야기",
-      "state": "-",
-      "change": "1"
+      "keyword": "신의 구슬",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "송혜교, 강렬한 문동은",
-      "state": "+",
-      "change": "20"
+      "keyword": "안보현, 문무 정복하며 시청률 상승",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "선두로 복귀",
+      "keyword": "송혜교, 강렬하게 보인다.",
+      "state": "+",
+      "change": "2"
+    },
+    {
+      "rank": 6,
+      "keyword": "종로 금은방 턴 50대 구속",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 6,
-      "keyword": "로또 1등 14명 20억 당첨",
-      "state": "-",
-      "change": "2"
-    },
-    {
       "rank": 7,
-      "keyword": "종로 금은방 50대 체포",
+      "keyword": "기프트, 김우빈 위기 맞다",
       "state": "-",
-      "change": "2"
+      "change": "1"
     },
     {
       "rank": 8,
-      "keyword": "쌈디, 내 인기는 거품?",
-      "state": "+",
+      "keyword": "놀면 뭐하니",
+      "state": "-",
       "change": "1"
     },
     {
       "rank": 9,
-      "keyword": "놀면 뭐하니",
+      "keyword": "조희대 탄핵 반대의 목소리",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "중앙대 조희대 탄핵 총회",
-      "state": "-",
-      "change": "2"
+      "keyword": "이상민, 코피 난 고단하구나",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
