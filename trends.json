@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-18T23:48:25.676Z",
+  "updatedAt": "2026-12-19T02:43:50.391Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "매일경제신문",
-      "traffic": "1000+"
+      "keyword": "벌금",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "연금",
-      "traffic": "5000+"
+      "keyword": "노경필",
+      "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "안재현",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 4,
-      "keyword": "한준호",
-      "traffic": "10000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "s&p 500",
+      "keyword": "삼성 라이온즈",
       "traffic": "500+"
     },
     {
+      "rank": 4,
+      "keyword": "정하원",
+      "traffic": "500+"
+    },
+    {
+      "rank": 5,
+      "keyword": "주한 미군",
+      "traffic": "5000+"
+    },
+    {
       "rank": 6,
-      "keyword": "개",
-      "traffic": "200+"
+      "keyword": "이명박",
+      "traffic": "100+"
     },
     {
       "rank": 7,
-      "keyword": "ionq",
-      "traffic": "200+"
+      "keyword": "금융위기",
+      "traffic": "100+"
     },
     {
       "rank": 8,
-      "keyword": "tqqq",
-      "traffic": "200+"
+      "keyword": "도널드 j. 트럼프",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "나스닥 지수",
-      "traffic": "200+"
+      "keyword": "영일만",
+      "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "사직야구장",
-      "traffic": "100+"
+      "keyword": "굿파트너",
+      "traffic": "2000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "이재명 트럼프 대통령",
+      "keyword": "이 대통령, 강금실·홍익표 임명안 재가",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "한미 정상 대화",
-      "state": "n",
+      "keyword": "대전 숙박시설 화재 심정지",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "굿파트너 2",
-      "state": "-",
-      "change": "1"
+      "keyword": "설경구, 톰 크루즈 제쳤다!",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "천소윤 치어리더 귀여워요",
-      "state": "-",
-      "change": "1"
+      "keyword": "칼 루이스 상금 문제",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "임찬규 오늘 결혼",
-      "state": "-",
-      "change": "1"
+      "keyword": "발언하는 김상환 헌법재판소장",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "차승원, 대본이 좋아서 출연",
-      "state": "-",
-      "change": "1"
+      "keyword": "유깻잎 가슴 재수술 만족",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "류효영 기습 뽀뽀",
+      "keyword": "오세훈 시장 인사말",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "나 혼자 산다 시청 인기 1위",
-      "state": "+",
-      "change": "13"
+      "keyword": "김민재 뮌헨 브레멘 격파",
+      "state": "-",
+      "change": "4"
     },
     {
       "rank": 9,
-      "keyword": "페라리 이서진 미국으로",
-      "state": "n",
-      "change": "0"
+      "keyword": "MBC 자사 비판은 당연하다.",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 10,
-      "keyword": "여에스더, 홍혜걸 술 폭행 부인",
-      "state": "n",
-      "change": "0"
+      "keyword": "미스터 트롯4",
+      "state": "-",
+      "change": "2"
     }
   ]
 }
