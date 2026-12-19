@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-19T08:39:13.690Z",
+  "updatedAt": "2026-12-19T14:37:25.823Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "수원 kt 대 창원 lg",
-      "traffic": "200+"
-    },
-    {
-      "rank": 2,
-      "keyword": "대구 도시철도 1호선",
+      "keyword": "국가교육위원회",
       "traffic": "100+"
     },
     {
+      "rank": 2,
+      "keyword": "아옳이",
+      "traffic": "2000+"
+    },
+    {
       "rank": 3,
-      "keyword": "태양광 발전",
+      "keyword": "의왕시장",
       "traffic": "100+"
     },
     {
       "rank": 4,
-      "keyword": "치지직",
-      "traffic": "5000+"
+      "keyword": "เบรนต์ฟอร์ด พบ นิวคาสเซิล",
+      "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "방어진",
+      "keyword": "원빈",
       "traffic": "500+"
     },
     {
       "rank": 6,
-      "keyword": "서든어택",
+      "keyword": "그랜드 테프트 오토 vi",
       "traffic": "500+"
     },
     {
       "rank": 7,
-      "keyword": "테니스 선수",
-      "traffic": "100+"
+      "keyword": "테니스",
+      "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "홍창기 응원가",
-      "traffic": "200+"
+      "keyword": "리사",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "정년",
-      "traffic": "5000+"
+      "keyword": "한고은",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "헌법재판소",
+      "keyword": "스완지 시티 대 프레스턴 노스 엔드",
       "traffic": "500+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "시국선언 만민공동회 한동훈",
+      "keyword": "장재인, 사랑이 온다 OST 발매",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "방탄소년단 재키 폭력에",
+      "keyword": "윤봉길 살인범? 낙서 경위 파악",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "대법원장 탄핵반대 참가자들",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 4,
-      "keyword": "신단비 치어리더 치어",
+      "keyword": "노조, 지방 이전 토론 요구",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "keyword": "굿파트너 2",
       "state": "+",
-      "change": "1"
+      "change": "2"
+    },
+    {
+      "rank": 5,
+      "keyword": "문무 무찌른 JTBC 안방 정복",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "김승우 3점슛 축하해!",
+      "keyword": "장동혁 사법독립 수호",
       "state": "-",
       "change": "2"
     },
     {
       "rank": 7,
-      "keyword": "한은 노조 지방 이전 촉구",
+      "keyword": "내일은 추위와 눈",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "이승엽 성수동 빌딩 1100억 16년",
+      "keyword": "하남시청 첫 승!",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "SK 연장승리 6연승",
-      "state": "n",
-      "change": "0"
+      "keyword": "신도림동 오피스텔 화재 대피",
+      "state": "-",
+      "change": "5"
     },
     {
       "rank": 10,
-      "keyword": "10대 알바 약물 성폭행 6년 전 범죄",
-      "state": "n",
-      "change": "0"
+      "keyword": "민주당 찍겠나 조국",
+      "state": "-",
+      "change": "1"
     }
   ]
 }
