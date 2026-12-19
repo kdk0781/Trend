@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-19T02:43:50.391Z",
+  "updatedAt": "2026-12-19T08:39:13.690Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "벌금",
+      "keyword": "수원 kt 대 창원 lg",
       "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "노경필",
+      "keyword": "대구 도시철도 1호선",
       "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "삼성 라이온즈",
-      "traffic": "500+"
-    },
-    {
-      "rank": 4,
-      "keyword": "정하원",
-      "traffic": "500+"
-    },
-    {
-      "rank": 5,
-      "keyword": "주한 미군",
-      "traffic": "5000+"
-    },
-    {
-      "rank": 6,
-      "keyword": "이명박",
+      "keyword": "태양광 발전",
       "traffic": "100+"
     },
     {
+      "rank": 4,
+      "keyword": "치지직",
+      "traffic": "5000+"
+    },
+    {
+      "rank": 5,
+      "keyword": "방어진",
+      "traffic": "500+"
+    },
+    {
+      "rank": 6,
+      "keyword": "서든어택",
+      "traffic": "500+"
+    },
+    {
       "rank": 7,
-      "keyword": "금융위기",
+      "keyword": "테니스 선수",
       "traffic": "100+"
     },
     {
       "rank": 8,
-      "keyword": "도널드 j. 트럼프",
-      "traffic": "500+"
+      "keyword": "홍창기 응원가",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "영일만",
-      "traffic": "100+"
+      "keyword": "정년",
+      "traffic": "5000+"
     },
     {
       "rank": 10,
-      "keyword": "굿파트너",
-      "traffic": "2000+"
+      "keyword": "헌법재판소",
+      "traffic": "500+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "이 대통령, 강금실·홍익표 임명안 재가",
+      "keyword": "시국선언 만민공동회 한동훈",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "대전 숙박시설 화재 심정지",
-      "state": "s",
+      "keyword": "방탄소년단 재키 폭력에",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "설경구, 톰 크루즈 제쳤다!",
-      "state": "s",
-      "change": "0"
+      "keyword": "대법원장 탄핵반대 참가자들",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 4,
-      "keyword": "칼 루이스 상금 문제",
+      "keyword": "신단비 치어리더 치어",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "발언하는 김상환 헌법재판소장",
-      "state": "n",
-      "change": "0"
+      "keyword": "굿파트너 2",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 6,
-      "keyword": "유깻잎 가슴 재수술 만족",
-      "state": "n",
-      "change": "0"
+      "keyword": "김승우 3점슛 축하해!",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 7,
-      "keyword": "오세훈 시장 인사말",
+      "keyword": "한은 노조 지방 이전 촉구",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "김민재 뮌헨 브레멘 격파",
-      "state": "-",
-      "change": "4"
+      "keyword": "이승엽 성수동 빌딩 1100억 16년",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "MBC 자사 비판은 당연하다.",
-      "state": "+",
-      "change": "1"
+      "keyword": "SK 연장승리 6연승",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "미스터 트롯4",
-      "state": "-",
-      "change": "2"
+      "keyword": "10대 알바 약물 성폭행 6년 전 범죄",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
