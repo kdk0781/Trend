@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-20T04:46:54.024Z",
+  "updatedAt": "2026-12-20T10:26:57.857Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "송혜교",
-      "traffic": "2000+"
+      "keyword": "갬빗",
+      "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "ac 밀란 대 코모 1907",
+      "keyword": "sydney sweeney",
       "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "주진우",
+      "keyword": "대한민국 국회",
       "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "탄핵",
-      "traffic": "2000+"
+      "keyword": "england vs south africa",
+      "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "버츄얼 유 튜버",
-      "traffic": "500+"
+      "keyword": "함서희",
+      "traffic": "200+"
     },
     {
       "rank": 6,
-      "keyword": "부산 눈",
+      "keyword": "arema fc vs persib bandung",
       "traffic": "500+"
     },
     {
       "rank": 7,
-      "keyword": "병역",
-      "traffic": "200+"
+      "keyword": "pga 투어",
+      "traffic": "100+"
     },
     {
       "rank": 8,
-      "keyword": "매일경제",
-      "traffic": "500+"
+      "keyword": "배두나",
+      "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "백종원",
-      "traffic": "200+"
+      "keyword": "공공기관",
+      "traffic": "500+"
     },
     {
       "rank": 10,
-      "keyword": "청담르엘",
-      "traffic": "100+"
+      "keyword": "고양 소노 대 서울 sk",
+      "traffic": "500+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "김윤식 팬미팅 폭력 사태",
+      "keyword": "고위당정협의회 발언하는 김민석",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "대법원장 탄핵 반대 시위",
+      "keyword": "삼성생명 우리은행 꺾고 1승 쾌거",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "굿파트너 2",
-      "state": "s",
+      "keyword": "신의 구슬",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "윤경호, 핑계고 대상 수상 소감 눈물",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 5,
-      "keyword": "통합 부채증명서 발급 협약",
-      "state": "+",
-      "change": "4"
-    },
-    {
-      "rank": 6,
-      "keyword": "김민석 대학생 의견 경청",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 7,
-      "keyword": "장재인 사랑이 온다 OST 발매",
+      "keyword": "정유미 결혼 발표 하나?",
       "state": "+",
       "change": "1"
     },
     {
+      "rank": 5,
+      "keyword": "솔비 이규한 기부",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 6,
+      "keyword": "김윤식 측 사과한 상황",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 7,
+      "keyword": "월요일 영하 8도 눈보라",
+      "state": "n",
+      "change": "0"
+    },
+    {
       "rank": 8,
-      "keyword": "제인킴과 김국희, 강렬하게 존재감 폭발",
+      "keyword": "장재인, 사랑이 온다 OST 눈빛 발매",
       "state": "+",
-      "change": "9"
+      "change": "1"
     },
     {
       "rank": 9,
-      "keyword": "은퇴 후 생활비는?",
+      "keyword": "장동혁 대법원장 탄핵 규탄",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "산타들이란 산타",
+      "keyword": "김민재, 맨유 러브콜!",
       "state": "n",
       "change": "0"
     }
