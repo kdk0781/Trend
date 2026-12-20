@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-20T00:04:21.944Z",
+  "updatedAt": "2026-12-20T04:46:54.024Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "fc barcelona vs real sociedad standings",
-      "traffic": "500+"
+      "keyword": "송혜교",
+      "traffic": "2000+"
     },
     {
       "rank": 2,
-      "keyword": "용인시",
+      "keyword": "ac 밀란 대 코모 1907",
       "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "오현규",
-      "traffic": "500+"
-    },
-    {
-      "rank": 4,
-      "keyword": "신진서",
+      "keyword": "주진우",
       "traffic": "200+"
     },
     {
+      "rank": 4,
+      "keyword": "탄핵",
+      "traffic": "2000+"
+    },
+    {
       "rank": 5,
-      "keyword": "롯데백화점",
-      "traffic": "100+"
+      "keyword": "버츄얼 유 튜버",
+      "traffic": "500+"
     },
     {
       "rank": 6,
-      "keyword": "나는 solo, 그 후 사랑은 계속된다",
+      "keyword": "부산 눈",
       "traffic": "500+"
     },
     {
       "rank": 7,
-      "keyword": "크리스티아누 호날두",
-      "traffic": "100+"
+      "keyword": "병역",
+      "traffic": "200+"
     },
     {
       "rank": 8,
-      "keyword": "키움증권",
-      "traffic": "100+"
+      "keyword": "매일경제",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "도로",
-      "traffic": "100+"
+      "keyword": "백종원",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "엔비디아",
-      "traffic": "2000+"
+      "keyword": "청담르엘",
+      "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "굿파트너 2",
+      "keyword": "김윤식 팬미팅 폭력 사태",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "유재인 감독 인터뷰",
+      "keyword": "대법원장 탄핵 반대 시위",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "장재인 OST 발매",
+      "keyword": "굿파트너 2",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "세르비아 폭발 러시아 지목",
-      "state": "n",
+      "keyword": "윤경호, 핑계고 대상 수상 소감 눈물",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "신의 구슬",
-      "state": "-",
-      "change": "1"
+      "keyword": "통합 부채증명서 발급 협약",
+      "state": "+",
+      "change": "4"
     },
     {
       "rank": 6,
-      "keyword": "강렬하게 빠져드는 드라마",
+      "keyword": "김민석 대학생 의견 경청",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 7,
+      "keyword": "장재인 사랑이 온다 OST 발매",
       "state": "+",
       "change": "1"
     },
     {
-      "rank": 7,
-      "keyword": "토트넘 4경기 무승",
-      "state": "n",
-      "change": "0"
-    },
-    {
       "rank": 8,
-      "keyword": "지일주 오늘 결혼",
-      "state": "n",
-      "change": "0"
+      "keyword": "제인킴과 김국희, 강렬하게 존재감 폭발",
+      "state": "+",
+      "change": "9"
     },
     {
       "rank": 9,
-      "keyword": "JTBC 문무 대세!",
-      "state": "-",
-      "change": "3"
+      "keyword": "은퇴 후 생활비는?",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "북 연말 전원회의 개막",
-      "state": "-",
-      "change": "5"
+      "keyword": "산타들이란 산타",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
