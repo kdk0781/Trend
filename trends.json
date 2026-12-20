@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-20T19:36:46.308Z",
+  "updatedAt": "2026-12-20T22:46:27.343Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "샬케 대 묀헨글라트바흐",
-      "traffic": "200+"
-    },
-    {
-      "rank": 2,
-      "keyword": "pl",
-      "traffic": "200+"
-    },
-    {
-      "rank": 3,
-      "keyword": "맨유",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 4,
-      "keyword": "숲",
+      "keyword": "삼성e&a",
       "traffic": "500+"
     },
     {
+      "rank": 2,
+      "keyword": "배당",
+      "traffic": "10000+"
+    },
+    {
+      "rank": 3,
+      "keyword": "klasemen arsenal vs manchester united f.c.",
+      "traffic": "200+"
+    },
+    {
+      "rank": 4,
+      "keyword": "사랑이 온다",
+      "traffic": "200+"
+    },
+    {
       "rank": 5,
-      "keyword": "อาร์เซนอล พบ แมนยู",
+      "keyword": "자산",
       "traffic": "200+"
     },
     {
       "rank": 6,
-      "keyword": "arsenal đấu với man utd",
-      "traffic": "200+"
+      "keyword": "마이클 조던",
+      "traffic": "100+"
     },
     {
       "rank": 7,
-      "keyword": "al-nassr vs al kholood",
-      "traffic": "200+"
+      "keyword": "환희",
+      "traffic": "100+"
     },
     {
       "rank": 8,
-      "keyword": "우니온 베를린 대 호펜하임",
-      "traffic": "500+"
+      "keyword": "해운대구",
+      "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "celta vs atlético",
+      "keyword": "한남더힐아파트",
       "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "대진연",
-      "traffic": "100+"
+      "keyword": "로베르트 레반도프스키",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "총학 공동행동 23일",
-      "state": "s",
+      "keyword": "전원회의 분과별 협의",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "신의 구슬",
+      "keyword": "스테파니, 23살 연상 남친 공개",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "홍현지 골프존 오픈 우승",
-      "state": "s",
-      "change": "0"
+      "keyword": "신의 구슬",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 4,
-      "keyword": "정영주 신민아 30억 왕관",
-      "state": "s",
+      "keyword": "이강인 셀타 선발",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "장재인, 사랑이 온다 OST 발매",
+      "keyword": "국방수권법 연내 처리 무산",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "문무 연개소문 시청률 증명",
-      "state": "+",
-      "change": "5"
+      "keyword": "사랑이 온다 OST 발매 소식",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "양현준, 3호 도움",
-      "state": "s",
+      "keyword": "영하 8도 아침 눈비",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "리센느 원이 장기 휴방 선언",
-      "state": "s",
-      "change": "0"
+      "keyword": "트럼프 부정선거 보고서 제출",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 9,
-      "keyword": "산업인력공단 8만명 개인정보 유출",
-      "state": "s",
-      "change": "0"
+      "keyword": "리센느 원이 눈물 흘리다",
+      "state": "+",
+      "change": "4"
     },
     {
       "rank": 10,
-      "keyword": "이강인 셀타 비고전 선발 출전",
+      "keyword": "조희대 탄핵 반대 행동",
       "state": "+",
-      "change": "2"
+      "change": "9"
     }
   ]
 }
