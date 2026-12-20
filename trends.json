@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-20T15:45:00.598Z",
+  "updatedAt": "2026-12-20T19:36:46.308Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "셀타 비고 대 아틀레티코",
-      "traffic": "10000+"
+      "keyword": "샬케 대 묀헨글라트바흐",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "이병태",
-      "traffic": "1000+"
+      "keyword": "pl",
+      "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "피의자",
-      "traffic": "1000+"
+      "keyword": "맨유",
+      "traffic": "2000+"
     },
     {
       "rank": 4,
-      "keyword": "dk",
-      "traffic": "100+"
+      "keyword": "숲",
+      "traffic": "500+"
     },
     {
       "rank": 5,
-      "keyword": "맨유 아스날",
+      "keyword": "อาร์เซนอล พบ แมนยู",
       "traffic": "200+"
     },
     {
       "rank": 6,
-      "keyword": "브라이턴 대 입스위치",
-      "traffic": "1000+"
+      "keyword": "arsenal đấu với man utd",
+      "traffic": "200+"
     },
     {
       "rank": 7,
-      "keyword": "레이더",
+      "keyword": "al-nassr vs al kholood",
       "traffic": "200+"
     },
     {
       "rank": 8,
-      "keyword": "파리바게뜨",
-      "traffic": "200+"
+      "keyword": "우니온 베를린 대 호펜하임",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "선덜랜드 대 크리스털 팰리스",
-      "traffic": "2000+"
+      "keyword": "celta vs atlético",
+      "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "hd현대",
-      "traffic": "5000+"
+      "keyword": "대진연",
+      "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "고위당정협의회 발언하는 대표",
+      "keyword": "총학 공동행동 23일",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "당정, 공공기관 이전 점검",
-      "state": "+",
-      "change": "1"
+      "keyword": "신의 구슬",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "총학 23일 탄핵 반대",
+      "keyword": "홍현지 골프존 오픈 우승",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 4,
+      "keyword": "정영주 신민아 30억 왕관",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 5,
+      "keyword": "장재인, 사랑이 온다 OST 발매",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 6,
+      "keyword": "문무 연개소문 시청률 증명",
       "state": "+",
       "change": "5"
     },
     {
-      "rank": 4,
-      "keyword": "스테파니 23살 연상 남친과 데이트",
-      "state": "-",
-      "change": "3"
-    },
-    {
-      "rank": 5,
-      "keyword": "신의 구슬",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 6,
-      "keyword": "삼성생명 우리은행 꺾고 3연패 탈출",
-      "state": "n",
-      "change": "0"
-    },
-    {
       "rank": 7,
-      "keyword": "장재인 사랑이온다 OST 발매",
-      "state": "-",
-      "change": "2"
+      "keyword": "양현준, 3호 도움",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "홍현지 골프존 차이나 오픈 우승",
-      "state": "+",
-      "change": "1"
+      "keyword": "리센느 원이 장기 휴방 선언",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "정영주 신민아 30억 왕관",
-      "state": "+",
-      "change": "1"
+      "keyword": "산업인력공단 8만명 개인정보 유출",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "민형배 전남광주시장 서남권",
-      "state": "n",
-      "change": "0"
+      "keyword": "이강인 셀타 비고전 선발 출전",
+      "state": "+",
+      "change": "2"
     }
   ]
 }
