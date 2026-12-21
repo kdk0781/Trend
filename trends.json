@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-21T01:35:30.741Z",
+  "updatedAt": "2026-12-21T07:49:22.658Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "이진우",
-      "traffic": "10000+"
+      "keyword": "권력 남용",
+      "traffic": "500+"
     },
     {
       "rank": 2,
-      "keyword": "총학생회",
-      "traffic": "2000+"
+      "keyword": "이더 리움",
+      "traffic": "500+"
     },
     {
       "rank": 3,
-      "keyword": "한국산업인력공단",
+      "keyword": "퇴직금",
       "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "인벤",
-      "traffic": "200+"
+      "keyword": "태양광 발전",
+      "traffic": "500+"
     },
     {
       "rank": 5,
-      "keyword": "인터엑스",
+      "keyword": "일론 머스크",
       "traffic": "200+"
     },
     {
       "rank": 6,
-      "keyword": "안랩",
-      "traffic": "100+"
+      "keyword": "핵연료",
+      "traffic": "1000+"
     },
     {
       "rank": 7,
-      "keyword": "민생지원금",
-      "traffic": "500+"
-    },
-    {
-      "rank": 8,
-      "keyword": "중국",
+      "keyword": "도미닉 솔란케",
       "traffic": "200+"
     },
     {
+      "rank": 8,
+      "keyword": "스토킹",
+      "traffic": "10000+"
+    },
+    {
       "rank": 9,
-      "keyword": "저축",
-      "traffic": "1000+"
+      "keyword": "lck 어워드",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "우회전",
-      "traffic": "1000+"
+      "keyword": "연금",
+      "traffic": "10000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "발언하는 장동혁 대표",
+      "keyword": "허경환 결혼 임신 발표",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "내년 1분기 전기요금 동결",
+      "keyword": "임웅순 장관 취임사",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "하이닉스 주가 반등 가능성",
-      "state": "+",
-      "change": "4"
-    },
-    {
-      "rank": 4,
-      "keyword": "황희찬 2경기 연속골",
-      "state": "s",
+      "keyword": "김민석 대표 활동",
+      "state": "n",
       "change": "0"
     },
     {
+      "rank": 4,
+      "keyword": "대법원장 깊은 유감",
+      "state": "+",
+      "change": "1"
+    },
+    {
       "rank": 5,
-      "keyword": "김추월 딸 윤주모",
+      "keyword": "최민희 최고위원 윤리위 출석",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "홍익표 통일부 장관 첫 일정",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 7,
-      "keyword": "현대차 수소버스 출시",
+      "keyword": "코스피 5290 상승 마감",
       "state": "+",
       "change": "1"
     },
     {
-      "rank": 8,
-      "keyword": "코스피 상승 시작",
+      "rank": 7,
+      "keyword": "박동원 FA 4년 50억 계약",
       "state": "-",
-      "change": "3"
+      "change": "1"
+    },
+    {
+      "rank": 8,
+      "keyword": "동지 팥죽과 새알심",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "허철훈 전 중앙선관위 사무총장",
+      "keyword": "징역 5년 선고",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "이종석 전 헌재소장",
-      "state": "n",
-      "change": "0"
+      "keyword": "장동혁 대표의 연탄 나눔",
+      "state": "-",
+      "change": "1"
     }
   ]
 }
