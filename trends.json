@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-21T07:49:22.658Z",
+  "updatedAt": "2026-12-21T17:16:21.468Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "권력 남용",
-      "traffic": "500+"
+      "keyword": "대진연",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "이더 리움",
-      "traffic": "500+"
+      "keyword": "시장",
+      "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "퇴직금",
+      "keyword": "대한민국",
       "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "태양광 발전",
+      "keyword": "버거킹",
       "traffic": "500+"
     },
     {
       "rank": 5,
-      "keyword": "일론 머스크",
-      "traffic": "200+"
+      "keyword": "해커",
+      "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "핵연료",
+      "keyword": "골드만삭스",
       "traffic": "1000+"
     },
     {
       "rank": 7,
-      "keyword": "도미닉 솔란케",
-      "traffic": "200+"
+      "keyword": "김연아",
+      "traffic": "100+"
     },
     {
       "rank": 8,
-      "keyword": "스토킹",
-      "traffic": "10000+"
-    },
-    {
-      "rank": 9,
-      "keyword": "lck 어워드",
+      "keyword": "오영준",
       "traffic": "200+"
     },
     {
+      "rank": 9,
+      "keyword": "홍원식",
+      "traffic": "100+"
+    },
+    {
       "rank": 10,
-      "keyword": "연금",
-      "traffic": "10000+"
+      "keyword": "말자쇼",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "허경환 결혼 임신 발표",
+      "keyword": "조희대 탄핵 규탄 모임",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "임웅순 장관 취임사",
+      "keyword": "최민희 당원권 정지 2년",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "김민석 대표 활동",
-      "state": "n",
-      "change": "0"
+      "keyword": "이민정, 허경환 결혼 임신?",
+      "state": "+",
+      "change": "3"
     },
     {
       "rank": 4,
-      "keyword": "대법원장 깊은 유감",
+      "keyword": "신한은행 단독 선두",
       "state": "+",
       "change": "1"
     },
     {
       "rank": 5,
-      "keyword": "최민희 최고위원 윤리위 출석",
+      "keyword": "김규하 임명안 재가",
+      "state": "+",
+      "change": "4"
+    },
+    {
+      "rank": 6,
+      "keyword": "LG, KCC 꺾고 5연승",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 6,
-      "keyword": "코스피 5290 상승 마감",
-      "state": "+",
-      "change": "1"
-    },
-    {
       "rank": 7,
-      "keyword": "박동원 FA 4년 50억 계약",
-      "state": "-",
-      "change": "1"
+      "keyword": "정대세 명서현 셋째 유산",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "동지 팥죽과 새알심",
+      "keyword": "박군, 한영 위해 시험관 중단",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "징역 5년 선고",
-      "state": "n",
-      "change": "0"
+      "keyword": "정하원, 미트윌란 이적 확정",
+      "state": "-",
+      "change": "5"
     },
     {
       "rank": 10,
-      "keyword": "장동혁 대표의 연탄 나눔",
-      "state": "-",
-      "change": "1"
+      "keyword": "전청조가 남현희를 속이려 박서준을 이용하다",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
