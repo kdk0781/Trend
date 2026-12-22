@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-22T11:27:42.559Z",
+  "updatedAt": "2026-12-22T18:06:36.742Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "썬더스 대 울산 현대모비스",
-      "traffic": "500+"
-    },
-    {
-      "rank": 2,
-      "keyword": "배임죄",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 3,
-      "keyword": "디플러스 기아",
-      "traffic": "100+"
-    },
-    {
-      "rank": 4,
-      "keyword": "이화 여대 학생 총회",
-      "traffic": "5000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "에이블뉴스",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 6,
-      "keyword": "실종자",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 7,
-      "keyword": "국민은행",
-      "traffic": "500+"
-    },
-    {
-      "rank": 8,
-      "keyword": "lig 디펜스 & 에어로 스페이스",
+      "keyword": "국내총생산",
       "traffic": "200+"
     },
     {
-      "rank": 9,
-      "keyword": "다산 정약용함",
+      "rank": 2,
+      "keyword": "일본 지진",
+      "traffic": "100+"
+    },
+    {
+      "rank": 3,
+      "keyword": "서천 지진",
+      "traffic": "10000+"
+    },
+    {
+      "rank": 4,
+      "keyword": "한국 지진",
       "traffic": "500+"
     },
     {
-      "rank": 10,
-      "keyword": "브라질",
+      "rank": 5,
+      "keyword": "재난문자",
+      "traffic": "200+"
+    },
+    {
+      "rank": 6,
+      "keyword": "돌싱앤모솔2",
       "traffic": "100+"
+    },
+    {
+      "rank": 7,
+      "keyword": "두번째 시그널",
+      "traffic": "100+"
+    },
+    {
+      "rank": 8,
+      "keyword": "이차 전지",
+      "traffic": "100+"
+    },
+    {
+      "rank": 9,
+      "keyword": "강원랜드",
+      "traffic": "100+"
+    },
+    {
+      "rank": 10,
+      "keyword": "자동차",
+      "traffic": "2000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "조작기소 홍용호 임명",
+      "keyword": "서울대 총회 탄핵 규탄",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "민지, 배우 활동 준비 중",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 3,
-      "keyword": "서울대 학생총회 학생들",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 4,
-      "keyword": "이영택 감독, 강한 기대",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 5,
-      "keyword": "박민우 사장 자동차인 혁신상 수상",
+      "keyword": "뉴진스 민지 배우",
       "state": "s",
       "change": "0"
     },
     {
-      "rank": 6,
-      "keyword": "48세 계약결혼, 미스터 조의 이상형",
+      "rank": 3,
+      "keyword": "충남 서천 3.6 지진 발생",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 4,
+      "keyword": "김영래 감독 GS칼텍스 잡았다",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 5,
+      "keyword": "에일리 최시훈 이혼",
       "state": "+",
-      "change": "2"
+      "change": "1"
+    },
+    {
+      "rank": 6,
+      "keyword": "조작기소 홍용호 임명",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 7,
-      "keyword": "포항, 네덜란드 불 감독 선임",
-      "state": "n",
+      "keyword": "연명의료 중단 확대",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "임영웅 킬링보이스 공개",
-      "state": "n",
+      "keyword": "고려대 총장 유병현 교수",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "가족관계증명서",
+      "keyword": "투표록 직원 1명 구속",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "연명의료 중단 말기 확대 권고",
-      "state": "-",
-      "change": "3"
+      "keyword": "대한항공 현대캐피탈에 3-1",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
