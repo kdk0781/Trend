@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-22T04:09:22.800Z",
+  "updatedAt": "2026-12-22T11:27:42.559Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "조희대",
-      "traffic": "10000+"
+      "keyword": "썬더스 대 울산 현대모비스",
+      "traffic": "500+"
     },
     {
       "rank": 2,
-      "keyword": "신용회복위원회",
-      "traffic": "500+"
+      "keyword": "배임죄",
+      "traffic": "1000+"
     },
     {
       "rank": 3,
-      "keyword": "유품 정리",
-      "traffic": "5000+"
-    },
-    {
-      "rank": 4,
-      "keyword": "국무회의",
-      "traffic": "500+"
-    },
-    {
-      "rank": 5,
-      "keyword": "축구 감독",
-      "traffic": "200+"
-    },
-    {
-      "rank": 6,
-      "keyword": "강원 fc",
-      "traffic": "200+"
-    },
-    {
-      "rank": 7,
-      "keyword": "경기도",
+      "keyword": "디플러스 기아",
       "traffic": "100+"
     },
     {
-      "rank": 8,
-      "keyword": "대구신문",
+      "rank": 4,
+      "keyword": "이화 여대 학생 총회",
+      "traffic": "5000+"
+    },
+    {
+      "rank": 5,
+      "keyword": "에이블뉴스",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 6,
+      "keyword": "실종자",
       "traffic": "2000+"
     },
     {
+      "rank": 7,
+      "keyword": "국민은행",
+      "traffic": "500+"
+    },
+    {
+      "rank": 8,
+      "keyword": "lig 디펜스 & 에어로 스페이스",
+      "traffic": "200+"
+    },
+    {
       "rank": 9,
-      "keyword": "박군",
-      "traffic": "1000+"
+      "keyword": "다산 정약용함",
+      "traffic": "500+"
     },
     {
       "rank": 10,
-      "keyword": "박보검",
-      "traffic": "1000+"
+      "keyword": "브라질",
+      "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "장동혁 국민의힘 대표",
-      "state": "+",
-      "change": "1"
+      "keyword": "조작기소 홍용호 임명",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "이재명 대통령 국무회의",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 3,
-      "keyword": "차인표 윤경호 신인인 줄",
+      "keyword": "민지, 배우 활동 준비 중",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 4,
-      "keyword": "허경환 결혼 발표한 스타들",
+      "rank": 3,
+      "keyword": "서울대 학생총회 학생들",
       "state": "-",
       "change": "1"
     },
     {
-      "rank": 5,
-      "keyword": "산업용 지역요금제 브리핑",
+      "rank": 4,
+      "keyword": "이영택 감독, 강한 기대",
       "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 5,
+      "keyword": "박민우 사장 자동차인 혁신상 수상",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "KT 로렌젠 영입",
+      "keyword": "48세 계약결혼, 미스터 조의 이상형",
       "state": "+",
-      "change": "1"
+      "change": "2"
     },
     {
       "rank": 7,
-      "keyword": "중수청 한화오션 압수수색",
+      "keyword": "포항, 네덜란드 불 감독 선임",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "보수 대통합 요구",
-      "state": "-",
-      "change": "4"
+      "keyword": "임영웅 킬링보이스 공개",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "조희대 탄핵 반발 확산",
-      "state": "+",
-      "change": "1"
+      "keyword": "가족관계증명서",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "사쿠라 올스타 1위",
-      "state": "n",
-      "change": "0"
+      "keyword": "연명의료 중단 말기 확대 권고",
+      "state": "-",
+      "change": "3"
     }
   ]
 }
