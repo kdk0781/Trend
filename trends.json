@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-21T23:37:19.583Z",
+  "updatedAt": "2026-12-22T04:09:22.800Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "마이너스 통장",
-      "traffic": "200+"
+      "keyword": "조희대",
+      "traffic": "10000+"
     },
     {
       "rank": 2,
-      "keyword": "오픈ai",
-      "traffic": "100+"
+      "keyword": "신용회복위원회",
+      "traffic": "500+"
     },
     {
       "rank": 3,
-      "keyword": "자산",
-      "traffic": "200+"
+      "keyword": "유품 정리",
+      "traffic": "5000+"
     },
     {
       "rank": 4,
-      "keyword": "투수",
+      "keyword": "국무회의",
       "traffic": "500+"
     },
     {
       "rank": 5,
-      "keyword": "s&p 500",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 6,
-      "keyword": "오현규",
-      "traffic": "5000+"
-    },
-    {
-      "rank": 7,
-      "keyword": "중견수",
+      "keyword": "축구 감독",
       "traffic": "200+"
     },
     {
+      "rank": 6,
+      "keyword": "강원 fc",
+      "traffic": "200+"
+    },
+    {
+      "rank": 7,
+      "keyword": "경기도",
+      "traffic": "100+"
+    },
+    {
       "rank": 8,
-      "keyword": "대한민국 국회 법제사법위원회",
+      "keyword": "대구신문",
       "traffic": "2000+"
     },
     {
       "rank": 9,
-      "keyword": "로보택시",
-      "traffic": "200+"
+      "keyword": "박군",
+      "traffic": "1000+"
     },
     {
       "rank": 10,
-      "keyword": "chelsea đấu với aston villa",
-      "traffic": "200+"
+      "keyword": "박보검",
+      "traffic": "1000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "연세대 탄핵 규탄 가결",
+      "keyword": "장동혁 국민의힘 대표",
+      "state": "+",
+      "change": "1"
+    },
+    {
+      "rank": 2,
+      "keyword": "이재명 대통령 국무회의",
+      "state": "-",
+      "change": "1"
+    },
+    {
+      "rank": 3,
+      "keyword": "차인표 윤경호 신인인 줄",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 2,
-      "keyword": "이민정, 허경환 결혼 축가 제안",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 3,
-      "keyword": "김정은 핵무력 견지 지속",
-      "state": "s",
-      "change": "0"
-    },
-    {
       "rank": 4,
-      "keyword": "북한, 당 전원회 개최",
-      "state": "s",
-      "change": "0"
+      "keyword": "허경환 결혼 발표한 스타들",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 5,
-      "keyword": "이지혜, 딸 무대 포기",
+      "keyword": "산업용 지역요금제 브리핑",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "뉴욕증시 연속 상승",
-      "state": "n",
-      "change": "0"
+      "keyword": "KT 로렌젠 영입",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 7,
-      "keyword": "머스크 스페이스X, 美 어린이 주식 기부",
+      "keyword": "중수청 한화오션 압수수색",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "젠슨 황, 더 나은 리더가 되겠다",
+      "keyword": "보수 대통합 요구",
       "state": "-",
-      "change": "7"
+      "change": "4"
     },
     {
       "rank": 9,
-      "keyword": "11월 생산자물가 하락",
-      "state": "n",
-      "change": "0"
+      "keyword": "조희대 탄핵 반발 확산",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 10,
-      "keyword": "박군, 한영 시험관 시술 중단",
-      "state": "-",
-      "change": "4"
+      "keyword": "사쿠라 올스타 1위",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
