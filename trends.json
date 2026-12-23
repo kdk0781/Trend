@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-23T03:04:29.548Z",
+  "updatedAt": "2026-12-23T09:49:19.067Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "clint eastwood",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 2,
-      "keyword": "클린트 이스트우드",
+      "keyword": "유강남",
       "traffic": "2000+"
     },
     {
-      "rank": 3,
-      "keyword": "롯데리아",
+      "rank": 2,
+      "keyword": "청년문화예술패스",
       "traffic": "200+"
+    },
+    {
+      "rank": 3,
+      "keyword": "이재시",
+      "traffic": "500+"
     },
     {
       "rank": 4,
-      "keyword": "사관학교",
-      "traffic": "100+"
+      "keyword": "푸바 오",
+      "traffic": "2000+"
     },
     {
       "rank": 5,
-      "keyword": "페어차일드",
-      "traffic": "500+"
+      "keyword": "거창군",
+      "traffic": "2000+"
     },
     {
       "rank": 6,
-      "keyword": "카를로스 카라스코",
-      "traffic": "500+"
+      "keyword": "005930",
+      "traffic": "2000+"
     },
     {
       "rank": 7,
-      "keyword": "원자력",
-      "traffic": "500+"
+      "keyword": "이찬진",
+      "traffic": "200+"
     },
     {
       "rank": 8,
-      "keyword": "헌법",
-      "traffic": "200+"
+      "keyword": "권한쟁의심판",
+      "traffic": "2000+"
     },
     {
       "rank": 9,
-      "keyword": "박유천",
-      "traffic": "500+"
+      "keyword": "강동윤",
+      "traffic": "1000+"
     },
     {
       "rank": 10,
-      "keyword": "청년미래적금",
-      "traffic": "200+"
+      "keyword": "hd현대중공업",
+      "traffic": "1000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "2차 공공기관 지방이전 발표",
-      "state": "s",
-      "change": "0"
+      "keyword": "대법원장 깊은 유감",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 2,
-      "keyword": "김민석 발언",
+      "keyword": "FC서울, 김기동 10년 재계약",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "클린트 이스트우드 별세 96세",
-      "state": "+",
-      "change": "1"
+      "keyword": "필릭스 A형 독감으로 불참",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "한화 페어차일드 영입 완료",
-      "state": "+",
-      "change": "1"
+      "keyword": "2차 공공기관 이전 논란",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "정점식 원내대표 의원총회 참석",
-      "state": "+",
-      "change": "3"
+      "keyword": "전도연 TVN 2027년 라인업",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "한은 금리 인상 시 서울 아파트값 하락",
+      "keyword": "소노, 브룩스 영입",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "LG전자 히트펌프 유럽 생산",
-      "state": "+",
-      "change": "2"
+      "keyword": "에일리 이혼하면 노래 대박",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "숨고 싶지 않은 에일리의 선택",
-      "state": "s",
+      "keyword": "SK 800억원 출연",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "31기 순자, 방화 협박에 취소",
-      "state": "+",
-      "change": "4"
+      "keyword": "34기 영자, 영철 못 잊어",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "입국하는 미라 안드레예바",
-      "state": "n",
-      "change": "0"
+      "keyword": "김정관 장관, 대구 간담회 참석",
+      "state": "-",
+      "change": "3"
     }
   ]
 }
