@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-23T09:49:19.067Z",
+  "updatedAt": "2026-12-23T16:53:43.040Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "유강남",
-      "traffic": "2000+"
+      "keyword": "알아흘리 사우디 대 알나스르",
+      "traffic": "1000+"
     },
     {
       "rank": 2,
-      "keyword": "청년문화예술패스",
+      "keyword": "이언주",
       "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "이재시",
-      "traffic": "500+"
+      "keyword": "연세대",
+      "traffic": "100+"
     },
     {
       "rank": 4,
-      "keyword": "푸바 오",
-      "traffic": "2000+"
+      "keyword": "심형탁",
+      "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "거창군",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 6,
-      "keyword": "005930",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 7,
-      "keyword": "이찬진",
+      "keyword": "김희애",
       "traffic": "200+"
     },
     {
+      "rank": 6,
+      "keyword": "제주대 학생회장",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 7,
+      "keyword": "항공 승무원",
+      "traffic": "100+"
+    },
+    {
       "rank": 8,
-      "keyword": "권한쟁의심판",
-      "traffic": "2000+"
+      "keyword": "허경영",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "강동윤",
-      "traffic": "1000+"
+      "keyword": "보육",
+      "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "hd현대중공업",
-      "traffic": "1000+"
+      "keyword": "배구",
+      "traffic": "2000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "대법원장 깊은 유감",
-      "state": "+",
-      "change": "1"
+      "keyword": "조희대 탄핵 규탄 대학생들",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "FC서울, 김기동 10년 재계약",
+      "keyword": "이세훈 농협금융 회장 내정",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "필릭스 A형 독감으로 불참",
+      "keyword": "에이판 스타 레드카펫 참석",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "2차 공공기관 이전 논란",
+      "keyword": "피치, 한국 AA- 등급 유지",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "전도연 TVN 2027년 라인업",
-      "state": "n",
+      "keyword": "강성형 감독, 기쁨과 아쉬움",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "소노, 브룩스 영입",
-      "state": "n",
+      "keyword": "심형탁♥사야 쌍둥이 임신",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "에일리 이혼하면 노래 대박",
-      "state": "n",
+      "keyword": "박지수 32점 폭발! KB 공동 선두",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "SK 800억원 출연",
+      "keyword": "나는 솔로",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "34기 영자, 영철 못 잊어",
+      "keyword": "서인영, 재혼 앞두고 소식 전해",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "김정관 장관, 대구 간담회 참석",
-      "state": "-",
-      "change": "3"
+      "keyword": "혜리 법적 대응",
+      "state": "+",
+      "change": "17"
     }
   ]
 }
