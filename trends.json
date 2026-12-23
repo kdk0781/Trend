@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-23T16:53:43.040Z",
+  "updatedAt": "2026-12-23T21:44:30.002Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "알아흘리 사우디 대 알나스르",
-      "traffic": "1000+"
+      "keyword": "현금",
+      "traffic": "500+"
     },
     {
       "rank": 2,
-      "keyword": "이언주",
-      "traffic": "200+"
-    },
-    {
-      "rank": 3,
-      "keyword": "연세대",
-      "traffic": "100+"
-    },
-    {
-      "rank": 4,
-      "keyword": "심형탁",
-      "traffic": "100+"
-    },
-    {
-      "rank": 5,
-      "keyword": "김희애",
-      "traffic": "200+"
-    },
-    {
-      "rank": 6,
-      "keyword": "제주대 학생회장",
+      "keyword": "복권",
       "traffic": "1000+"
     },
     {
+      "rank": 3,
+      "keyword": "보험",
+      "traffic": "200+"
+    },
+    {
+      "rank": 4,
+      "keyword": "대구광역시",
+      "traffic": "200+"
+    },
+    {
+      "rank": 5,
+      "keyword": "김민석",
+      "traffic": "500+"
+    },
+    {
+      "rank": 6,
+      "keyword": "al-ahli vs al-nassr",
+      "traffic": "500+"
+    },
+    {
       "rank": 7,
-      "keyword": "항공 승무원",
-      "traffic": "100+"
+      "keyword": "al nassr",
+      "traffic": "200+"
     },
     {
       "rank": 8,
-      "keyword": "허경영",
+      "keyword": "국가보안법 폐지",
       "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "보육",
-      "traffic": "100+"
+      "keyword": "알아흘리 사우디 대 알나스르",
+      "traffic": "2000+"
     },
     {
       "rank": 10,
-      "keyword": "배구",
-      "traffic": "2000+"
+      "keyword": "고려대",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "조희대 탄핵 규탄 대학생들",
+      "keyword": "대법원장 탄핵 반대",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "이세훈 농협금융 회장 내정",
+      "keyword": "에이판 어워즈 참석",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "에이판 스타 레드카펫 참석",
-      "state": "s",
+      "keyword": "심형탁 사야, 쌍둥이 임신 소식",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "피치, 한국 AA- 등급 유지",
-      "state": "s",
+      "keyword": "김주원 10년 310억 계약",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "강성형 감독, 기쁨과 아쉬움",
-      "state": "s",
+      "keyword": "52세 오나라, 핑크 드레스와 먹방",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "심형탁♥사야 쌍둥이 임신",
-      "state": "s",
-      "change": "0"
+      "keyword": "美 PCE 물가 3.8% 상승",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 7,
-      "keyword": "박지수 32점 폭발! KB 공동 선두",
-      "state": "s",
-      "change": "0"
+      "keyword": "나는 솔로",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 8,
-      "keyword": "나는 솔로",
-      "state": "n",
-      "change": "0"
+      "keyword": "선관위 직원 구속영장 기각",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 9,
-      "keyword": "서인영, 재혼 앞두고 소식 전해",
-      "state": "n",
+      "keyword": "프랑스 내년 4월 대선 실시",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "혜리 법적 대응",
-      "state": "+",
-      "change": "17"
+      "keyword": "맨체스터 유나이티드 포체티노호",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
