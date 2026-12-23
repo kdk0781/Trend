@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-22T22:57:42.245Z",
+  "updatedAt": "2026-12-23T03:04:29.548Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "추미애",
-      "traffic": "200+"
+      "keyword": "clint eastwood",
+      "traffic": "1000+"
     },
     {
       "rank": 2,
-      "keyword": "디지털타임스",
+      "keyword": "클린트 이스트우드",
       "traffic": "2000+"
     },
     {
       "rank": 3,
-      "keyword": "대구광역시",
-      "traffic": "100+"
+      "keyword": "롯데리아",
+      "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "inter vs lazio",
-      "traffic": "200+"
+      "keyword": "사관학교",
+      "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "연금",
-      "traffic": "5000+"
+      "keyword": "페어차일드",
+      "traffic": "500+"
     },
     {
       "rank": 6,
-      "keyword": "돼지",
-      "traffic": "100+"
+      "keyword": "카를로스 카라스코",
+      "traffic": "500+"
     },
     {
       "rank": 7,
-      "keyword": "스페이스x 주가",
-      "traffic": "200+"
+      "keyword": "원자력",
+      "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "중앙일보",
-      "traffic": "100+"
+      "keyword": "헌법",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "인테르 대 라치오",
-      "traffic": "1000+"
+      "keyword": "박유천",
+      "traffic": "500+"
     },
     {
       "rank": 10,
-      "keyword": "황성빈",
-      "traffic": "2000+"
+      "keyword": "청년미래적금",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "대법원장 탄핵 반대",
+      "keyword": "2차 공공기관 지방이전 발표",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "충남 서천 3.6 지진",
+      "keyword": "김민석 발언",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "솔비, 이규한 프러포즈 대답 못해",
-      "state": "n",
-      "change": "0"
+      "keyword": "클린트 이스트우드 별세 96세",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 4,
-      "keyword": "이강인 2년 연속 KFA 선수",
-      "state": "n",
-      "change": "0"
+      "keyword": "한화 페어차일드 영입 완료",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 5,
-      "keyword": "최시훈·에일이 이혼과 과거 사진",
-      "state": "-",
-      "change": "2"
+      "keyword": "정점식 원내대표 의원총회 참석",
+      "state": "+",
+      "change": "3"
     },
     {
       "rank": 6,
-      "keyword": "크래시2 : 분노의 도로",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 7,
-      "keyword": "유흥업소 중독 남편",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 8,
-      "keyword": "차경은 이유진 결혼과 전여친 편지",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 9,
-      "keyword": "김지민, 결혼식 초대 서운해",
+      "keyword": "한은 금리 인상 시 서울 아파트값 하락",
       "state": "n",
       "change": "0"
     },
     {
+      "rank": 7,
+      "keyword": "LG전자 히트펌프 유럽 생산",
+      "state": "+",
+      "change": "2"
+    },
+    {
+      "rank": 8,
+      "keyword": "숨고 싶지 않은 에일리의 선택",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 9,
+      "keyword": "31기 순자, 방화 협박에 취소",
+      "state": "+",
+      "change": "4"
+    },
+    {
       "rank": 10,
-      "keyword": "로렌젠 KT계약 조항",
+      "keyword": "입국하는 미라 안드레예바",
       "state": "n",
       "change": "0"
     }
