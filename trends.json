@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-24T08:18:52.806Z",
+  "updatedAt": "2026-12-24T15:45:38.572Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "울진군",
-      "traffic": "100+"
+      "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "권고",
-      "traffic": "200+"
+      "keyword": "소방",
+      "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "여수시",
-      "traffic": "200+"
+      "keyword": "서장훈",
+      "traffic": "1000+"
     },
     {
       "rank": 4,
-      "keyword": "스파이더맨",
+      "keyword": "유럽 중앙은행",
       "traffic": "500+"
     },
     {
       "rank": 5,
-      "keyword": "sbs",
-      "traffic": "500+"
+      "keyword": "중소벤처기업진흥공단",
+      "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "김연아",
-      "traffic": "1000+"
+      "keyword": "이상민",
+      "traffic": "10000+"
     },
     {
       "rank": 7,
-      "keyword": "패션",
+      "keyword": "india national cricket team vs sri lanka national cricket team match scorecard",
       "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "스테픈 커리",
+      "keyword": "나홀로집에2",
       "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "조석래",
-      "traffic": "500+"
+      "keyword": "단발",
+      "traffic": "1000+"
     },
     {
       "rank": 10,
-      "keyword": "더중앙플러스",
-      "traffic": "200+"
+      "keyword": "india vs sri lanka",
+      "traffic": "2000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "김명수 1심 무죄",
+      "keyword": "공공기관 이전 반대 목소리",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "코스피 상승 마감",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 3,
-      "keyword": "인사하는 엘레나 리바키나",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 4,
-      "keyword": "신민아, 17년째 2억 기부",
+      "keyword": "가비 결혼 임신 발표",
       "state": "s",
       "change": "0"
     },
     {
-      "rank": 5,
-      "keyword": "조석래 명예회장 서울대병원 수사",
+      "rank": 3,
+      "keyword": "미스터 트롯4",
       "state": "+",
+      "change": "3"
+    },
+    {
+      "rank": 4,
+      "keyword": "김세진 감독 SOOP 위기",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 5,
+      "keyword": "이상민 이혜영 40억 빚 반박",
+      "state": "-",
       "change": "1"
     },
     {
       "rank": 6,
-      "keyword": "배현진 장동혁 징계 무효 승소",
-      "state": "n",
-      "change": "0"
+      "keyword": "김규하 합참의장 현장 점검",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 7,
-      "keyword": "발언하는 정은경 장관",
-      "state": "n",
+      "keyword": "국민연금 국내주식 운용 변화",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "동백림사건 윤이상 무죄",
-      "state": "n",
-      "change": "0"
+      "keyword": "AI 부정행위 의혹 수사",
+      "state": "+",
+      "change": "9"
     },
     {
       "rank": 9,
-      "keyword": "한성숙 총리 장애인 지원 점검",
-      "state": "-",
-      "change": "2"
+      "keyword": "장기려 박사",
+      "state": "+",
+      "change": "3"
     },
     {
       "rank": 10,
-      "keyword": "서울 아파트값 4주 연속 하락",
-      "state": "-",
-      "change": "2"
+      "keyword": "개인정보 유출 사건 발생",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
