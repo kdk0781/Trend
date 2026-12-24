@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-24T01:57:37.803Z",
+  "updatedAt": "2026-12-24T08:18:52.806Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "필라데피아 대 휴스턴",
-      "traffic": "200+"
+      "keyword": "울진군",
+      "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "대동",
+      "keyword": "권고",
       "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "디즈니",
-      "traffic": "100+"
+      "keyword": "여수시",
+      "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "제논",
-      "traffic": "200+"
+      "keyword": "스파이더맨",
+      "traffic": "500+"
     },
     {
       "rank": 5,
-      "keyword": "하나은행",
-      "traffic": "200+"
+      "keyword": "sbs",
+      "traffic": "500+"
     },
     {
       "rank": 6,
-      "keyword": "김민수",
-      "traffic": "200+"
+      "keyword": "김연아",
+      "traffic": "1000+"
     },
     {
       "rank": 7,
-      "keyword": "인천국제공항",
+      "keyword": "패션",
       "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "루닛",
+      "keyword": "스테픈 커리",
       "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "배재대",
-      "traffic": "100+"
+      "keyword": "조석래",
+      "traffic": "500+"
     },
     {
       "rank": 10,
-      "keyword": "중앙대",
+      "keyword": "더중앙플러스",
       "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "노태악 첫 소환 조사",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 2,
-      "keyword": "한준호 장관 임시국무회의 참석",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 3,
-      "keyword": "키빗업 루키아 사과문 발송",
+      "keyword": "김명수 1심 무죄",
       "state": "s",
       "change": "0"
     },
     {
+      "rank": 2,
+      "keyword": "코스피 상승 마감",
+      "state": "+",
+      "change": "1"
+    },
+    {
+      "rank": 3,
+      "keyword": "인사하는 엘레나 리바키나",
+      "state": "n",
+      "change": "0"
+    },
+    {
       "rank": 4,
-      "keyword": "코스피 1% 상승 출발",
+      "keyword": "신민아, 17년째 2억 기부",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "강태영 농협은행장 연임 성공",
+      "keyword": "조석래 명예회장 서울대병원 수사",
       "state": "+",
       "change": "1"
     },
     {
       "rank": 6,
-      "keyword": "우즈, 통산 상금 출전권 사용",
-      "state": "+",
-      "change": "5"
+      "keyword": "배현진 장동혁 징계 무효 승소",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "탄핵 규탄 대학",
-      "state": "+",
-      "change": "1"
+      "keyword": "발언하는 정은경 장관",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "아이유, 선결제 요구로 댓글창 폐쇄",
-      "state": "s",
+      "keyword": "동백림사건 윤이상 무죄",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "발언하는 한병도 원내대표",
-      "state": "s",
-      "change": "0"
+      "keyword": "한성숙 총리 장애인 지원 점검",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 10,
-      "keyword": "SK하이닉스 13조 AI반도체 펀드",
+      "keyword": "서울 아파트값 4주 연속 하락",
       "state": "-",
-      "change": "3"
+      "change": "2"
     }
   ]
 }
