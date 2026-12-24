@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-24T15:45:38.572Z",
+  "updatedAt": "2026-12-24T20:53:18.434Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-      "traffic": "200+"
-    },
-    {
-      "rank": 2,
-      "keyword": "소방",
+      "keyword": "roblox",
       "traffic": "100+"
     },
     {
+      "rank": 2,
+      "keyword": "fc온라인",
+      "traffic": "500+"
+    },
+    {
       "rank": 3,
-      "keyword": "서장훈",
-      "traffic": "1000+"
+      "keyword": "천천히 강렬하게 파트3",
+      "traffic": "100+"
     },
     {
       "rank": 4,
-      "keyword": "유럽 중앙은행",
+      "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
       "traffic": "500+"
     },
     {
       "rank": 5,
-      "keyword": "중소벤처기업진흥공단",
+      "keyword": "에어버스 a321neo",
       "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "이상민",
-      "traffic": "10000+"
+      "keyword": "소방",
+      "traffic": "100+"
     },
     {
       "rank": 7,
-      "keyword": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "traffic": "500+"
+      "keyword": "서장훈",
+      "traffic": "2000+"
     },
     {
       "rank": 8,
-      "keyword": "나홀로집에2",
-      "traffic": "200+"
+      "keyword": "유럽 중앙은행",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "단발",
-      "traffic": "1000+"
+      "keyword": "중소벤처기업진흥공단",
+      "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "india vs sri lanka",
-      "traffic": "2000+"
+      "keyword": "이상민",
+      "traffic": "20000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "공공기관 이전 반대 목소리",
+      "keyword": "성탄 대축일 미사",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "가비 결혼 임신 발표",
-      "state": "s",
+      "keyword": "정관장, KT 꺾고 3연패 탈출",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 3,
       "keyword": "미스터 트롯4",
-      "state": "+",
-      "change": "3"
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "김세진 감독 SOOP 위기",
+      "keyword": "김경록, 발라드서 트로트로 전환",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "이상민 이혜영 40억 빚 반박",
-      "state": "-",
-      "change": "1"
+      "keyword": "설현과 차승원, 최대 수혜자 된다.",
+      "state": "+",
+      "change": "12"
     },
     {
       "rank": 6,
-      "keyword": "김규하 합참의장 현장 점검",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 7,
-      "keyword": "국민연금 국내주식 운용 변화",
+      "keyword": "탄핵 규탄 집회",
       "state": "s",
       "change": "0"
     },
     {
+      "rank": 7,
+      "keyword": "양지원 고음 극찬받다",
+      "state": "n",
+      "change": "0"
+    },
+    {
       "rank": 8,
-      "keyword": "AI 부정행위 의혹 수사",
-      "state": "+",
-      "change": "9"
+      "keyword": "뉴욕증시 무역 휴전 연장 상승",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "장기려 박사",
-      "state": "+",
-      "change": "3"
+      "keyword": "가비 결혼과 임신 발표",
+      "state": "-",
+      "change": "4"
     },
     {
       "rank": 10,
-      "keyword": "개인정보 유출 사건 발생",
+      "keyword": "2026년 12월 25일",
       "state": "n",
       "change": "0"
     }
