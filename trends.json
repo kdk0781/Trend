@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-25T15:00:56.944Z",
+  "updatedAt": "2026-12-25T20:29:48.343Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "배준호",
-      "traffic": "100+"
+      "keyword": "재난지원금",
+      "traffic": "500+"
     },
     {
       "rank": 2,
-      "keyword": "천천히 강렬 하게",
+      "keyword": "nba",
       "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "시가총액",
+      "keyword": "뉴욕 대 샌안토니오",
       "traffic": "500+"
     },
     {
       "rank": 4,
-      "keyword": "성시경",
-      "traffic": "200+"
+      "keyword": "삼성전기",
+      "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "너의 그라운드",
-      "traffic": "200+"
+      "keyword": "이선민",
+      "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "미디어오늘",
-      "traffic": "100+"
-    },
-    {
-      "rank": 7,
-      "keyword": "전북 현대 모터스 fc",
+      "keyword": "대한민국",
       "traffic": "200+"
     },
     {
+      "rank": 7,
+      "keyword": "리사",
+      "traffic": "1000+"
+    },
+    {
       "rank": 8,
-      "keyword": "성심당",
-      "traffic": "500+"
+      "keyword": "임혜인",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "로이킴",
-      "traffic": "100+"
+      "keyword": "배준호",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "유로",
-      "traffic": "100+"
+      "keyword": "천천히 강렬 하게",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "굿파트너 2",
-      "state": "s",
+      "keyword": "김국희, 강렬하게 변신!",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "너의 그라운드",
+      "keyword": "자스민 파올리니 최선 다해",
       "state": "+",
       "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "자스민 파올리니 최선 다해",
-      "state": "n",
-      "change": "0"
+      "keyword": "리사 태국 집 3채",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 4,
-      "keyword": "송파구 화재 5명 부상",
-      "state": "n",
-      "change": "0"
+      "keyword": "이가 시비옹테크에 톡 으로 변경할 수 있습니다.",
+      "state": "-",
+      "change": "3"
     },
     {
       "rank": 5,
-      "keyword": "이가 시비옹테크 톡하기",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 6,
-      "keyword": "네이버클라우드 서비스 유출",
+      "keyword": "핀란드 격추 물체 러 미사일 가능성",
       "state": "s",
       "change": "0"
     },
     {
+      "rank": 6,
+      "keyword": "굿파트너 2",
+      "state": "-",
+      "change": "1"
+    },
+    {
       "rank": 7,
-      "keyword": "이태성, 류효영 영상 삭제 이유 설명",
+      "keyword": "성시경 하정우 결혼식 축가 부담",
       "state": "-",
       "change": "1"
     },
     {
       "rank": 8,
-      "keyword": "최시원, 집회 AI 사진 머쓱한 경험",
-      "state": "n",
+      "keyword": "너의 그라운드",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "김자연 신혼 크리스마스",
-      "state": "-",
-      "change": "4"
+      "keyword": "트럼프 반도체 서명 반발",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "하정우 결혼식 축가 부담",
+      "keyword": "유니클로 연봉 인상",
       "state": "n",
       "change": "0"
     }
