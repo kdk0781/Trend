@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-25T00:59:04.603Z",
+  "updatedAt": "2026-12-25T07:28:52.478Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "운세",
+      "keyword": "외야수",
       "traffic": "5000+"
     },
     {
       "rank": 2,
-      "keyword": "배당",
-      "traffic": "20000+"
+      "keyword": "당구",
+      "traffic": "1000+"
     },
     {
       "rank": 3,
-      "keyword": "해병대",
-      "traffic": "200+"
+      "keyword": "xrp 레저",
+      "traffic": "1000+"
     },
     {
       "rank": 4,
-      "keyword": "연기금",
-      "traffic": "200+"
+      "keyword": "진중권",
+      "traffic": "500+"
     },
     {
       "rank": 5,
-      "keyword": "렛츠런파크 영천",
+      "keyword": "김제시",
       "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "양양군",
-      "traffic": "200+"
+      "keyword": "홍대",
+      "traffic": "100+"
     },
     {
       "rank": 7,
-      "keyword": "동원그룹",
+      "keyword": "두산 베어스",
       "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "다윈 누녜스",
-      "traffic": "500+"
-    },
-    {
-      "rank": 9,
-      "keyword": "삼성역",
+      "keyword": "제주시",
       "traffic": "100+"
     },
     {
+      "rank": 9,
+      "keyword": "땅집고",
+      "traffic": "2000+"
+    },
+    {
       "rank": 10,
-      "keyword": "류현진",
-      "traffic": "200+"
+      "keyword": "고양 소노 대 울산 현대모비스",
+      "traffic": "500+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "진도 해상 선박 충돌 대응",
+      "keyword": "관세청 웹 해킹 86만명 유출",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "오현규 9호골 베식타시 16강행",
-      "state": "+",
+      "keyword": "오세훈 서울역 방문",
+      "state": "-",
       "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "허경환 예비 신부 최초 공개",
+      "keyword": "SBS 가요대전 참석한 그룹들",
       "state": "+",
-      "change": "1"
+      "change": "4"
     },
     {
       "rank": 4,
-      "keyword": "트럼프 반도체 수출법 서명 예정",
-      "state": "+",
-      "change": "6"
+      "keyword": "아리나 사발렌카 준결승",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "상간녀 연락 끊기자 출산 날 운",
-      "state": "n",
-      "change": "0"
+      "keyword": "장흥서 주택 화재 3명 사망",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 6,
-      "keyword": "월 2만원 약속 깨짐",
-      "state": "n",
-      "change": "0"
+      "keyword": "남아공 축구대회 낙뢰 6명 사망",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 7,
-      "keyword": "의사 염증 강성연",
-      "state": "n",
+      "keyword": "집중심리 기자회견",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "농협 조합장 유죄 확정",
+      "keyword": "가비 예비신랑 로브 생방송 등장",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "최태원 9440억 분쟁 종결",
+      "keyword": "투컷에게 타블로 사망",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "버리지 말걸 장난감",
+      "keyword": "모두아이, 클로드 부럽지 않다",
       "state": "n",
       "change": "0"
     }
