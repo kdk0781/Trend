@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-24T20:53:18.434Z",
+  "updatedAt": "2026-12-25T00:59:04.603Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "roblox",
-      "traffic": "100+"
+      "keyword": "운세",
+      "traffic": "5000+"
     },
     {
       "rank": 2,
-      "keyword": "fc온라인",
-      "traffic": "500+"
+      "keyword": "배당",
+      "traffic": "20000+"
     },
     {
       "rank": 3,
-      "keyword": "천천히 강렬하게 파트3",
-      "traffic": "100+"
+      "keyword": "해병대",
+      "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-      "traffic": "500+"
+      "keyword": "연기금",
+      "traffic": "200+"
     },
     {
       "rank": 5,
-      "keyword": "에어버스 a321neo",
+      "keyword": "렛츠런파크 영천",
       "traffic": "100+"
     },
     {
       "rank": 6,
-      "keyword": "소방",
-      "traffic": "100+"
+      "keyword": "양양군",
+      "traffic": "200+"
     },
     {
       "rank": 7,
-      "keyword": "서장훈",
-      "traffic": "2000+"
+      "keyword": "동원그룹",
+      "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "유럽 중앙은행",
+      "keyword": "다윈 누녜스",
       "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "중소벤처기업진흥공단",
+      "keyword": "삼성역",
       "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "이상민",
-      "traffic": "20000+"
+      "keyword": "류현진",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "성탄 대축일 미사",
-      "state": "s",
+      "keyword": "진도 해상 선박 충돌 대응",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "정관장, KT 꺾고 3연패 탈출",
-      "state": "n",
-      "change": "0"
+      "keyword": "오현규 9호골 베식타시 16강행",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "미스터 트롯4",
-      "state": "s",
-      "change": "0"
+      "keyword": "허경환 예비 신부 최초 공개",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 4,
-      "keyword": "김경록, 발라드서 트로트로 전환",
+      "keyword": "트럼프 반도체 수출법 서명 예정",
+      "state": "+",
+      "change": "6"
+    },
+    {
+      "rank": 5,
+      "keyword": "상간녀 연락 끊기자 출산 날 운",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 5,
-      "keyword": "설현과 차승원, 최대 수혜자 된다.",
-      "state": "+",
-      "change": "12"
-    },
-    {
       "rank": 6,
-      "keyword": "탄핵 규탄 집회",
-      "state": "s",
+      "keyword": "월 2만원 약속 깨짐",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "양지원 고음 극찬받다",
+      "keyword": "의사 염증 강성연",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "뉴욕증시 무역 휴전 연장 상승",
+      "keyword": "농협 조합장 유죄 확정",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "가비 결혼과 임신 발표",
-      "state": "-",
-      "change": "4"
+      "keyword": "최태원 9440억 분쟁 종결",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "2026년 12월 25일",
+      "keyword": "버리지 말걸 장난감",
       "state": "n",
       "change": "0"
     }
