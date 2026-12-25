@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-25T07:28:52.478Z",
+  "updatedAt": "2026-12-25T15:00:56.944Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "외야수",
-      "traffic": "5000+"
-    },
-    {
-      "rank": 2,
-      "keyword": "당구",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 3,
-      "keyword": "xrp 레저",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 4,
-      "keyword": "진중권",
-      "traffic": "500+"
-    },
-    {
-      "rank": 5,
-      "keyword": "김제시",
+      "keyword": "배준호",
       "traffic": "100+"
     },
     {
+      "rank": 2,
+      "keyword": "천천히 강렬 하게",
+      "traffic": "200+"
+    },
+    {
+      "rank": 3,
+      "keyword": "시가총액",
+      "traffic": "500+"
+    },
+    {
+      "rank": 4,
+      "keyword": "성시경",
+      "traffic": "200+"
+    },
+    {
+      "rank": 5,
+      "keyword": "너의 그라운드",
+      "traffic": "200+"
+    },
+    {
       "rank": 6,
-      "keyword": "홍대",
+      "keyword": "미디어오늘",
       "traffic": "100+"
     },
     {
       "rank": 7,
-      "keyword": "두산 베어스",
-      "traffic": "500+"
+      "keyword": "전북 현대 모터스 fc",
+      "traffic": "200+"
     },
     {
       "rank": 8,
-      "keyword": "제주시",
-      "traffic": "100+"
+      "keyword": "성심당",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "땅집고",
-      "traffic": "2000+"
+      "keyword": "로이킴",
+      "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "고양 소노 대 울산 현대모비스",
-      "traffic": "500+"
+      "keyword": "유로",
+      "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "관세청 웹 해킹 86만명 유출",
-      "state": "n",
+      "keyword": "굿파트너 2",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "오세훈 서울역 방문",
-      "state": "-",
+      "keyword": "너의 그라운드",
+      "state": "+",
       "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "SBS 가요대전 참석한 그룹들",
-      "state": "+",
-      "change": "4"
+      "keyword": "자스민 파올리니 최선 다해",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "아리나 사발렌카 준결승",
+      "keyword": "송파구 화재 5명 부상",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "장흥서 주택 화재 3명 사망",
-      "state": "+",
-      "change": "2"
+      "keyword": "이가 시비옹테크 톡하기",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "남아공 축구대회 낙뢰 6명 사망",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 7,
-      "keyword": "집중심리 기자회견",
+      "keyword": "네이버클라우드 서비스 유출",
       "state": "s",
       "change": "0"
     },
     {
+      "rank": 7,
+      "keyword": "이태성, 류효영 영상 삭제 이유 설명",
+      "state": "-",
+      "change": "1"
+    },
+    {
       "rank": 8,
-      "keyword": "가비 예비신랑 로브 생방송 등장",
+      "keyword": "최시원, 집회 AI 사진 머쓱한 경험",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "투컷에게 타블로 사망",
-      "state": "n",
-      "change": "0"
+      "keyword": "김자연 신혼 크리스마스",
+      "state": "-",
+      "change": "4"
     },
     {
       "rank": 10,
-      "keyword": "모두아이, 클로드 부럽지 않다",
+      "keyword": "하정우 결혼식 축가 부담",
       "state": "n",
       "change": "0"
     }
