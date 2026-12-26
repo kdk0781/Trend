@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-26T06:23:53.901Z",
+  "updatedAt": "2026-12-26T13:32:25.496Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "한반도",
+      "keyword": "로또1256",
       "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "한화시스템",
+      "keyword": "면세점",
       "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "warriors vs nuggets",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 4,
-      "keyword": "육상 경기",
-      "traffic": "200+"
-    },
-    {
-      "rank": 5,
-      "keyword": "원주 db 대 안양 정관장",
+      "keyword": "aston villa vs leeds",
       "traffic": "500+"
     },
     {
+      "rank": 4,
+      "keyword": "사고",
+      "traffic": "500+"
+    },
+    {
+      "rank": 5,
+      "keyword": "한갱",
+      "traffic": "200+"
+    },
+    {
       "rank": 6,
-      "keyword": "항소",
-      "traffic": "100+"
+      "keyword": "애스턴 빌라 대 리즈 유나이티드",
+      "traffic": "2000+"
     },
     {
       "rank": 7,
-      "keyword": "클리프 부스의 더 뻔뻔한 모험",
-      "traffic": "200+"
+      "keyword": "weather tomorrow",
+      "traffic": "5000+"
     },
     {
       "rank": 8,
-      "keyword": "운임",
-      "traffic": "200+"
+      "keyword": "천궁",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "카드론",
-      "traffic": "100+"
+      "keyword": "김원효",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "주주",
-      "traffic": "2000+"
+      "keyword": "cuaca besok",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "대법원장 탄핵 반대",
+      "keyword": "미라 안드레예바 강하게",
       "state": "+",
-      "change": "4"
+      "change": "1"
     },
     {
       "rank": 2,
-      "keyword": "굿파트너 2",
+      "keyword": "사랑이 온다",
       "state": "-",
       "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "엘레나 리바키나 1위 런칭",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 4,
-      "keyword": "800억 대작, 세트장에 간판 400개",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 5,
-      "keyword": "자녀 태우고 음주운전 택시 추돌",
-      "state": "-",
-      "change": "3"
-    },
-    {
-      "rank": 6,
-      "keyword": "너의 그라운드",
+      "keyword": "연예대상 참석한 팀",
       "state": "s",
       "change": "0"
     },
     {
-      "rank": 7,
-      "keyword": "노로바이러스 7주 증가",
+      "rank": 4,
+      "keyword": "안성재 7개월 만에 복귀",
       "state": "n",
       "change": "0"
+    },
+    {
+      "rank": 5,
+      "keyword": "김민석, 음주 후 은퇴 결정",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 6,
+      "keyword": "베스티 직접 찾아 복구 역주행 노력",
+      "state": "-",
+      "change": "1"
+    },
+    {
+      "rank": 7,
+      "keyword": "문무 관련 소식 업데이트",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 8,
-      "keyword": "크래비티, 전원 재계약 완료",
-      "state": "+",
-      "change": "4"
+      "keyword": "장나라 200억 또 기부",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "횡령 기소됐지만 1심서",
-      "state": "n",
-      "change": "0"
+      "keyword": "학생총회 참여 중인 동국대생",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 10,
-      "keyword": "김민재, 故 이선균 3주기 추모",
-      "state": "n",
-      "change": "0"
+      "keyword": "이가 시비몽테크, 강한 서브",
+      "state": "-",
+      "change": "2"
     }
   ]
 }
