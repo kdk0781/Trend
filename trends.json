@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-26T00:26:08.424Z",
+  "updatedAt": "2026-12-26T06:23:53.901Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "오은영",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 2,
-      "keyword": "드라마",
-      "traffic": "5000+"
-    },
-    {
-      "rank": 3,
-      "keyword": "헌법",
+      "keyword": "한반도",
       "traffic": "200+"
     },
     {
+      "rank": 2,
+      "keyword": "한화시스템",
+      "traffic": "100+"
+    },
+    {
+      "rank": 3,
+      "keyword": "warriors vs nuggets",
+      "traffic": "1000+"
+    },
+    {
       "rank": 4,
-      "keyword": "루이바오",
+      "keyword": "육상 경기",
       "traffic": "200+"
     },
     {
       "rank": 5,
-      "keyword": "도널드 j. 트럼프",
+      "keyword": "원주 db 대 안양 정관장",
       "traffic": "500+"
     },
     {
       "rank": 6,
-      "keyword": "안유진",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 7,
-      "keyword": "매일경제신문",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 8,
-      "keyword": "적금",
+      "keyword": "항소",
       "traffic": "100+"
     },
     {
+      "rank": 7,
+      "keyword": "클리프 부스의 더 뻔뻔한 모험",
+      "traffic": "200+"
+    },
+    {
+      "rank": 8,
+      "keyword": "운임",
+      "traffic": "200+"
+    },
+    {
       "rank": 9,
-      "keyword": "sk하이닉스",
-      "traffic": "2000+"
+      "keyword": "카드론",
+      "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "육군",
-      "traffic": "200+"
+      "keyword": "주주",
+      "traffic": "2000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "굿파트너 2",
-      "state": "s",
-      "change": "0"
+      "keyword": "대법원장 탄핵 반대",
+      "state": "+",
+      "change": "4"
     },
     {
       "rank": 2,
-      "keyword": "북한 삼지연시 스키휴양지",
-      "state": "s",
-      "change": "0"
+      "keyword": "굿파트너 2",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "송혜교·공유 강렬한 전편 공개",
-      "state": "s",
+      "keyword": "엘레나 리바키나 1위 런칭",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "30주년 노브레인 인터뷰",
-      "state": "s",
-      "change": "0"
+      "keyword": "800억 대작, 세트장에 간판 400개",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 5,
+      "keyword": "자녀 태우고 음주운전 택시 추돌",
+      "state": "-",
+      "change": "3"
+    },
+    {
+      "rank": 6,
       "keyword": "너의 그라운드",
       "state": "s",
       "change": "0"
     },
     {
-      "rank": 6,
-      "keyword": "차은우와 리사, 결혼하고파",
-      "state": "n",
-      "change": "0"
-    },
-    {
       "rank": 7,
-      "keyword": "45세 새신부와 70세 고문",
+      "keyword": "노로바이러스 7주 증가",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "서인영, 오늘 6세 연상 결혼",
-      "state": "n",
-      "change": "0"
+      "keyword": "크래비티, 전원 재계약 완료",
+      "state": "+",
+      "change": "4"
     },
     {
       "rank": 9,
-      "keyword": "이상민 40억 빚 대납 이혜영 주장은 거짓",
+      "keyword": "횡령 기소됐지만 1심서",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "이완 이보미 투샷 근황",
+      "keyword": "김민재, 故 이선균 3주기 추모",
       "state": "n",
       "change": "0"
     }
