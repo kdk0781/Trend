@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-26T13:32:25.496Z",
+  "updatedAt": "2026-12-26T18:19:11.363Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "로또1256",
+      "keyword": "에버튼 대 선덜랜드 순위",
       "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "면세점",
+      "keyword": "엄지성",
       "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "aston villa vs leeds",
-      "traffic": "500+"
-    },
-    {
-      "rank": 4,
-      "keyword": "사고",
-      "traffic": "500+"
-    },
-    {
-      "rank": 5,
-      "keyword": "한갱",
-      "traffic": "200+"
-    },
-    {
-      "rank": 6,
-      "keyword": "애스턴 빌라 대 리즈 유나이티드",
+      "keyword": "헐 시티 대 리버풀",
       "traffic": "2000+"
     },
     {
-      "rank": 7,
-      "keyword": "weather tomorrow",
-      "traffic": "5000+"
+      "rank": 4,
+      "keyword": "레스터 시티 대 afc 윔블던",
+      "traffic": "100+"
     },
     {
-      "rank": 8,
-      "keyword": "천궁",
+      "rank": 5,
+      "keyword": "기사",
       "traffic": "500+"
     },
     {
-      "rank": 9,
-      "keyword": "김원효",
+      "rank": 6,
+      "keyword": "웨스트 햄 대 노리치 시티",
       "traffic": "200+"
     },
     {
-      "rank": 10,
-      "keyword": "cuaca besok",
+      "rank": 7,
+      "keyword": "군함",
       "traffic": "200+"
+    },
+    {
+      "rank": 8,
+      "keyword": "임종훈",
+      "traffic": "200+"
+    },
+    {
+      "rank": 9,
+      "keyword": "셀틱 대 머더웰",
+      "traffic": "500+"
+    },
+    {
+      "rank": 10,
+      "keyword": "spurs vs bournemouth",
+      "traffic": "500+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "미라 안드레예바 강하게",
-      "state": "+",
-      "change": "1"
+      "keyword": "미라 안드레예바, 강타",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "사랑이 온다",
-      "state": "-",
-      "change": "1"
+      "keyword": "2026 KBS 연예대상 소식",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "연예대상 참석한 팀",
+      "keyword": "동국대 학생총회 참석",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "안성재 7개월 만에 복귀",
-      "state": "n",
-      "change": "0"
+      "keyword": "스키문화휴양지 둘러보는 김정은",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 5,
-      "keyword": "김민석, 음주 후 은퇴 결정",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 6,
-      "keyword": "베스티 직접 찾아 복구 역주행 노력",
+      "keyword": "이가 시비몽테크 서브강타",
       "state": "-",
       "change": "1"
     },
     {
-      "rank": 7,
-      "keyword": "문무 관련 소식 업데이트",
+      "rank": 6,
+      "keyword": "유재석 신인상 시상",
       "state": "+",
-      "change": "2"
+      "change": "3"
+    },
+    {
+      "rank": 7,
+      "keyword": "가비, 결혼과 DJ상 수상",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 8,
-      "keyword": "장나라 200억 또 기부",
+      "keyword": "사법독립 수호 토요시민문화제",
+      "state": "+",
+      "change": "3"
+    },
+    {
+      "rank": 9,
+      "keyword": "신의 구슬",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 9,
-      "keyword": "학생총회 참여 중인 동국대생",
-      "state": "-",
-      "change": "2"
-    },
-    {
       "rank": 10,
-      "keyword": "이가 시비몽테크, 강한 서브",
-      "state": "-",
-      "change": "2"
+      "keyword": "사랑이 온다",
+      "state": "s",
+      "change": "0"
     }
   ]
 }
