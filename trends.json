@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-27T19:11:32.383Z",
+  "updatedAt": "2026-12-27T22:53:51.792Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "맨유",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 2,
-      "keyword": "무료중계",
-      "traffic": "100+"
-    },
-    {
-      "rank": 3,
-      "keyword": "แมนยู พบ ฟอเรสต์",
+      "keyword": "조세",
       "traffic": "200+"
     },
     {
+      "rank": 2,
+      "keyword": "날씨",
+      "traffic": "200000+"
+    },
+    {
+      "rank": 3,
+      "keyword": "ลำดับของ คริสตัลพาเลซ พบ อาร์เซนอล",
+      "traffic": "500+"
+    },
+    {
       "rank": 4,
-      "keyword": "알나스르",
-      "traffic": "100+"
+      "keyword": "สภาพอากาศ",
+      "traffic": "1000+"
     },
     {
       "rank": 5,
-      "keyword": "man utd đấu với nottm forest",
+      "keyword": "klasemen manchester united f.c. vs nottingham forest",
       "traffic": "200+"
     },
     {
       "rank": 6,
-      "keyword": "굴",
+      "keyword": "김다현",
       "traffic": "100+"
     },
     {
       "rank": 7,
-      "keyword": "man utd vs nottm forest",
-      "traffic": "1000+"
+      "keyword": "소득세",
+      "traffic": "100+"
     },
     {
       "rank": 8,
-      "keyword": "맨유 대 노팅엄 포레스트",
-      "traffic": "20000+"
+      "keyword": "신인감독 김연경",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "알나스르 대 알와슬",
-      "traffic": "1000+"
+      "keyword": "thứ hạng của man utd gặp nottingham forest",
+      "traffic": "500+"
     },
     {
       "rank": 10,
-      "keyword": "주앙 페드루",
+      "keyword": "ลำดับของ แมนยู พบ ฟอเรสต์",
       "traffic": "1000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "신의 구슬",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 2,
-      "keyword": "대법원장 규탄 결의안",
+      "keyword": "트럼프 반도체 법 서명 안 해",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 3,
-      "keyword": "허경환 예비신부는 9세 연하.",
+      "rank": 2,
+      "keyword": "올해의 트로피 시상",
       "state": "s",
       "change": "0"
     },
     {
+      "rank": 3,
+      "keyword": "허경환 예비신부 이세희 닮음",
+      "state": "n",
+      "change": "0"
+    },
+    {
       "rank": 4,
-      "keyword": "SLL 결승 입장",
+      "keyword": "연합뉴스와 인터뷰하는 의장",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "굿파트너 20.1% 1위!",
+      "keyword": "신의 구슬",
       "state": "-",
-      "change": "1"
+      "change": "2"
     },
     {
       "rank": 6,
-      "keyword": "임직원 개인정보 유출",
-      "state": "+",
-      "change": "1"
+      "keyword": "아침까지 눈 걱정",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 7,
-      "keyword": "한시현, 기프트로 성장",
+      "keyword": "장나라 김혜윤 굿파트너 1위",
       "state": "-",
       "change": "2"
     },
     {
       "rank": 8,
-      "keyword": "수도권 전철 13회 추가 운행",
-      "state": "+",
-      "change": "1"
+      "keyword": "맨유 무실점 승리! 2-0 격파",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "너의 그라운드",
+      "keyword": "조희대 탄핵 규탄 계속된다",
       "state": "+",
-      "change": "1"
+      "change": "3"
     },
     {
       "rank": 10,
-      "keyword": "사랑이 온다 혼란의 인연",
+      "keyword": "사돈 인연과 사랑",
       "state": "-",
-      "change": "2"
+      "change": "1"
     }
   ]
 }
