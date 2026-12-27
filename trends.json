@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-27T01:23:45.303Z",
+  "updatedAt": "2026-12-27T07:29:46.574Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "서희원",
-      "traffic": "2000+"
+      "keyword": "사발렌카",
+      "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "박승규",
-      "traffic": "200+"
+      "keyword": "최용수",
+      "traffic": "1000+"
     },
     {
       "rank": 3,
-      "keyword": "thứ hạng của newcastle gặp man city",
-      "traffic": "200+"
-    },
-    {
-      "rank": 4,
-      "keyword": "한화오션",
+      "keyword": "박지훈 두산",
       "traffic": "500+"
     },
     {
+      "rank": 4,
+      "keyword": "크리스 페덱",
+      "traffic": "1000+"
+    },
+    {
       "rank": 5,
-      "keyword": "조상우",
-      "traffic": "200+"
+      "keyword": "서울 sk 대 울산 현대모비스",
+      "traffic": "500+"
     },
     {
       "rank": 6,
-      "keyword": "lg이노텍",
-      "traffic": "200+"
+      "keyword": "대구 한국가스공사 대 썬더스",
+      "traffic": "1000+"
     },
     {
       "rank": 7,
-      "keyword": "부동산",
-      "traffic": "5000+"
+      "keyword": "장흥군",
+      "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "kia 타이거즈",
-      "traffic": "2000+"
+      "keyword": "도루",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "이재명",
-      "traffic": "2000+"
+      "keyword": "철도",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "증여",
-      "traffic": "1000+"
+      "keyword": "자녀",
+      "traffic": "500+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "SK하이닉스 HBM4E 양산 시작",
+      "keyword": "탄핵소추단 법률대리인단 기자간담회",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "김민수 연속골 3경기",
-      "state": "+",
-      "change": "1"
+      "keyword": "미라 안드레예바 인사",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "김영희 KBS 대상 수상",
+      "keyword": "구호 외치는 장동혁",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "하나금융 갤러리 카페 오픈",
-      "state": "n",
-      "change": "0"
+      "keyword": "굿파트너 2",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 5,
-      "keyword": "허경환 예비신부 배우 닮았다",
+      "keyword": "LG 박지훈 지명",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "오세훈 서울시장 신년",
+      "keyword": "2026 KBS 연예대상 소식",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "부동산 상위 1% 문턱 34억원",
+      "keyword": "오세훈 1인 시위 진행",
       "state": "+",
-      "change": "2"
+      "change": "1"
     },
     {
       "rank": 8,
-      "keyword": "이정현 오늘 비연예인과 결혼",
-      "state": "n",
-      "change": "0"
+      "keyword": "사랑이 온다",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 9,
-      "keyword": "송혜교와 설현, 천천히 강렬하게",
+      "keyword": "세종 이전 반대 직원들",
       "state": "+",
-      "change": "16"
+      "change": "1"
     },
     {
       "rank": 10,
-      "keyword": "오후부터 눈비 밤사이 강한",
-      "state": "n",
-      "change": "0"
+      "keyword": "상위 1% 34억 필요",
+      "state": "+",
+      "change": "1"
     }
   ]
 }
