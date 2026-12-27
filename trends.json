@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-27T14:44:38.101Z",
+  "updatedAt": "2026-12-27T19:11:32.383Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "청담동",
-      "traffic": "500+"
+      "keyword": "맨유",
+      "traffic": "2000+"
     },
     {
       "rank": 2,
-      "keyword": "한국경제신문사",
+      "keyword": "무료중계",
       "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "coventry vs chelsea",
-      "traffic": "500+"
+      "keyword": "แมนยู พบ ฟอเรสต์",
+      "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "india vs sri lanka",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "이원석",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 6,
-      "keyword": "기프트",
-      "traffic": "500+"
-    },
-    {
-      "rank": 7,
-      "keyword": "한경",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 8,
-      "keyword": "한국남부발전",
+      "keyword": "알나스르",
       "traffic": "100+"
     },
     {
+      "rank": 5,
+      "keyword": "man utd đấu với nottm forest",
+      "traffic": "200+"
+    },
+    {
+      "rank": 6,
+      "keyword": "굴",
+      "traffic": "100+"
+    },
+    {
+      "rank": 7,
+      "keyword": "man utd vs nottm forest",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 8,
+      "keyword": "맨유 대 노팅엄 포레스트",
+      "traffic": "20000+"
+    },
+    {
       "rank": 9,
-      "keyword": "허경환 나이",
-      "traffic": "500+"
+      "keyword": "알나스르 대 알와슬",
+      "traffic": "1000+"
     },
     {
       "rank": 10,
-      "keyword": "신유빈",
+      "keyword": "주앙 페드루",
       "traffic": "1000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "허경환 예비 신부 공개",
+      "keyword": "신의 구슬",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "한시현, 기프트로 성장!",
-      "state": "+",
-      "change": "1"
+      "keyword": "대법원장 규탄 결의안",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 3,
+      "keyword": "허경환 예비신부는 9세 연하.",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 4,
+      "keyword": "SLL 결승 입장",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 5,
+      "keyword": "굿파트너 20.1% 1위!",
+      "state": "-",
+      "change": "1"
+    },
+    {
+      "rank": 6,
       "keyword": "임직원 개인정보 유출",
       "state": "+",
       "change": "1"
     },
     {
-      "rank": 4,
-      "keyword": "장나라 김혜윤 굿파트너 1위",
+      "rank": 7,
+      "keyword": "한시현, 기프트로 성장",
+      "state": "-",
+      "change": "2"
+    },
+    {
+      "rank": 8,
+      "keyword": "수도권 전철 13회 추가 운행",
       "state": "+",
       "change": "1"
     },
     {
-      "rank": 5,
-      "keyword": "집값 실질가치 이하까지 개입 안 해",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 6,
-      "keyword": "SLL 결승 무대 출격",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 7,
-      "keyword": "대법원장 규탄 결의안",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 8,
-      "keyword": "트럼프 쿠바 군사행동 반발",
-      "state": "n",
-      "change": "0"
-    },
-    {
       "rank": 9,
-      "keyword": "LG가 투수 외면한 이유는?",
-      "state": "n",
-      "change": "0"
+      "keyword": "너의 그라운드",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 10,
-      "keyword": "류현진 이대호 연락 불통",
-      "state": "n",
-      "change": "0"
+      "keyword": "사랑이 온다 혼란의 인연",
+      "state": "-",
+      "change": "2"
     }
   ]
 }
