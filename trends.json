@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-27T07:29:46.574Z",
+  "updatedAt": "2026-12-27T14:44:38.101Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "사발렌카",
-      "traffic": "100+"
+      "keyword": "청담동",
+      "traffic": "500+"
     },
     {
       "rank": 2,
-      "keyword": "최용수",
-      "traffic": "1000+"
+      "keyword": "한국경제신문사",
+      "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "박지훈 두산",
+      "keyword": "coventry vs chelsea",
       "traffic": "500+"
     },
     {
       "rank": 4,
-      "keyword": "크리스 페덱",
-      "traffic": "1000+"
+      "keyword": "india vs sri lanka",
+      "traffic": "2000+"
     },
     {
       "rank": 5,
-      "keyword": "서울 sk 대 울산 현대모비스",
-      "traffic": "500+"
-    },
-    {
-      "rank": 6,
-      "keyword": "대구 한국가스공사 대 썬더스",
+      "keyword": "이원석",
       "traffic": "1000+"
     },
     {
-      "rank": 7,
-      "keyword": "장흥군",
+      "rank": 6,
+      "keyword": "기프트",
       "traffic": "500+"
+    },
+    {
+      "rank": 7,
+      "keyword": "한경",
+      "traffic": "2000+"
     },
     {
       "rank": 8,
-      "keyword": "도루",
-      "traffic": "500+"
+      "keyword": "한국남부발전",
+      "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "철도",
-      "traffic": "200+"
+      "keyword": "허경환 나이",
+      "traffic": "500+"
     },
     {
       "rank": 10,
-      "keyword": "자녀",
-      "traffic": "500+"
+      "keyword": "신유빈",
+      "traffic": "1000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "탄핵소추단 법률대리인단 기자간담회",
+      "keyword": "허경환 예비 신부 공개",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "미라 안드레예바 인사",
-      "state": "s",
-      "change": "0"
+      "keyword": "한시현, 기프트로 성장!",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "구호 외치는 장동혁",
-      "state": "n",
-      "change": "0"
+      "keyword": "임직원 개인정보 유출",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 4,
-      "keyword": "굿파트너 2",
+      "keyword": "장나라 김혜윤 굿파트너 1위",
       "state": "+",
-      "change": "2"
+      "change": "1"
     },
     {
       "rank": 5,
-      "keyword": "LG 박지훈 지명",
-      "state": "s",
+      "keyword": "집값 실질가치 이하까지 개입 안 해",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "2026 KBS 연예대상 소식",
-      "state": "n",
+      "keyword": "SLL 결승 무대 출격",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "오세훈 1인 시위 진행",
-      "state": "+",
-      "change": "1"
+      "keyword": "대법원장 규탄 결의안",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "사랑이 온다",
-      "state": "+",
-      "change": "1"
+      "keyword": "트럼프 쿠바 군사행동 반발",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "세종 이전 반대 직원들",
-      "state": "+",
-      "change": "1"
+      "keyword": "LG가 투수 외면한 이유는?",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "상위 1% 34억 필요",
-      "state": "+",
-      "change": "1"
+      "keyword": "류현진 이대호 연락 불통",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
