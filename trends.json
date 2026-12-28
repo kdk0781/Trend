@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-27T22:53:51.792Z",
+  "updatedAt": "2026-12-28T02:33:37.566Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "조세",
-      "traffic": "200+"
+      "keyword": "김민재",
+      "traffic": "5000+"
     },
     {
       "rank": 2,
-      "keyword": "날씨",
-      "traffic": "200000+"
+      "keyword": "난방",
+      "traffic": "1000+"
     },
     {
       "rank": 3,
-      "keyword": "ลำดับของ คริสตัลพาเลซ พบ อาร์เซนอล",
+      "keyword": "음주 운전",
       "traffic": "500+"
     },
     {
       "rank": 4,
-      "keyword": "สภาพอากาศ",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "klasemen manchester united f.c. vs nottingham forest",
+      "keyword": "고덕역",
       "traffic": "200+"
     },
     {
-      "rank": 6,
-      "keyword": "김다현",
+      "rank": 5,
+      "keyword": "카를로스 발레바",
       "traffic": "100+"
+    },
+    {
+      "rank": 6,
+      "keyword": "kf-21 보라매",
+      "traffic": "1000+"
     },
     {
       "rank": 7,
-      "keyword": "소득세",
-      "traffic": "100+"
+      "keyword": "이효리",
+      "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "신인감독 김연경",
-      "traffic": "500+"
+      "keyword": "극우",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "thứ hạng của man utd gặp nottingham forest",
-      "traffic": "500+"
+      "keyword": "정치",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "ลำดับของ แมนยู พบ ฟอเรสต์",
-      "traffic": "1000+"
+      "keyword": "연말정산",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "트럼프 반도체 법 서명 안 해",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 2,
-      "keyword": "올해의 트로피 시상",
+      "keyword": "청년 일자리 연석회의",
       "state": "s",
       "change": "0"
     },
     {
+      "rank": 2,
+      "keyword": "하이닉스 주가 목표가 유지",
+      "state": "+",
+      "change": "3"
+    },
+    {
       "rank": 3,
-      "keyword": "허경환 예비신부 이세희 닮음",
+      "keyword": "홍경 최현욱 백승환 출연 확정",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "연합뉴스와 인터뷰하는 의장",
+      "keyword": "선관위 특검 노태악",
+      "state": "-",
+      "change": "1"
+    },
+    {
+      "rank": 5,
+      "keyword": "대모 타라소바 별세",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 5,
-      "keyword": "신의 구슬",
-      "state": "-",
-      "change": "2"
-    },
-    {
       "rank": 6,
-      "keyword": "아침까지 눈 걱정",
-      "state": "-",
-      "change": "2"
+      "keyword": "숙박 취소시 200% 요금 배상",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "장나라 김혜윤 굿파트너 1위",
-      "state": "-",
+      "keyword": "코스피 하락 시작",
+      "state": "+",
       "change": "2"
     },
     {
       "rank": 8,
-      "keyword": "맨유 무실점 승리! 2-0 격파",
-      "state": "n",
-      "change": "0"
+      "keyword": "박민혁과 국혜민 결혼 러브스토리",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 9,
-      "keyword": "조희대 탄핵 규탄 계속된다",
-      "state": "+",
-      "change": "3"
+      "keyword": "이종석 전 헌법재판소장",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 10,
-      "keyword": "사돈 인연과 사랑",
+      "keyword": "장나라 김혜윤 굿파트너 1위",
       "state": "-",
       "change": "1"
     }
