@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-28T10:17:29.765Z",
+  "updatedAt": "2026-12-28T20:52:06.950Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "노종면",
+      "keyword": "전라남도",
       "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "장동혁",
-      "traffic": "500+"
-    },
-    {
-      "rank": 3,
-      "keyword": "이스라엘",
-      "traffic": "200+"
-    },
-    {
-      "rank": 4,
-      "keyword": "탄핵",
-      "traffic": "20000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "강남구",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 6,
-      "keyword": "파라타항공",
+      "keyword": "롯데그룹",
       "traffic": "100+"
     },
     {
-      "rank": 7,
-      "keyword": "권력 분립",
-      "traffic": "5000+"
-    },
-    {
-      "rank": 8,
-      "keyword": "황연주",
-      "traffic": "500+"
-    },
-    {
-      "rank": 9,
-      "keyword": "방탄소년단",
+      "rank": 3,
+      "keyword": "삼성",
       "traffic": "2000+"
     },
     {
-      "rank": 10,
-      "keyword": "이해욱",
+      "rank": 4,
+      "keyword": "옥주현",
+      "traffic": "2000+"
+    },
+    {
+      "rank": 5,
+      "keyword": "달 착륙",
+      "traffic": "500+"
+    },
+    {
+      "rank": 6,
+      "keyword": "카카오",
+      "traffic": "200+"
+    },
+    {
+      "rank": 7,
+      "keyword": "화사",
+      "traffic": "100+"
+    },
+    {
+      "rank": 8,
+      "keyword": "에이티즈",
+      "traffic": "100+"
+    },
+    {
+      "rank": 9,
+      "keyword": "서울 이랜드 fc",
       "traffic": "1000+"
+    },
+    {
+      "rank": 10,
+      "keyword": "서울 경전철 서부선",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "트럼프 쿠바 공습",
-      "state": "n",
+      "keyword": "김민석 징계 기각",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "이정현 박철우 여운국",
+      "keyword": "트럼프 쿠바 공습",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "정가네 류승룡과 박해준의 특별한 케미",
+      "keyword": "손범수 부친상 현충원 안장",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "헌재, 조희대 탄핵심판 진행",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 5,
-      "keyword": "경주시 공무원 캄보디아 구금",
-      "state": "n",
-      "change": "0"
-    },
-    {
-      "rank": 6,
-      "keyword": "권영선 피아니스트 별세",
+      "keyword": "진안 하나은행 2연승 질주",
       "state": "-",
       "change": "2"
     },
     {
+      "rank": 5,
+      "keyword": "천천히 강렬한 송혜교와 태극기",
+      "state": "+",
+      "change": "15"
+    },
+    {
+      "rank": 6,
+      "keyword": "클라라 동생 사망 사건",
+      "state": "-",
+      "change": "1"
+    },
+    {
       "rank": 7,
-      "keyword": "황병우 회장 연임 확정",
+      "keyword": "헌재 회피 없이 탄핵심판",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "김정관 장관 통영 방문",
-      "state": "-",
-      "change": "3"
+      "keyword": "조석래 차남 진실 밝혀야",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "이하늘 1800만원 떼였다",
+      "keyword": "16호 오현규에 러브콜",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "아티스트컴퍼니, 김동래 상대 승소",
+      "keyword": "허경환",
       "state": "n",
       "change": "0"
     }
