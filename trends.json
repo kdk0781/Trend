@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-29T11:25:19.923Z",
+  "updatedAt": "2026-12-29T18:58:28.670Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "지참금",
+      "keyword": "설현",
       "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "과태료",
-      "traffic": "100+"
+      "keyword": "ai",
+      "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "수성못",
-      "traffic": "100+"
+      "keyword": "종합 부동산 세",
+      "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "안양 정관장 대 창원 lg",
-      "traffic": "1000+"
+      "keyword": "김진수",
+      "traffic": "200+"
     },
     {
       "rank": 5,
-      "keyword": "노현정",
-      "traffic": "100+"
+      "keyword": "감염",
+      "traffic": "500+"
     },
     {
       "rank": 6,
-      "keyword": "김민경",
+      "keyword": "장동민",
       "traffic": "100+"
     },
     {
       "rank": 7,
-      "keyword": "북대서양 조약 기구",
-      "traffic": "200+"
+      "keyword": "영덕군청",
+      "traffic": "100+"
     },
     {
       "rank": 8,
-      "keyword": "장봉도",
-      "traffic": "200+"
+      "keyword": "우물",
+      "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "마이클 버리",
-      "traffic": "1000+"
+      "keyword": "피싱",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "탄핵",
-      "traffic": "5000+"
+      "keyword": "삼성전기",
+      "traffic": "10000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "법무부 출입국 정보 유출",
-      "state": "n",
+      "keyword": "MBC 연예대상 3MC 출격",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "MBC 방송연예대상 참석자들",
-      "state": "+",
-      "change": "1"
+      "keyword": "대법원장 탄핵 반대",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "킨델란 포지션 상관없음",
-      "state": "+",
-      "change": "4"
+      "keyword": "정족수 충족한 계명대 총회",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "조희대 탄핵심판 준비기일 종료",
-      "state": "n",
-      "change": "0"
+      "keyword": "광주FC, 이정규 감독 해임",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 5,
-      "keyword": "신한은행 퇴직연금 자산관리 조직 신설",
-      "state": "n",
-      "change": "0"
+      "keyword": "쿠바 혼란과 美 영향 확대 우려",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 6,
-      "keyword": "심하은 속 빈소 지켜",
+      "keyword": "외국인 개인정보 유출",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "현영민 전력강화위원장 사임",
-      "state": "-",
-      "change": "5"
+      "keyword": "김정아, 김진수와 집 공개",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "화사, 30분 공연 4억?",
-      "state": "n",
-      "change": "0"
+      "keyword": "정관장 LG 3연승",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 9,
-      "keyword": "노현정, 20년 만에 유튜버로 복귀",
-      "state": "n",
-      "change": "0"
+      "keyword": "놀면 뭐하니? 겹경사가 즐겁다!",
+      "state": "+",
+      "change": "4"
     },
     {
       "rank": 10,
-      "keyword": "새해 첫날 한파 확인",
+      "keyword": "전혜원 납치 위기",
       "state": "n",
       "change": "0"
     }
