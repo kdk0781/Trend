@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-28T20:52:06.950Z",
+  "updatedAt": "2026-12-29T03:21:10.637Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "전라남도",
+      "keyword": "충남교육청",
       "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "롯데그룹",
-      "traffic": "100+"
+      "keyword": "손범수",
+      "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "삼성",
-      "traffic": "2000+"
+      "keyword": "셀트리온",
+      "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "옥주현",
-      "traffic": "2000+"
+      "keyword": "포스텍",
+      "traffic": "200+"
     },
     {
       "rank": 5,
-      "keyword": "달 착륙",
-      "traffic": "500+"
+      "keyword": "투자 전략",
+      "traffic": "1000+"
     },
     {
       "rank": 6,
-      "keyword": "카카오",
+      "keyword": "팔당대교",
       "traffic": "200+"
     },
     {
       "rank": 7,
-      "keyword": "화사",
-      "traffic": "100+"
+      "keyword": "서울시교육청",
+      "traffic": "200+"
     },
     {
       "rank": 8,
-      "keyword": "에이티즈",
+      "keyword": "추미애",
       "traffic": "100+"
     },
     {
       "rank": 9,
-      "keyword": "서울 이랜드 fc",
-      "traffic": "1000+"
+      "keyword": "재산세",
+      "traffic": "200+"
     },
     {
       "rank": 10,
-      "keyword": "서울 경전철 서부선",
-      "traffic": "200+"
+      "keyword": "방학",
+      "traffic": "500+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "김민석 징계 기각",
+      "keyword": "발언하는 이재명 대통령",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "트럼프 쿠바 공습",
+      "keyword": "여객기 참사 2주기 기억식",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "손범수 부친상 현충원 안장",
+      "keyword": "투어스 지훈 A형 독감 확진",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "진안 하나은행 2연승 질주",
-      "state": "-",
-      "change": "2"
-    },
-    {
-      "rank": 5,
-      "keyword": "천천히 강렬한 송혜교와 태극기",
-      "state": "+",
-      "change": "15"
-    },
-    {
-      "rank": 6,
-      "keyword": "클라라 동생 사망 사건",
+      "keyword": "美 쿠바 공습 여파",
       "state": "-",
       "change": "1"
     },
     {
+      "rank": 5,
+      "keyword": "측면 수비수 장부성",
+      "state": "n",
+      "change": "0"
+    },
+    {
+      "rank": 6,
+      "keyword": "원내 5당 헌법 좌담회",
+      "state": "+",
+      "change": "1"
+    },
+    {
       "rank": 7,
-      "keyword": "헌재 회피 없이 탄핵심판",
+      "keyword": "정점식 국민의힘 원내대표",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "조석래 차남 진실 밝혀야",
-      "state": "n",
-      "change": "0"
+      "keyword": "31일 고속도로 개통",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 9,
-      "keyword": "16호 오현규에 러브콜",
-      "state": "n",
-      "change": "0"
+      "keyword": "하츠웨이브 하기와 사생활 의혹 부인",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 10,
-      "keyword": "허경환",
-      "state": "n",
-      "change": "0"
+      "keyword": "축산물 이력번호 처벌 강화",
+      "state": "+",
+      "change": "1"
     }
   ]
 }
