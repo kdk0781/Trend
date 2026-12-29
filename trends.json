@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-29T03:21:10.637Z",
+  "updatedAt": "2026-12-29T11:25:19.923Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "충남교육청",
-      "traffic": "100+"
+      "keyword": "지참금",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "손범수",
-      "traffic": "200+"
+      "keyword": "과태료",
+      "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "셀트리온",
-      "traffic": "200+"
+      "keyword": "수성못",
+      "traffic": "100+"
     },
     {
       "rank": 4,
-      "keyword": "포스텍",
-      "traffic": "200+"
-    },
-    {
-      "rank": 5,
-      "keyword": "투자 전략",
+      "keyword": "안양 정관장 대 창원 lg",
       "traffic": "1000+"
     },
     {
+      "rank": 5,
+      "keyword": "노현정",
+      "traffic": "100+"
+    },
+    {
       "rank": 6,
-      "keyword": "팔당대교",
-      "traffic": "200+"
+      "keyword": "김민경",
+      "traffic": "100+"
     },
     {
       "rank": 7,
-      "keyword": "서울시교육청",
+      "keyword": "북대서양 조약 기구",
       "traffic": "200+"
     },
     {
       "rank": 8,
-      "keyword": "추미애",
-      "traffic": "100+"
-    },
-    {
-      "rank": 9,
-      "keyword": "재산세",
+      "keyword": "장봉도",
       "traffic": "200+"
     },
     {
+      "rank": 9,
+      "keyword": "마이클 버리",
+      "traffic": "1000+"
+    },
+    {
       "rank": 10,
-      "keyword": "방학",
-      "traffic": "500+"
+      "keyword": "탄핵",
+      "traffic": "5000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "발언하는 이재명 대통령",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 2,
-      "keyword": "여객기 참사 2주기 기억식",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 3,
-      "keyword": "투어스 지훈 A형 독감 확진",
+      "keyword": "법무부 출입국 정보 유출",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 4,
-      "keyword": "美 쿠바 공습 여파",
-      "state": "-",
+      "rank": 2,
+      "keyword": "MBC 방송연예대상 참석자들",
+      "state": "+",
       "change": "1"
     },
     {
+      "rank": 3,
+      "keyword": "킨델란 포지션 상관없음",
+      "state": "+",
+      "change": "4"
+    },
+    {
+      "rank": 4,
+      "keyword": "조희대 탄핵심판 준비기일 종료",
+      "state": "n",
+      "change": "0"
+    },
+    {
       "rank": 5,
-      "keyword": "측면 수비수 장부성",
+      "keyword": "신한은행 퇴직연금 자산관리 조직 신설",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "원내 5당 헌법 좌담회",
-      "state": "+",
-      "change": "1"
-    },
-    {
-      "rank": 7,
-      "keyword": "정점식 국민의힘 원내대표",
+      "keyword": "심하은 속 빈소 지켜",
       "state": "n",
       "change": "0"
     },
     {
+      "rank": 7,
+      "keyword": "현영민 전력강화위원장 사임",
+      "state": "-",
+      "change": "5"
+    },
+    {
       "rank": 8,
-      "keyword": "31일 고속도로 개통",
-      "state": "+",
-      "change": "2"
+      "keyword": "화사, 30분 공연 4억?",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "하츠웨이브 하기와 사생활 의혹 부인",
-      "state": "-",
-      "change": "1"
+      "keyword": "노현정, 20년 만에 유튜버로 복귀",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "축산물 이력번호 처벌 강화",
-      "state": "+",
-      "change": "1"
+      "keyword": "새해 첫날 한파 확인",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
