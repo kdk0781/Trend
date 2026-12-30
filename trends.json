@@ -1,116 +1,116 @@
 {
-  "updatedAt": "2026-12-30T06:07:46.811Z",
+  "updatedAt": "2026-12-30T14:07:26.112Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "과징금",
-      "traffic": "100+"
+      "keyword": "김다예",
+      "traffic": "1000+"
     },
     {
       "rank": 2,
-      "keyword": "박건우",
-      "traffic": "500+"
+      "keyword": "미나미 동생",
+      "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "판결",
-      "traffic": "500+"
-    },
-    {
-      "rank": 4,
-      "keyword": "exo",
+      "keyword": "김재원",
       "traffic": "200+"
     },
     {
-      "rank": 5,
-      "keyword": "추미애",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 6,
-      "keyword": "김설현",
+      "rank": 4,
+      "keyword": "kbs",
       "traffic": "100+"
     },
     {
-      "rank": 7,
-      "keyword": "서인영",
-      "traffic": "20000+"
-    },
-    {
-      "rank": 8,
-      "keyword": "메가프로젝트",
+      "rank": 5,
+      "keyword": "디플러스 기아",
       "traffic": "500+"
     },
     {
-      "rank": 9,
-      "keyword": "귀금속",
+      "rank": 6,
+      "keyword": "sbs",
+      "traffic": "200+"
+    },
+    {
+      "rank": 7,
+      "keyword": "사천시",
+      "traffic": "200+"
+    },
+    {
+      "rank": 8,
+      "keyword": "베냐민 네타냐후",
       "traffic": "100+"
     },
     {
+      "rank": 9,
+      "keyword": "погода завтра",
+      "traffic": "2000+"
+    },
+    {
       "rank": 10,
-      "keyword": "추신수",
+      "keyword": "불",
       "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "네이버·두나무 합병 불허",
-      "state": "s",
+      "keyword": "김정은, 트럼프에 긍정적 감정",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "박건우 4년 비FA 계약",
-      "state": "s",
+      "keyword": "이정현 대통령 공소",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "한국은행 이전 반대",
-      "state": "s",
+      "keyword": "방미통위 YTN 최대주주 취소",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "하츠웨이브 하기와 사생활 의혹 부인",
+      "keyword": "SBS 연예대상 참석자들",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "MBC 연예대상 수상 소식",
-      "state": "s",
+      "keyword": "자신없다 김의겸은 탄핵소추단",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "내년 최저임금과 자영업자",
+      "keyword": "AI 비서 전화를 끊어라",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "남편 흉기 위협 30대 여성 체포",
+      "keyword": "망치로 컴퓨터 부순 쎈수학 대표",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "추미애 아들 무혐의",
-      "state": "n",
+      "keyword": "한국전력 4연승 질주",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "공형진, 건보료 체납 후 폐업",
-      "state": "n",
-      "change": "0"
+      "keyword": "대법원장 탄핵 중단 촉구",
+      "state": "+",
+      "change": "9"
     },
     {
       "rank": 10,
-      "keyword": "보조배터리 기내 반입 제한",
-      "state": "s",
+      "keyword": "비의 미얀마 공연 논란",
+      "state": "n",
       "change": "0"
     }
   ]
