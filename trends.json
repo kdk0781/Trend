@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-29T18:58:28.670Z",
+  "updatedAt": "2026-12-30T00:09:19.807Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "설현",
-      "traffic": "200+"
-    },
-    {
-      "rank": 2,
-      "keyword": "ai",
-      "traffic": "200+"
-    },
-    {
-      "rank": 3,
-      "keyword": "종합 부동산 세",
-      "traffic": "200+"
-    },
-    {
-      "rank": 4,
-      "keyword": "김진수",
-      "traffic": "200+"
-    },
-    {
-      "rank": 5,
-      "keyword": "감염",
+      "keyword": "이민정",
       "traffic": "500+"
     },
     {
+      "rank": 2,
+      "keyword": "everton vs man city standings",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 3,
+      "keyword": "나스닥 지수",
+      "traffic": "500+"
+    },
+    {
+      "rank": 4,
+      "keyword": "래미안원베일리",
+      "traffic": "1000+"
+    },
+    {
+      "rank": 5,
+      "keyword": "간호사",
+      "traffic": "200+"
+    },
+    {
       "rank": 6,
-      "keyword": "장동민",
-      "traffic": "100+"
+      "keyword": "skhy",
+      "traffic": "200+"
     },
     {
       "rank": 7,
-      "keyword": "영덕군청",
+      "keyword": "강혜연",
       "traffic": "100+"
     },
     {
       "rank": 8,
-      "keyword": "우물",
-      "traffic": "100+"
+      "keyword": "출연료",
+      "traffic": "5000+"
     },
     {
       "rank": 9,
-      "keyword": "피싱",
-      "traffic": "200+"
+      "keyword": "sbs 연예대상",
+      "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "삼성전기",
-      "traffic": "10000+"
+      "keyword": "원혜영",
+      "traffic": "1000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "MBC 연예대상 3MC 출격",
-      "state": "s",
-      "change": "0"
+      "keyword": "11월 0.6% 증가 소비·투자 감소",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 2,
-      "keyword": "대법원장 탄핵 반대",
+      "keyword": "김태래, 2026 MBC 연예대상 신인상 수상",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "정족수 충족한 계명대 총회",
-      "state": "s",
-      "change": "0"
+      "keyword": "북한 최고인민회의 개최",
+      "state": "-",
+      "change": "2"
     },
     {
       "rank": 4,
-      "keyword": "광주FC, 이정규 감독 해임",
-      "state": "-",
-      "change": "1"
+      "keyword": "엄지성 4경기 연속 포인트",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "쿠바 혼란과 美 영향 확대 우려",
+      "keyword": "김정은 트럼프에 좋은 감정",
       "state": "-",
       "change": "1"
     },
     {
       "rank": 6,
-      "keyword": "외국인 개인정보 유출",
-      "state": "n",
-      "change": "0"
+      "keyword": "유재석 참석 김원희 결혼식 아비규환",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 7,
-      "keyword": "김정아, 김진수와 집 공개",
+      "keyword": "이란, 한국 책임져야",
+      "state": "+",
+      "change": "6"
+    },
+    {
+      "rank": 8,
+      "keyword": "고소영, 손흥민 발언 해명",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 8,
-      "keyword": "정관장 LG 3연승",
-      "state": "-",
-      "change": "2"
-    },
-    {
       "rank": 9,
-      "keyword": "놀면 뭐하니? 겹경사가 즐겁다!",
-      "state": "+",
-      "change": "4"
+      "keyword": "이병헌 이민정도 죄송",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "전혜원 납치 위기",
+      "keyword": "한서희 산송장 같은 모습",
       "state": "n",
       "change": "0"
     }
