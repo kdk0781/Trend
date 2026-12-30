@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-30T14:07:26.112Z",
+  "updatedAt": "2026-12-30T20:43:22.509Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "김다예",
-      "traffic": "1000+"
+      "keyword": "코번트리 대 브렌트퍼드",
+      "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "미나미 동생",
+      "keyword": "ngoại hạng anh",
       "traffic": "100+"
     },
     {
       "rank": 3,
-      "keyword": "김재원",
-      "traffic": "200+"
+      "keyword": "애스턴 빌라 대 리버풀",
+      "traffic": "1000+"
     },
     {
       "rank": 4,
-      "keyword": "kbs",
-      "traffic": "100+"
-    },
-    {
-      "rank": 5,
-      "keyword": "디플러스 기아",
+      "keyword": "입스위치 대 첼시",
       "traffic": "500+"
     },
     {
-      "rank": 6,
-      "keyword": "sbs",
+      "rank": 5,
+      "keyword": "man utd vs sunderland",
       "traffic": "200+"
+    },
+    {
+      "rank": 6,
+      "keyword": "쿠팡플레이",
+      "traffic": "500+"
     },
     {
       "rank": 7,
-      "keyword": "사천시",
-      "traffic": "200+"
+      "keyword": "뉴캐슬 대 노팅엄 포레스트",
+      "traffic": "1000+"
     },
     {
       "rank": 8,
-      "keyword": "베냐민 네타냐후",
-      "traffic": "100+"
+      "keyword": "주진우",
+      "traffic": "2000+"
     },
     {
       "rank": 9,
-      "keyword": "погода завтра",
+      "keyword": "풀럼 대 아스널",
       "traffic": "2000+"
     },
     {
       "rank": 10,
-      "keyword": "불",
-      "traffic": "200+"
+      "keyword": "맨유 대 선덜랜드",
+      "traffic": "5000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "김정은, 트럼프에 긍정적 감정",
-      "state": "n",
-      "change": "0"
+      "keyword": "유재석 대상 수상 각오",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 2,
-      "keyword": "이정현 대통령 공소",
-      "state": "n",
-      "change": "0"
+      "keyword": "조희대 탄핵 규탄 결의",
+      "state": "-",
+      "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "방미통위 YTN 최대주주 취소",
-      "state": "n",
-      "change": "0"
+      "keyword": "나는 솔로 35기 데이트 가능성",
+      "state": "+",
+      "change": "21"
     },
     {
       "rank": 4,
-      "keyword": "SBS 연예대상 참석자들",
-      "state": "s",
-      "change": "0"
+      "keyword": "해체 OK저축은행 4연승",
+      "state": "+",
+      "change": "5"
     },
     {
       "rank": 5,
-      "keyword": "자신없다 김의겸은 탄핵소추단",
+      "keyword": "함은정 감사의 눈물",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "AI 비서 전화를 끊어라",
-      "state": "n",
-      "change": "0"
+      "keyword": "트럼프의 쿠바 공습",
+      "state": "-",
+      "change": "4"
     },
     {
       "rank": 7,
-      "keyword": "망치로 컴퓨터 부순 쎈수학 대표",
-      "state": "n",
-      "change": "0"
+      "keyword": "천천히 강렬하게 송혜교와 차승원",
+      "state": "+",
+      "change": "16"
     },
     {
       "rank": 8,
-      "keyword": "한국전력 4연승 질주",
-      "state": "s",
+      "keyword": "유진 YTN 최대주주 자격 취소",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "대법원장 탄핵 중단 촉구",
-      "state": "+",
-      "change": "9"
+      "keyword": "윤선우",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "비의 미얀마 공연 논란",
-      "state": "n",
-      "change": "0"
+      "keyword": "김예슬 치어리더",
+      "state": "-",
+      "change": "2"
     }
   ]
 }
