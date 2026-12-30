@@ -1,116 +1,116 @@
 {
-  "updatedAt": "2026-12-30T00:09:19.807Z",
+  "updatedAt": "2026-12-30T06:07:46.811Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "이민정",
-      "traffic": "500+"
+      "keyword": "과징금",
+      "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "everton vs man city standings",
-      "traffic": "1000+"
+      "keyword": "박건우",
+      "traffic": "500+"
     },
     {
       "rank": 3,
-      "keyword": "나스닥 지수",
+      "keyword": "판결",
       "traffic": "500+"
     },
     {
       "rank": 4,
-      "keyword": "래미안원베일리",
-      "traffic": "1000+"
+      "keyword": "exo",
+      "traffic": "200+"
     },
     {
       "rank": 5,
-      "keyword": "간호사",
-      "traffic": "200+"
+      "keyword": "추미애",
+      "traffic": "2000+"
     },
     {
       "rank": 6,
-      "keyword": "skhy",
-      "traffic": "200+"
-    },
-    {
-      "rank": 7,
-      "keyword": "강혜연",
+      "keyword": "김설현",
       "traffic": "100+"
     },
     {
+      "rank": 7,
+      "keyword": "서인영",
+      "traffic": "20000+"
+    },
+    {
       "rank": 8,
-      "keyword": "출연료",
-      "traffic": "5000+"
+      "keyword": "메가프로젝트",
+      "traffic": "500+"
     },
     {
       "rank": 9,
-      "keyword": "sbs 연예대상",
+      "keyword": "귀금속",
       "traffic": "100+"
     },
     {
       "rank": 10,
-      "keyword": "원혜영",
-      "traffic": "1000+"
+      "keyword": "추신수",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "11월 0.6% 증가 소비·투자 감소",
-      "state": "+",
-      "change": "2"
+      "keyword": "네이버·두나무 합병 불허",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "김태래, 2026 MBC 연예대상 신인상 수상",
+      "keyword": "박건우 4년 비FA 계약",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "북한 최고인민회의 개최",
-      "state": "-",
-      "change": "2"
+      "keyword": "한국은행 이전 반대",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "엄지성 4경기 연속 포인트",
-      "state": "n",
+      "keyword": "하츠웨이브 하기와 사생활 의혹 부인",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "김정은 트럼프에 좋은 감정",
-      "state": "-",
-      "change": "1"
+      "keyword": "MBC 연예대상 수상 소식",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "유재석 참석 김원희 결혼식 아비규환",
-      "state": "-",
-      "change": "1"
+      "keyword": "내년 최저임금과 자영업자",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "이란, 한국 책임져야",
-      "state": "+",
-      "change": "6"
+      "keyword": "남편 흉기 위협 30대 여성 체포",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "고소영, 손흥민 발언 해명",
+      "keyword": "추미애 아들 무혐의",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "이병헌 이민정도 죄송",
+      "keyword": "공형진, 건보료 체납 후 폐업",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "한서희 산송장 같은 모습",
-      "state": "n",
+      "keyword": "보조배터리 기내 반입 제한",
+      "state": "s",
       "change": "0"
     }
   ]
