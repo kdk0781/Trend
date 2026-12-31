@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-30T20:43:22.509Z",
+  "updatedAt": "2026-12-31T01:20:54.219Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "코번트리 대 브렌트퍼드",
+      "keyword": "학생",
       "traffic": "200+"
     },
     {
       "rank": 2,
-      "keyword": "ngoại hạng anh",
-      "traffic": "100+"
-    },
-    {
-      "rank": 3,
-      "keyword": "애스턴 빌라 대 리버풀",
+      "keyword": "총학생회",
       "traffic": "1000+"
     },
     {
+      "rank": 3,
+      "keyword": "오정태",
+      "traffic": "200+"
+    },
+    {
       "rank": 4,
-      "keyword": "입스위치 대 첼시",
-      "traffic": "500+"
+      "keyword": "12월 31일 휴장",
+      "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "man utd vs sunderland",
+      "keyword": "국가유공자",
       "traffic": "200+"
     },
     {
       "rank": 6,
-      "keyword": "쿠팡플레이",
+      "keyword": "이현이",
       "traffic": "500+"
     },
     {
       "rank": 7,
-      "keyword": "뉴캐슬 대 노팅엄 포레스트",
-      "traffic": "1000+"
+      "keyword": "광명시",
+      "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "주진우",
+      "keyword": "kbo 리그",
       "traffic": "2000+"
     },
     {
       "rank": 9,
-      "keyword": "풀럼 대 아스널",
+      "keyword": "aston villa vs liverpool f.c. standings",
       "traffic": "2000+"
     },
     {
       "rank": 10,
-      "keyword": "맨유 대 선덜랜드",
-      "traffic": "5000+"
+      "keyword": "영양군",
+      "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "유재석 대상 수상 각오",
-      "state": "+",
-      "change": "2"
+      "keyword": "올해 물가 2.7% 최고",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "조희대 탄핵 규탄 결의",
+      "keyword": "SBS 연예대상 성료 및 감동",
       "state": "-",
       "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "나는 솔로 35기 데이트 가능성",
-      "state": "+",
-      "change": "21"
+      "keyword": "김민수 4경기 연속골",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "해체 OK저축은행 4연승",
-      "state": "+",
-      "change": "5"
-    },
-    {
-      "rank": 5,
-      "keyword": "함은정 감사의 눈물",
+      "keyword": "발언하는 한병도 원내대표",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 6,
-      "keyword": "트럼프의 쿠바 공습",
+      "rank": 5,
+      "keyword": "모두의 카드",
       "state": "-",
-      "change": "4"
+      "change": "1"
+    },
+    {
+      "rank": 6,
+      "keyword": "청와대 앞 국민의힘 회의",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 7,
-      "keyword": "천천히 강렬하게 송혜교와 차승원",
-      "state": "+",
-      "change": "16"
+      "keyword": "회장실 신설 확대",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "유진 YTN 최대주주 자격 취소",
+      "keyword": "조매력 송하예 혼전임신 고백",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "윤선우",
+      "keyword": "이지혜, 딸은 없지만 응원",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "김예슬 치어리더",
-      "state": "-",
-      "change": "2"
+      "keyword": "제75차 물가관계차관회의",
+      "state": "+",
+      "change": "4"
     }
   ]
 }
