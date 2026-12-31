@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-31T08:11:42.686Z",
+  "updatedAt": "2026-12-31T16:27:28.076Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "장례",
-      "traffic": "5000+"
+      "keyword": "이상미",
+      "traffic": "1000+"
     },
     {
       "rank": 2,
-      "keyword": "서동주",
+      "keyword": "이찬원",
       "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "캐디",
-      "traffic": "1000+"
+      "keyword": "디스패치",
+      "traffic": "500+"
     },
     {
       "rank": 4,
-      "keyword": "일몰법",
+      "keyword": "이도현",
       "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "차승원",
-      "traffic": "1000+"
+      "keyword": "황정음",
+      "traffic": "2000+"
     },
     {
       "rank": 6,
-      "keyword": "장군 인사",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 7,
-      "keyword": "김민혁",
-      "traffic": "100+"
-    },
-    {
-      "rank": 8,
-      "keyword": "스타일난다",
+      "keyword": "설날",
       "traffic": "200+"
     },
     {
+      "rank": 7,
+      "keyword": "1월 1일",
+      "traffic": "200+"
+    },
+    {
+      "rank": 8,
+      "keyword": "타종",
+      "traffic": "100+"
+    },
+    {
       "rank": 9,
-      "keyword": "토트넘 홋스퍼 fc",
-      "traffic": "500+"
+      "keyword": "네이버",
+      "traffic": "10000+"
     },
     {
       "rank": 10,
-      "keyword": "스파이더맨: 브랜드 뉴 데이",
-      "traffic": "100+"
+      "keyword": "유튜브",
+      "traffic": "5000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "발언하는 이재명 대통령",
+      "keyword": "소지섭 첫 대상 쾌거",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "네팔 실종자 2명 시신 확인",
+      "keyword": "미스터 트롯4",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "변화 없으면 2차 총궐기",
+      "keyword": "휘발유 최고가격 해제",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "KT 김민혁, 4년 20억 계약",
-      "state": "n",
+      "keyword": "여야, 일몰법 합의",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "이혜영 이상민 빚 사과 사건",
+      "keyword": "울산 포포비치 감독 선임",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "서울 아파트값 5주 연속 하락",
-      "state": "+",
-      "change": "4"
-    },
-    {
-      "rank": 7,
-      "keyword": "유연석, SBS 연예대상 최우수상 수상",
+      "keyword": "캄보디아 한국인 석방",
       "state": "s",
       "change": "0"
     },
     {
-      "rank": 8,
-      "keyword": "박철민 모친상 슬픔",
+      "rank": 7,
+      "keyword": "경찰, 유튜버 내사 착수",
       "state": "n",
       "change": "0"
+    },
+    {
+      "rank": 8,
+      "keyword": "장동혁 대표 1인 시위",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 9,
-      "keyword": "대구 돔구장 독자 건립 추진",
-      "state": "n",
-      "change": "0"
+      "keyword": "강성형 감독 작전 지시",
+      "state": "+",
+      "change": "3"
     },
     {
       "rank": 10,
-      "keyword": "김민석, 돌멩이 이름",
+      "keyword": "K-반도체 준비 완료",
       "state": "n",
       "change": "0"
     }
