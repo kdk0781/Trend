@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2026-12-31T01:20:54.219Z",
+  "updatedAt": "2026-12-31T08:11:42.686Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "학생",
-      "traffic": "200+"
+      "keyword": "장례",
+      "traffic": "5000+"
     },
     {
       "rank": 2,
-      "keyword": "총학생회",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 3,
-      "keyword": "오정태",
+      "keyword": "서동주",
       "traffic": "200+"
     },
     {
+      "rank": 3,
+      "keyword": "캐디",
+      "traffic": "1000+"
+    },
+    {
       "rank": 4,
-      "keyword": "12월 31일 휴장",
+      "keyword": "일몰법",
       "traffic": "100+"
     },
     {
       "rank": 5,
-      "keyword": "국가유공자",
-      "traffic": "200+"
+      "keyword": "차승원",
+      "traffic": "1000+"
     },
     {
       "rank": 6,
-      "keyword": "이현이",
-      "traffic": "500+"
+      "keyword": "장군 인사",
+      "traffic": "1000+"
     },
     {
       "rank": 7,
-      "keyword": "광명시",
-      "traffic": "500+"
+      "keyword": "김민혁",
+      "traffic": "100+"
     },
     {
       "rank": 8,
-      "keyword": "kbo 리그",
-      "traffic": "2000+"
+      "keyword": "스타일난다",
+      "traffic": "200+"
     },
     {
       "rank": 9,
-      "keyword": "aston villa vs liverpool f.c. standings",
-      "traffic": "2000+"
+      "keyword": "토트넘 홋스퍼 fc",
+      "traffic": "500+"
     },
     {
       "rank": 10,
-      "keyword": "영양군",
+      "keyword": "스파이더맨: 브랜드 뉴 데이",
       "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "올해 물가 2.7% 최고",
-      "state": "n",
+      "keyword": "발언하는 이재명 대통령",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "SBS 연예대상 성료 및 감동",
-      "state": "-",
-      "change": "1"
+      "keyword": "네팔 실종자 2명 시신 확인",
+      "state": "s",
+      "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "김민수 4경기 연속골",
+      "keyword": "변화 없으면 2차 총궐기",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "발언하는 한병도 원내대표",
+      "keyword": "KT 김민혁, 4년 20억 계약",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "모두의 카드",
-      "state": "-",
-      "change": "1"
-    },
-    {
-      "rank": 6,
-      "keyword": "청와대 앞 국민의힘 회의",
-      "state": "n",
+      "keyword": "이혜영 이상민 빚 사과 사건",
+      "state": "s",
       "change": "0"
     },
     {
+      "rank": 6,
+      "keyword": "서울 아파트값 5주 연속 하락",
+      "state": "+",
+      "change": "4"
+    },
+    {
       "rank": 7,
-      "keyword": "회장실 신설 확대",
+      "keyword": "유연석, SBS 연예대상 최우수상 수상",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "조매력 송하예 혼전임신 고백",
+      "keyword": "박철민 모친상 슬픔",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "이지혜, 딸은 없지만 응원",
+      "keyword": "대구 돔구장 독자 건립 추진",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "제75차 물가관계차관회의",
-      "state": "+",
-      "change": "4"
+      "keyword": "김민석, 돌멩이 이름",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
