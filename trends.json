@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-31T16:27:28.076Z",
+  "updatedAt": "2026-12-31T22:02:03.239Z",
   "google": [
     {
       "rank": 1,
+      "keyword": "넥슨",
+      "traffic": "100+"
+    },
+    {
+      "rank": 2,
+      "keyword": "new year's day",
+      "traffic": "2000+"
+    },
+    {
+      "rank": 3,
+      "keyword": "새해 첫날",
+      "traffic": "200000+"
+    },
+    {
+      "rank": 4,
+      "keyword": "주가",
+      "traffic": "2000+"
+    },
+    {
+      "rank": 5,
+      "keyword": "멜론",
+      "traffic": "200+"
+    },
+    {
+      "rank": 6,
       "keyword": "이상미",
       "traffic": "1000+"
     },
     {
-      "rank": 2,
+      "rank": 7,
       "keyword": "이찬원",
       "traffic": "200+"
     },
     {
-      "rank": 3,
+      "rank": 8,
       "keyword": "디스패치",
-      "traffic": "500+"
+      "traffic": "1000+"
     },
     {
-      "rank": 4,
+      "rank": 9,
       "keyword": "이도현",
       "traffic": "100+"
     },
     {
-      "rank": 5,
+      "rank": 10,
       "keyword": "황정음",
       "traffic": "2000+"
-    },
-    {
-      "rank": 6,
-      "keyword": "설날",
-      "traffic": "200+"
-    },
-    {
-      "rank": 7,
-      "keyword": "1월 1일",
-      "traffic": "200+"
-    },
-    {
-      "rank": 8,
-      "keyword": "타종",
-      "traffic": "100+"
-    },
-    {
-      "rank": 9,
-      "keyword": "네이버",
-      "traffic": "10000+"
-    },
-    {
-      "rank": 10,
-      "keyword": "유튜브",
-      "traffic": "5000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "소지섭 첫 대상 쾌거",
+      "keyword": "2026 SBS 연기대상 소지섭 첫 대상!",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "미스터 트롯4",
+      "keyword": "2027년 정미년 새해 밝다!",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 3,
-      "keyword": "휘발유 최고가격 해제",
+      "keyword": "신년 훈련하는 쇼트트랙",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 4,
-      "keyword": "여야, 일몰법 합의",
-      "state": "s",
-      "change": "0"
+      "keyword": "이재명 신년사",
+      "state": "+",
+      "change": "4"
     },
     {
       "rank": 5,
-      "keyword": "울산 포포비치 감독 선임",
-      "state": "s",
-      "change": "0"
+      "keyword": "윤경호, 김혜윤과 고딩형사 출격",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 6,
-      "keyword": "캄보디아 한국인 석방",
-      "state": "s",
-      "change": "0"
+      "keyword": "오유경 식약처장 식의약 안전과 성장 동시에 추진",
+      "state": "+",
+      "change": "4"
     },
     {
       "rank": 7,
-      "keyword": "경찰, 유튜버 내사 착수",
+      "keyword": "트리플더블 정관장 삼성",
+      "state": "+",
+      "change": "2"
+    },
+    {
+      "rank": 8,
+      "keyword": "회군 조성현 대령에",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 8,
-      "keyword": "장동혁 대표 1인 시위",
-      "state": "+",
-      "change": "1"
-    },
-    {
       "rank": 9,
-      "keyword": "강성형 감독 작전 지시",
-      "state": "+",
-      "change": "3"
+      "keyword": "대령에 징역7년 구형",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "K-반도체 준비 완료",
+      "keyword": "김민석 민생 최우선",
       "state": "n",
       "change": "0"
     }
