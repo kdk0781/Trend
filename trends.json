@@ -1,115 +1,115 @@
 {
-  "updatedAt": "2026-12-31T22:02:03.239Z",
+  "updatedAt": "2027-01-01T02:39:16.230Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "넥슨",
-      "traffic": "100+"
+      "keyword": "김상환",
+      "traffic": "2000+"
     },
     {
       "rank": 2,
-      "keyword": "new year's day",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 3,
-      "keyword": "새해 첫날",
-      "traffic": "200000+"
-    },
-    {
-      "rank": 4,
-      "keyword": "주가",
-      "traffic": "2000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "멜론",
+      "keyword": "여자 월드컵",
       "traffic": "200+"
     },
     {
+      "rank": 3,
+      "keyword": "대구신문",
+      "traffic": "2000+"
+    },
+    {
+      "rank": 4,
+      "keyword": "용인반도체클러스터",
+      "traffic": "500+"
+    },
+    {
+      "rank": 5,
+      "keyword": "신춘문예",
+      "traffic": "100+"
+    },
+    {
       "rank": 6,
-      "keyword": "이상미",
+      "keyword": "뉴올리언스 대 la 레이커스",
       "traffic": "1000+"
     },
     {
       "rank": 7,
-      "keyword": "이찬원",
-      "traffic": "200+"
-    },
-    {
-      "rank": 8,
-      "keyword": "디스패치",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 9,
-      "keyword": "이도현",
+      "keyword": "어벤져 스 둠스 데이",
       "traffic": "100+"
     },
     {
-      "rank": 10,
-      "keyword": "황정음",
+      "rank": 8,
+      "keyword": "인천국제공항",
+      "traffic": "200+"
+    },
+    {
+      "rank": 9,
+      "keyword": "김준수",
       "traffic": "2000+"
+    },
+    {
+      "rank": 10,
+      "keyword": "올림픽선수기자촌아파트",
+      "traffic": "100+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "2026 SBS 연기대상 소지섭 첫 대상!",
+      "keyword": "새해 첫날 현충원 방문",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "2027년 정미년 새해 밝다!",
-      "state": "s",
-      "change": "0"
+      "keyword": "수출 역대 최대 1조1931억 달러",
+      "state": "+",
+      "change": "1"
     },
     {
       "rank": 3,
-      "keyword": "신년 훈련하는 쇼트트랙",
-      "state": "s",
-      "change": "0"
+      "keyword": "김정은 군수공장 현지지도",
+      "state": "+",
+      "change": "2"
     },
     {
       "rank": 4,
-      "keyword": "이재명 신년사",
-      "state": "+",
-      "change": "4"
+      "keyword": "꽃사슴 황연주 신기록 수상",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "윤경호, 김혜윤과 고딩형사 출격",
-      "state": "+",
-      "change": "2"
+      "keyword": "피 묻은 돈 미얀마 공연",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 6,
-      "keyword": "오유경 식약처장 식의약 안전과 성장 동시에 추진",
-      "state": "+",
-      "change": "4"
-    },
-    {
-      "rank": 7,
-      "keyword": "트리플더블 정관장 삼성",
+      "keyword": "회장 AI 성장 전략",
       "state": "+",
       "change": "2"
     },
     {
+      "rank": 7,
+      "keyword": "AI 시대",
+      "state": "n",
+      "change": "0"
+    },
+    {
       "rank": 8,
-      "keyword": "회군 조성현 대령에",
+      "keyword": "12월 수출",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "대령에 징역7년 구형",
+      "keyword": "권오갑 총재",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "김민석 민생 최우선",
+      "keyword": "황은 16위 95위",
       "state": "n",
       "change": "0"
     }
