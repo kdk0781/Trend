@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2027-01-01T18:15:33.907Z",
+  "updatedAt": "2027-01-01T23:45:13.537Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "엄지성",
-      "traffic": "1000+"
+      "keyword": "sk하이닉스",
+      "traffic": "5000+"
     },
     {
       "rank": 2,
-      "keyword": "al-nassr vs al-hilal",
-      "traffic": "500+"
+      "keyword": "kf-21 보라매",
+      "traffic": "200+"
     },
     {
       "rank": 3,
-      "keyword": "롯데하이마트",
-      "traffic": "500+"
+      "keyword": "광장시장",
+      "traffic": "200+"
     },
     {
       "rank": 4,
-      "keyword": "종합병원",
-      "traffic": "200+"
+      "keyword": "해병대",
+      "traffic": "1000+"
     },
     {
       "rank": 5,
-      "keyword": "알나스르 대 알힐랄",
-      "traffic": "1000+"
+      "keyword": "김세진",
+      "traffic": "200+"
     },
     {
       "rank": 6,
-      "keyword": "배준호",
-      "traffic": "200+"
+      "keyword": "일산화탄소 중독",
+      "traffic": "100+"
     },
     {
       "rank": 7,
-      "keyword": "브리스틀 시티 대 웨스트 햄",
-      "traffic": "500+"
-    },
-    {
-      "rank": 8,
-      "keyword": "네옴 sc 대 알아흘리 사우디",
-      "traffic": "200+"
-    },
-    {
-      "rank": 9,
-      "keyword": "스완지 시티 대 찰턴",
+      "keyword": "치어리더",
       "traffic": "1000+"
     },
     {
+      "rank": 8,
+      "keyword": "보증금",
+      "traffic": "500+"
+    },
+    {
+      "rank": 9,
+      "keyword": "ลีดส์ พบ เอฟเวอร์ตัน",
+      "traffic": "100+"
+    },
+    {
       "rank": 10,
-      "keyword": "임세령",
-      "traffic": "2000+"
+      "keyword": "환율",
+      "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "새해 첫날 가자지구 15명 사망",
+      "keyword": "장나라, 굿파트너 최우수상 수상",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "서울역 진입하던 선로",
-      "state": "s",
-      "change": "0"
+      "keyword": "트럼프 이란 공습 개시",
+      "state": "+",
+      "change": "3"
     },
     {
       "rank": 3,
-      "keyword": "장나라, 굿파트너 최우수상 수상 울컥",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 4,
-      "keyword": "혜리 50대 초반 결혼 가능성",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 5,
-      "keyword": "프림 현대모비스 SK 완파",
+      "keyword": "노현정, 20년 만에 KBS 옥문아 출연",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 6,
-      "keyword": "이엘 인왕산 저택 공개",
+      "rank": 4,
+      "keyword": "성시경의 고막남친",
+      "state": "+",
+      "change": "79"
+    },
+    {
+      "rank": 5,
+      "keyword": "너의 그라운드",
       "state": "-",
       "change": "1"
     },
     {
+      "rank": 6,
+      "keyword": "임영웅, 2% 벽 뚫었다!",
+      "state": "s",
+      "change": "0"
+    },
+    {
       "rank": 7,
-      "keyword": "임영웅 노래의 반전",
-      "state": "+",
-      "change": "20"
+      "keyword": "채리나 남편 간 절제",
+      "state": "n",
+      "change": "0"
     },
     {
       "rank": 8,
-      "keyword": "韓 축구 차세대 에이스 미친 활약!",
+      "keyword": "유재석은 다행이다",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "영국, 2009년생 담배 영구 금지",
-      "state": "n",
+      "keyword": "북한 신년 행사 열려",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "이정재 임세령 열애",
-      "state": "-",
-      "change": "3"
+      "keyword": "AI 비상사태 선포",
+      "state": "n",
+      "change": "0"
     }
   ]
 }
