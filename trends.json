@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2027-01-01T23:45:13.537Z",
+  "updatedAt": "2027-01-02T03:42:49.972Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "sk하이닉스",
-      "traffic": "5000+"
+      "keyword": "국채",
+      "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "kf-21 보라매",
-      "traffic": "200+"
-    },
-    {
-      "rank": 3,
-      "keyword": "광장시장",
-      "traffic": "200+"
-    },
-    {
-      "rank": 4,
-      "keyword": "해병대",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 5,
-      "keyword": "김세진",
-      "traffic": "200+"
-    },
-    {
-      "rank": 6,
-      "keyword": "일산화탄소 중독",
-      "traffic": "100+"
-    },
-    {
-      "rank": 7,
-      "keyword": "치어리더",
-      "traffic": "1000+"
-    },
-    {
-      "rank": 8,
-      "keyword": "보증금",
+      "keyword": "불",
       "traffic": "500+"
     },
     {
-      "rank": 9,
-      "keyword": "ลีดส์ พบ เอฟเวอร์ตัน",
+      "rank": 3,
+      "keyword": "자산",
+      "traffic": "2000+"
+    },
+    {
+      "rank": 4,
+      "keyword": "이수정",
+      "traffic": "200+"
+    },
+    {
+      "rank": 5,
+      "keyword": "강성연",
       "traffic": "100+"
     },
     {
+      "rank": 6,
+      "keyword": "광명시",
+      "traffic": "200+"
+    },
+    {
+      "rank": 7,
+      "keyword": "신지애",
+      "traffic": "100+"
+    },
+    {
+      "rank": 8,
+      "keyword": "부사관",
+      "traffic": "200+"
+    },
+    {
+      "rank": 9,
+      "keyword": "추경호",
+      "traffic": "500+"
+    },
+    {
       "rank": 10,
-      "keyword": "환율",
+      "keyword": "송미령",
       "traffic": "200+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "장나라, 굿파트너 최우수상 수상",
+      "keyword": "박보영-공명 열애설",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "트럼프 이란 공습 개시",
+      "keyword": "트럼프 이란 공습",
+      "state": "s",
+      "change": "0"
+    },
+    {
+      "rank": 3,
+      "keyword": "박지수 부상, 박소희 대체",
       "state": "+",
       "change": "3"
     },
     {
-      "rank": 3,
-      "keyword": "노현정, 20년 만에 KBS 옥문아 출연",
+      "rank": 4,
+      "keyword": "훈련 중 머리 다친 브라질 선수 사망",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 4,
-      "keyword": "성시경의 고막남친",
-      "state": "+",
-      "change": "79"
-    },
-    {
       "rank": 5,
-      "keyword": "너의 그라운드",
+      "keyword": "차승원, 후배들에 일침",
       "state": "-",
       "change": "1"
     },
     {
       "rank": 6,
-      "keyword": "임영웅, 2% 벽 뚫었다!",
-      "state": "s",
-      "change": "0"
-    },
-    {
-      "rank": 7,
-      "keyword": "채리나 남편 간 절제",
+      "keyword": "혜리 50대 초반 결혼 가능성",
       "state": "n",
       "change": "0"
     },
     {
+      "rank": 7,
+      "keyword": "김연자 중3 정학 사건",
+      "state": "+",
+      "change": "2"
+    },
+    {
       "rank": 8,
-      "keyword": "유재석은 다행이다",
+      "keyword": "제주 기름 제거 활동",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "북한 신년 행사 열려",
-      "state": "s",
+      "keyword": "영국, 흡연 없는 세대 만든다",
+      "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "AI 비상사태 선포",
-      "state": "n",
-      "change": "0"
+      "keyword": "없는 법 시행",
+      "state": "+",
+      "change": "7"
     }
   ]
 }
