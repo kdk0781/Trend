@@ -1,117 +1,117 @@
 {
-  "updatedAt": "2027-01-02T03:42:49.972Z",
+  "updatedAt": "2027-01-02T10:52:56.799Z",
   "google": [
     {
       "rank": 1,
-      "keyword": "국채",
+      "keyword": "부산광역시",
       "traffic": "100+"
     },
     {
       "rank": 2,
-      "keyword": "불",
+      "keyword": "한동훈",
       "traffic": "500+"
     },
     {
       "rank": 3,
-      "keyword": "자산",
-      "traffic": "2000+"
+      "keyword": "채종협",
+      "traffic": "100+"
     },
     {
       "rank": 4,
-      "keyword": "이수정",
+      "keyword": "무역수지",
       "traffic": "200+"
     },
     {
       "rank": 5,
-      "keyword": "강성연",
-      "traffic": "100+"
+      "keyword": "ตรวจหวย",
+      "traffic": "1000+"
     },
     {
       "rank": 6,
-      "keyword": "광명시",
-      "traffic": "200+"
+      "keyword": "정동원",
+      "traffic": "5000+"
     },
     {
       "rank": 7,
-      "keyword": "신지애",
-      "traffic": "100+"
+      "keyword": "영종도",
+      "traffic": "500+"
     },
     {
       "rank": 8,
-      "keyword": "부사관",
-      "traffic": "200+"
+      "keyword": "ces",
+      "traffic": "1000+"
     },
     {
       "rank": 9,
-      "keyword": "추경호",
+      "keyword": "10월 1일",
       "traffic": "500+"
     },
     {
       "rank": 10,
-      "keyword": "송미령",
-      "traffic": "200+"
+      "keyword": "주식",
+      "traffic": "10000+"
     }
   ],
   "domestic": [
     {
       "rank": 1,
-      "keyword": "박보영-공명 열애설",
+      "keyword": "긴급 NSC 실무조정회의",
       "state": "s",
       "change": "0"
     },
     {
       "rank": 2,
-      "keyword": "트럼프 이란 공습",
+      "keyword": "박보영과 공명 열애",
+      "state": "+",
+      "change": "1"
+    },
+    {
+      "rank": 3,
+      "keyword": "삼성 사장단 만찬",
       "state": "s",
       "change": "0"
     },
     {
-      "rank": 3,
-      "keyword": "박지수 부상, 박소희 대체",
-      "state": "+",
-      "change": "3"
-    },
-    {
       "rank": 4,
-      "keyword": "훈련 중 머리 다친 브라질 선수 사망",
-      "state": "n",
+      "keyword": "MC몽 결혼식 포착",
+      "state": "s",
       "change": "0"
     },
     {
       "rank": 5,
-      "keyword": "차승원, 후배들에 일침",
-      "state": "-",
-      "change": "1"
+      "keyword": "김영임과 특별한 콘서트",
+      "state": "+",
+      "change": "3"
     },
     {
       "rank": 6,
-      "keyword": "혜리 50대 초반 결혼 가능성",
+      "keyword": "장동혁 대표, 보은군 방문",
+      "state": "+",
+      "change": "1"
+    },
+    {
+      "rank": 7,
+      "keyword": "허경환 결혼 숨긴 이유",
       "state": "n",
       "change": "0"
     },
     {
-      "rank": 7,
-      "keyword": "김연자 중3 정학 사건",
-      "state": "+",
-      "change": "2"
-    },
-    {
       "rank": 8,
-      "keyword": "제주 기름 제거 활동",
+      "keyword": "현대家 노현정 20년만 컴백",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 9,
-      "keyword": "영국, 흡연 없는 세대 만든다",
+      "keyword": "한준호 장관 제주 방제작업",
       "state": "n",
       "change": "0"
     },
     {
       "rank": 10,
-      "keyword": "없는 법 시행",
-      "state": "+",
-      "change": "7"
+      "keyword": "성시경의 고막남친",
+      "state": "-",
+      "change": "2"
     }
   ]
 }
